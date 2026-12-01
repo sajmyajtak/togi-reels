@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 12,
+ "pool": 11,
  "leftAfter": 4,
  "via": "github",
  "days": [
@@ -31,16 +31,14 @@
     },
     {
      "at": "2026-12-01T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_f0260415ef3dd5",
-     "kategorie": "momentka",
      "title": "togi owes the irs HOW much 😭",
-     "score": 64,
-     "music": "TikTok - Kesha – @internal_ae",
-     "audioId": "26635756519408401",
-     "cats": [
-      "penize"
-     ]
+     "url": "https://www.instagram.com/reel/DgahbJqAN63/",
+     "postedAt": "2026-12-01T17:32:04+00:00",
+     "music": "TikTok - Kesha",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-01T21:00:00+00:00",
@@ -144,6 +142,32 @@
   }
  ],
  "reels": [
+  {
+   "clipId": "c_f0260415ef3dd5",
+   "title": "togi owes the irs HOW much 😭",
+   "at": "2026-12-01T17:32:04+00:00",
+   "url": "https://www.instagram.com/reel/DgahbJqAN63/",
+   "kategorie": "momentka",
+   "score": 64,
+   "music": "TikTok - Kesha",
+   "artist": "@internal_ae",
+   "baked": false,
+   "caption": "house, cars, and a 7-figure irs bill 💀\n\nclips from kick.com/togi\n\n#togi #shanestoffer #rawtalk #irs",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "26635756519408401",
+   "cats": [
+    "penize"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_7b1ff72da513ce",
    "title": "Togi vs science-based lifters 💀",
@@ -1724,5 +1748,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-01T16:29:16+00:00"
+ "at": "2026-12-01T17:32:05+00:00"
 }
