@@ -46,7 +46,12 @@ F_METRIC = {"views": "fldHkXs7nmukhKe81", "likes": "fldFgDCEXB3HuAJF9",
             "comments": "fldf4Sj8xKm8scHkc", "shares": "fldxdJ9PM6uLhZacj"}
 F_FOLLOWERS = "fldDCRPWlLqsKgFP6"
 F_CATEGORY = "fldMamMhz9aN8PFev"
-METRICS_EVERY_H = 6      # Airtable free: 1 000 volání/měsíc na celý workspace (sdílí ho i leady)
+METRICS_EVERY_H = 6      # měření na Instagramu (zdarma) → posted.json a plan.json na GitHubu
+# Airtable free = 1 000 volání/měsíc na celý workspace (leady, Naturizz, kampaně, KLAPKA).
+# V listopadu ho poster spálil sám (~37 volání denně) a 18. 11. došel → 13 dní bez postů.
+# Proto: plán jde do repa (plan.json, KLAPKA ho čte z GitHubu), do Airtable jen málo a zřídka.
+METRICS_DB_EVERY_H = 24  # čísla reelů do řádků Klipy v KLAPCE jednou denně
+SONGS_EVERY_S = 6 * 3600  # úpravy Galerie písniček z KLAPKY: přečíst nejvýš jednou za 6 h
 
 
 def log(msg: str) -> None:
@@ -75,7 +80,7 @@ def git_commit(msg: str) -> None:
     if os.environ.get("POSTER_GIT_COMMIT") != "1":
         return
     run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, check=False, capture_output=True, text=True)
-    run("add", "posted.json", "state.json")
+    run("add", "posted.json", "state.json", "plan.json")
     if run("diff", "--cached", "--quiet").returncode == 0:
         return
     run("commit", "-m", msg)
@@ -312,9 +317,9 @@ SONG_OVR: dict = {}          # {"cats": {audio_id: [kat]}, "off": [audio_id], "a
 
 
 def fetch_song_overrides(state: dict) -> None:
-    """Úpravy z Galerie písniček v KLAPCE → state["songs_ovr"]. Nejvýš jednou za 30 min."""
+    """Úpravy z Galerie písniček v KLAPCE → state["songs_ovr"]. Nejvýš jednou za SONGS_EVERY_S."""
     last = state.get("songs_fetched")
-    if last and (dt.datetime.now(dt.timezone.utc) - parse(last)).total_seconds() < 1800:
+    if last and (dt.datetime.now(dt.timezone.utc) - parse(last)).total_seconds() < SONGS_EVERY_S:
         return
     tok, base = os.environ.get("AIRTABLE_TOKEN"), os.environ.get("KLAPKA_BASE_ID")
     if not tok or not base:
@@ -633,21 +638,39 @@ def reels_summary(posted: list[dict], limit: int = 60) -> list[dict]:
     return out
 
 
+def plan_src() -> str:
+    repo = os.environ.get("GITHUB_REPOSITORY", "sajmyajtak/togi-reels")
+    return f"https://raw.githubusercontent.com/{repo}/{os.environ.get('GITHUB_REF_NAME', 'main')}/plan.json"
+
+
 def push_plan(rules: Rules, queue: list[dict], posted: list[dict], now: dt.datetime, state: dict,
-              ig: "IG | None" = None) -> None:
+              ig: "IG | None" = None, commit: bool = True) -> None:
+    """Plán → plan.json v repu (KLAPKA ho čte z GitHubu, 0 volání Airtable).
+    Do Nastavení v Airtable jde jen jednou ukazatel na ten soubor."""
     p = plan(rules, queue, posted, now, ig=ig)
     fp = hashlib.sha1(json.dumps(p, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+    src = plan_src()
+    if state.get("plan_stub") != src:
+        rec = state.get("plan_rec") or rules.plan_rec
+        stub = {k: p[k] for k in ("target", "platform", "account", "on", "tz", "times", "minScore", "via")}
+        stub.update(src=src, days=[], reels=[], songs=[], songCats=p.get("songCats", []),
+                    pool=p["pool"], leftAfter=p["leftAfter"], at=iso(now))
+        fields = {F_SET_KEY: "clipforge.plan.togi.instagram",
+                  F_SET_VAL: json.dumps(stub, ensure_ascii=False), F_SET_AT: iso(now)}
+        done = airtable("PATCH", T_SETTINGS, [{"id": rec, "fields": fields}]) if rec else []
+        if not done:
+            done = airtable("POST", T_SETTINGS, [{"fields": fields}])
+        if done:
+            state.update(plan_stub=src, plan_rec=done[0]["id"])
+            log(f"KLAPKA teď čte plán z GitHubu: {src}")
     if state.get("plan_fp") == fp:
         return
-    rec = state.get("plan_rec") or rules.plan_rec
-    fields = {F_SET_KEY: "clipforge.plan.togi.instagram",
-              F_SET_VAL: json.dumps({**p, "at": iso(now)}, ensure_ascii=False), F_SET_AT: iso(now)}
-    done = airtable("PATCH", T_SETTINGS, [{"id": rec, "fields": fields}]) if rec else []
-    if not done:
-        done = airtable("POST", T_SETTINGS, [{"fields": fields}])
-    if done:
-        state.update(plan_fp=fp, plan_rec=done[0]["id"])
-        log(f"plán v KLAPCE aktualizovaný (zásoba {p['pool']}, po plánu zbude {p['leftAfter']})")
+    save("plan.json", {**p, "at": iso(now)})
+    state["plan_fp"] = fp
+    save("state.json", state)
+    if commit:
+        git_commit("plán")
+    log(f"plán pro KLAPKU aktualizovaný (zásoba {p['pool']}, po plánu zbude {p['leftAfter']})")
 
 
 # ── statistiky ───────────────────────────────────────────────
@@ -696,17 +719,20 @@ def link_missing_recs(posted: list[dict], now: dt.datetime) -> set[str]:
 
 
 def refresh_metrics(ig: "IG", rules: Rules, posted: list[dict], now: dt.datetime, state: dict) -> bool:
-    """Čísla reelů z Instagramu → posted.json a KLAPKA (Views, Lajky, …).
+    """Čísla reelů z Instagramu → posted.json, plan.json a řádky Klipy v KLAPCE.
 
     Měří se tady, ne na Macu — Mac nemusí být zapnutý a reely postuje
-    GitHub. Jednou za METRICS_EVERY_H hodin; do KLAPKY jen to, co se
-    změnilo (po 10 řádcích na jedno volání Airtable).
+    GitHub. Instagram jednou za METRICS_EVERY_H hodin (zdarma, jde přes
+    plan.json na GitHubu); do Airtable jen jednou za METRICS_DB_EVERY_H
+    a jen řádky, kterým se změnila čísla, co tam leží (po 10 na volání).
     """
     last = state.get("metrics_at")
     if last and (now - parse(last)).total_seconds() < METRICS_EVERY_H * 3600:
         return False
+    last_db = state.get("metrics_db_at")
+    to_db = not last_db or (now - parse(last_db)).total_seconds() >= METRICS_DB_EVERY_H * 3600 - 600
     changed = []
-    linked = link_missing_recs(posted, now)
+    linked = link_missing_recs(posted, now) if to_db else set()
     for e in posted:
         if not e.get("media_id"):
             continue
@@ -724,29 +750,44 @@ def refresh_metrics(ig: "IG", rules: Rules, posted: list[dict], now: dt.datetime
         mh = e.get("mh") or []
         if not mh or mh[-1][1] != int(m.get("views") or 0):
             e["mh"] = (mh + [[iso(now), int(m.get("views") or 0)]])[-30:]
-    recs = []
-    for e in changed:
-        if not e.get("klipy_rec"):
+    recs, wrote = [], []
+    for e in posted if to_db else []:
+        if not e.get("klipy_rec") or not e.get("metrics"):
             continue
-        fields = {F_METRIC[k]: int(e["metrics"].get(k) or 0) for k in F_METRIC}
+        db = {k: int(e["metrics"].get(k) or 0) for k in F_METRIC}
+        if db == e.get("mdb") and e["id"] not in linked:
+            continue
+        fields = {F_METRIC[k]: db[k] for k in F_METRIC}
         if e["id"] in linked:      # řádek dosud o postu nevěděl — doplnit i to, co by zapsal post_one
             fields.update({F["stage"]: "published", F["url"]: e.get("url", ""), F["published"]: e["at"],
                            F["platform"]: "instagram", F_CATEGORY: e.get("kategorie", "momentka"),
                            **({F["account"]: rules.account_rec} if rules.account_rec else {})})
         recs.append({"id": e["klipy_rec"], "fields": fields})
+        wrote.append((e, db))
+    ok = True
     for i in range(0, len(recs), 10):
-        airtable("PATCH", T_CLIPS, recs[i:i + 10])
-    try:
-        fol = int(ig.get(ig.user, fields="followers_count").get("followers_count") or 0)
-        if rules.account_rec and fol != state.get("followers"):
-            airtable("PATCH", T_ACCOUNTS, [{"id": rules.account_rec, "fields": {F_FOLLOWERS: fol}}])
-            state["followers"] = fol
-    except Exception:
-        pass
+        if airtable("PATCH", T_CLIPS, recs[i:i + 10]):
+            for e, db in wrote[i:i + 10]:
+                e["mdb"] = db
+        else:
+            ok = False
+    if to_db:
+        try:
+            fol = int(ig.get(ig.user, fields="followers_count").get("followers_count") or 0)
+            if rules.account_rec and fol != state.get("followers"):
+                if airtable("PATCH", T_ACCOUNTS, [{"id": rules.account_rec, "fields": {F_FOLLOWERS: fol}}]):
+                    state["followers"] = fol
+                else:
+                    ok = False
+        except Exception:
+            pass
+        if ok:
+            state["metrics_db_at"] = iso(now)
     state["metrics_at"] = iso(now)
     total = sum(int((e.get("metrics") or {}).get("views") or 0) for e in posted)
-    log(f"statistiky: {len(posted)} reelů, celkem {total} zhlédnutí, změna u {len(changed)}")
-    return bool(changed or linked)
+    log(f"statistiky: {len(posted)} reelů, celkem {total} zhlédnutí, změna u {len(changed)}"
+        + (f" · do KLAPKY {len(recs)} řádků" if to_db else ""))
+    return bool(changed or linked or recs)
 
 
 # ── hlavní smyčka ────────────────────────────────────────────
@@ -856,7 +897,7 @@ def main() -> int:
             if entry:
                 posted.append(entry)
                 save("posted.json", posted)
-                push_plan(rules, queue, posted, dt.datetime.now(dt.timezone.utc), state, ig)
+                push_plan(rules, queue, posted, dt.datetime.now(dt.timezone.utc), state, ig, commit=False)
                 save("state.json", state)
                 git_commit(f"reel: {entry['title'][:50]}")
                 continue
