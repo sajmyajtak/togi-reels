@@ -1,0 +1,1728 @@
+{
+ "target": "togi",
+ "platform": "instagram",
+ "account": "togis_lifestyle",
+ "on": true,
+ "tz": "Europe/Prague",
+ "times": [
+  "15:00",
+  "18:30",
+  "22:00"
+ ],
+ "minScore": 55,
+ "pool": 12,
+ "leftAfter": 4,
+ "via": "github",
+ "days": [
+  {
+   "date": "2026-12-01",
+   "perDay": 3,
+   "slots": [
+    {
+     "at": "2026-12-01T14:00:00+00:00",
+     "status": "published",
+     "clipId": "c_7b1ff72da513ce",
+     "title": "Togi vs science-based lifters 💀",
+     "url": "https://www.instagram.com/reel/DgaJWRxIQOL/",
+     "postedAt": "2026-12-01T14:02:11+00:00",
+     "music": "VOIDKRUZER - Prayer Instrumental",
+     "kategorie": "momentka",
+     "views": 199
+    },
+    {
+     "at": "2026-12-01T17:30:00+00:00",
+     "status": "planned",
+     "clipId": "c_f0260415ef3dd5",
+     "kategorie": "momentka",
+     "title": "togi owes the irs HOW much 😭",
+     "score": 64,
+     "music": "TikTok - Kesha – @internal_ae",
+     "audioId": "26635756519408401",
+     "cats": [
+      "penize"
+     ]
+    },
+    {
+     "at": "2026-12-01T21:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_554ac9cf04e535",
+     "kategorie": "momentka",
+     "title": "Bro admits he doesn't deserve it 😭",
+     "score": 64,
+     "music": "Aphex Twin - QKThr – @raven.amzz",
+     "audioId": "621428443674601",
+     "cats": [
+      "penize",
+      "drama"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "perDay": 3,
+   "slots": [
+    {
+     "at": "2026-12-02T14:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_b9183b96860eb3",
+     "kategorie": "momentka",
+     "title": "Togi doesn't believe in lakes 😭",
+     "score": 64,
+     "music": "Living in the Dark - Myuu – @myuusic",
+     "audioId": "1301995714370720",
+     "cats": []
+    },
+    {
+     "at": "2026-12-02T17:30:00+00:00",
+     "status": "planned",
+     "clipId": "c_1fb04563da6c01",
+     "kategorie": "momentka",
+     "title": "last useful thought: the sequel 💀",
+     "score": 63,
+     "music": "Stayin’ Alive • Bee Gees – @the.vintage.era",
+     "audioId": "623144703039058",
+     "cats": []
+    },
+    {
+     "at": "2026-12-02T21:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_66aab13789cd10",
+     "kategorie": "momentka",
+     "title": "the devil corrupted togi's sd card 😳",
+     "score": 62,
+     "music": "Choi Yu Ree - Wish (Instrumental) – @lemon.socks",
+     "audioId": "734362446128785",
+     "cats": [
+      "drama"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "perDay": 3,
+   "slots": [
+    {
+     "at": "2026-12-03T14:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_b216dcfb13c54a",
+     "kategorie": "momentka",
+     "title": "Jesus dropped a banger 🙏",
+     "score": 62,
+     "music": "Dexter Blood Theme – @cecihone",
+     "audioId": "1154774592785809",
+     "cats": [
+      "drama"
+     ]
+    },
+    {
+     "at": "2026-12-03T17:30:00+00:00",
+     "status": "planned",
+     "clipId": "c_f450b3e606dea5",
+     "kategorie": "momentka",
+     "title": "togi has no plan b 😤",
+     "score": 61,
+     "music": "OMFG - Hello (Soffizlly Flip) – @soffizlly",
+     "audioId": "37034329452847962",
+     "cats": [
+      "penize"
+     ]
+    },
+    {
+     "at": "2026-12-03T21:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_30f8d78faf8032",
+     "kategorie": "momentka",
+     "title": "the flower lady got deported 😭",
+     "score": 61,
+     "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee – @yung_teja",
+     "audioId": "29185282764392025",
+     "cats": []
+    }
+   ]
+  }
+ ],
+ "reels": [
+  {
+   "clipId": "c_7b1ff72da513ce",
+   "title": "Togi vs science-based lifters 💀",
+   "at": "2026-12-01T14:02:11+00:00",
+   "url": "https://www.instagram.com/reel/DgaJWRxIQOL/",
+   "kategorie": "momentka",
+   "score": 65,
+   "music": "VOIDKRUZER - Prayer Instrumental",
+   "artist": "@connordryan",
+   "baked": false,
+   "caption": "science based lifters in shambles💀\n\nclips from kick.com/togi\n\n#togi #gym #bodybuilding #funny",
+   "m": {
+    "views": 199,
+    "reach": 151,
+    "likes": 4,
+    "comments": 0,
+    "shares": 2,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "27230732999887948",
+   "cats": [
+    "gym"
+   ],
+   "h": [
+    [
+     2.5,
+     199
+    ]
+   ]
+  },
+  {
+   "clipId": "c_2b2d28e14bc404",
+   "title": "where togi's $900k actually went 💀",
+   "at": "2026-11-18T14:01:45+00:00",
+   "url": "https://www.instagram.com/reel/Df4q_7BglRy/",
+   "kategorie": "momentka",
+   "score": 65,
+   "music": "Wii Sports Theme • AWJC Media",
+   "artist": "@twilight",
+   "baked": false,
+   "caption": "even he isn't sure it wasn't a scam 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #money #icedcoffeehour",
+   "m": {
+    "views": 20,
+    "reach": 7,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "1057550505685532",
+   "cats": [
+    "penize",
+    "trapas"
+   ],
+   "h": [
+    [
+     5.6,
+     11
+    ],
+    [
+     17.9,
+     12
+    ],
+    [
+     30.0,
+     14
+    ],
+    [
+     36.1,
+     15
+    ],
+    [
+     81.7,
+     16
+    ],
+    [
+     128.9,
+     17
+    ],
+    [
+     225.7,
+     20
+    ]
+   ]
+  },
+  {
+   "clipId": "c_882c521431554b",
+   "title": "Togi's biggest flex of his life 😭",
+   "at": "2026-11-17T21:02:18+00:00",
+   "url": "https://www.instagram.com/reel/Df22WPXD5Ds/",
+   "kategorie": "momentka",
+   "score": 66,
+   "music": "Chopin Nocturne Op. 9 No. 2",
+   "artist": "Mike Block (Producer)",
+   "baked": false,
+   "caption": "do you have a water slide in your backyard dog 💀\n\nclips from kick.com/togi\n\n#togi #flex #funny #mansion",
+   "m": {
+    "views": 149,
+    "reach": 121,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "511385361611273",
+   "cats": [
+    "penize"
+   ],
+   "h": [
+    [
+     4.2,
+     142
+    ],
+    [
+     16.5,
+     144
+    ],
+    [
+     53.1,
+     145
+    ],
+    [
+     98.6,
+     146
+    ],
+    [
+     145.9,
+     148
+    ],
+    [
+     242.7,
+     149
+    ]
+   ]
+  },
+  {
+   "clipId": "c_17cabd8fdcff7c",
+   "title": "bro's legal defense for stealing chickens 😭",
+   "at": "2026-11-17T17:31:42+00:00",
+   "url": "https://www.instagram.com/reel/Df2eOj7Cl4v/",
+   "kategorie": "momentka",
+   "score": 67,
+   "music": "Subway Surfers (Main Theme)",
+   "artist": "@jktgo",
+   "baked": false,
+   "caption": "\"the chicken has its own ideas\" 💀\n\nclips from kick.com/togi\n\n#togi #funny #schemeland #memes",
+   "m": {
+    "views": 174,
+    "reach": 132,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "29105845065673792",
+   "cats": [
+    "jidlo"
+   ],
+   "h": [
+    [
+     7.7,
+     169
+    ],
+    [
+     56.6,
+     170
+    ],
+    [
+     102.2,
+     171
+    ],
+    [
+     149.4,
+     173
+    ],
+    [
+     246.2,
+     174
+    ]
+   ]
+  },
+  {
+   "clipId": "c_64207e417ec6c5",
+   "title": "when the watch guy says \"super cheap\" 😭",
+   "at": "2026-11-17T14:05:49+00:00",
+   "url": "https://www.instagram.com/reel/Df2GrPAnXx7/",
+   "kategorie": "momentka",
+   "score": 67,
+   "music": "OMFG - Hello (Soffizlly Flip)",
+   "artist": "@soffizlly",
+   "baked": false,
+   "caption": "$40k is super cheap apparently☠️\n\nclips from kick.com/togi\n\n#togi #watches #money #funny",
+   "m": {
+    "views": 201,
+    "reach": 126,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "37034329452847962",
+   "cats": [
+    "penize"
+   ],
+   "h": [
+    [
+     1.3,
+     187
+    ],
+    [
+     11.2,
+     197
+    ],
+    [
+     60.0,
+     198
+    ],
+    [
+     105.6,
+     199
+    ],
+    [
+     159.0,
+     200
+    ],
+    [
+     249.6,
+     201
+    ]
+   ]
+  },
+  {
+   "clipId": "c_63c49bcd85db42",
+   "title": "bro spent $400 on a yo-yo 😭",
+   "at": "2026-11-16T21:02:38+00:00",
+   "url": "https://www.instagram.com/reel/Df0RkxGCf9f/",
+   "kategorie": "momentka",
+   "score": 68,
+   "music": "The One That Got Away - Katy Perry",
+   "artist": "@dkajies.sketsa",
+   "baked": false,
+   "caption": "priorities 💀\n\nclips from kick.com/togi\n\n#togi #funny #gym",
+   "m": {
+    "views": 202,
+    "reach": 134,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "26362560926774085",
+   "cats": [
+    "penize",
+    "gym",
+    "trapas"
+   ],
+   "h": [
+    [
+     0.0,
+     0
+    ],
+    [
+     6.0,
+     195
+    ],
+    [
+     18.4,
+     198
+    ],
+    [
+     40.5,
+     199
+    ],
+    [
+     77.1,
+     200
+    ],
+    [
+     122.6,
+     201
+    ],
+    [
+     176.0,
+     202
+    ]
+   ]
+  },
+  {
+   "clipId": "c_277d505870a5b8",
+   "title": "$10M or the best physique ever? 😂",
+   "at": "2026-11-16T17:35:17+00:00",
+   "url": "https://www.instagram.com/reel/Dfz52dnkcMF/",
+   "kategorie": "momentka",
+   "score": 68,
+   "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee",
+   "artist": "@yung_teja",
+   "baked": false,
+   "caption": "'anyone can make 10 million' 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #gym #bodybuilding",
+   "m": {
+    "views": 196,
+    "reach": 124,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "29185282764392025",
+   "cats": [
+    "penize",
+    "gym"
+   ],
+   "h": [
+    [
+     3.4,
+     182
+    ],
+    [
+     21.9,
+     187
+    ],
+    [
+     80.5,
+     189
+    ],
+    [
+     101.4,
+     190
+    ],
+    [
+     126.1,
+     194
+    ],
+    [
+     179.5,
+     195
+    ],
+    [
+     245.7,
+     196
+    ]
+   ]
+  },
+  {
+   "clipId": "c_7a9ee8f5274581",
+   "title": "why togi is the evil sam sulek 💀",
+   "at": "2026-11-16T14:02:07+00:00",
+   "url": "https://www.instagram.com/reel/DfzhbU7k3ys/",
+   "kategorie": "momentka",
+   "score": 68,
+   "music": "Choi Yu Ree - Wish (Instrumental)",
+   "artist": "@lemon.socks",
+   "baked": false,
+   "caption": "same gym, different degree 😭\n\nclips from kick.com/togi\n\n#togi #samsulek #gymtok #togiclips",
+   "m": {
+    "views": 192,
+    "reach": 143,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "734362446128785",
+   "cats": [
+    "gym",
+    "drama"
+   ],
+   "h": [
+    [
+     0.7,
+     90
+    ],
+    [
+     6.9,
+     187
+    ],
+    [
+     25.4,
+     189
+    ],
+    [
+     84.1,
+     190
+    ],
+    [
+     129.6,
+     191
+    ],
+    [
+     183.0,
+     192
+    ]
+   ]
+  },
+  {
+   "clipId": "c_827774abd3948d",
+   "title": "togi rating his own finances 💀",
+   "at": "2026-11-15T21:01:28+00:00",
+   "url": "https://www.instagram.com/reel/DfxsptMHOyD/",
+   "kategorie": "momentka",
+   "score": 70,
+   "music": "TikTok - Kesha",
+   "artist": "@internal_ae",
+   "baked": false,
+   "caption": "outperforming warren buffett btw 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #money #warrenbuffett",
+   "m": {
+    "views": 183,
+    "reach": 126,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "26635756519408401",
+   "cats": [
+    "penize"
+   ],
+   "h": [
+    [
+     5.3,
+     175
+    ],
+    [
+     17.7,
+     176
+    ],
+    [
+     42.4,
+     178
+    ],
+    [
+     52.2,
+     179
+    ],
+    [
+     101.1,
+     180
+    ],
+    [
+     134.3,
+     181
+    ],
+    [
+     146.7,
+     182
+    ],
+    [
+     200.0,
+     183
+    ]
+   ]
+  },
+  {
+   "clipId": "c_01282e2e49784a",
+   "title": "the guy walking wishes he had a bike…",
+   "at": "2026-11-15T17:31:22+00:00",
+   "url": "https://www.instagram.com/reel/DfxUnnHHGwu/",
+   "kategorie": "momentka",
+   "score": 71,
+   "music": "Chopin Nocturne Op. 9 No. 2",
+   "artist": "Mike Block (Producer)",
+   "baked": false,
+   "caption": "read that again 🙏\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #motivation #mindset",
+   "m": {
+    "views": 153,
+    "reach": 123,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "511385361611273",
+   "cats": [
+    "drama"
+   ],
+   "h": [
+    [
+     2.7,
+     49
+    ],
+    [
+     8.8,
+     137
+    ],
+    [
+     27.4,
+     138
+    ],
+    [
+     45.9,
+     140
+    ],
+    [
+     55.8,
+     144
+    ],
+    [
+     68.1,
+     145
+    ],
+    [
+     92.5,
+     146
+    ],
+    [
+     98.5,
+     147
+    ],
+    [
+     104.6,
+     149
+    ],
+    [
+     150.2,
+     150
+    ],
+    [
+     203.5,
+     151
+    ],
+    [
+     294.2,
+     153
+    ]
+   ]
+  },
+  {
+   "clipId": "c_54394f5444843b",
+   "title": "Most honest fitness influencer 😭",
+   "at": "2026-11-15T14:02:15+00:00",
+   "url": "https://www.instagram.com/reel/Dfw8omRgjlX/",
+   "kategorie": "momentka",
+   "score": 72,
+   "music": "Living in the Dark - Myuu",
+   "artist": "@myuusic",
+   "baked": false,
+   "caption": "his meal plan lasted 3 seconds 😭\n\nclips from kick.com/togi\n\n#togi #gym #fitness #funny",
+   "m": {
+    "views": 25,
+    "reach": 7,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "1301995714370720",
+   "cats": [],
+   "h": [
+    [
+     6.2,
+     13
+    ],
+    [
+     12.3,
+     18
+    ],
+    [
+     30.9,
+     20
+    ],
+    [
+     49.4,
+     22
+    ],
+    [
+     108.1,
+     23
+    ],
+    [
+     153.6,
+     24
+    ],
+    [
+     207.0,
+     25
+    ]
+   ]
+  },
+  {
+   "clipId": "c_1e43a0720d411a",
+   "title": "togi got told he has petite bones 😭",
+   "at": "2026-11-14T21:02:27+00:00",
+   "url": "https://www.instagram.com/reel/DfvH95mAhJw/",
+   "kategorie": "momentka",
+   "score": 72,
+   "music": "Housewife",
+   "artist": "Tate McRae",
+   "baked": false,
+   "caption": "small wrist allegations💀\n\nclips from kick.com/togi\n\n#togi #gym #funny #gymhumor",
+   "m": {
+    "views": 187,
+    "reach": 130,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "1501269788724597",
+   "cats": [],
+   "h": [
+    [
+     23.2,
+     181
+    ],
+    [
+     47.9,
+     182
+    ],
+    [
+     66.4,
+     184
+    ],
+    [
+     125.1,
+     185
+    ],
+    [
+     170.6,
+     186
+    ],
+    [
+     224.0,
+     187
+    ]
+   ]
+  },
+  {
+   "clipId": "c_8e598b9dec1675",
+   "title": "his jeweler made him buy a house 😭",
+   "at": "2026-11-14T17:35:08+00:00",
+   "url": "https://www.instagram.com/reel/DfuwQWbFV78/",
+   "kategorie": "momentka",
+   "score": 72,
+   "music": "Housewife",
+   "artist": "Tate McRae",
+   "baked": false,
+   "caption": "$2m on jewelry and cars, zero houses 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #money #jewelry",
+   "m": {
+    "views": 204,
+    "reach": 133,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "1501269788724597",
+   "cats": [],
+   "h": [
+    [
+     26.6,
+     198
+    ],
+    [
+     69.9,
+     200
+    ],
+    [
+     98.0,
+     201
+    ],
+    [
+     128.5,
+     202
+    ],
+    [
+     174.1,
+     203
+    ],
+    [
+     227.5,
+     204
+    ]
+   ]
+  },
+  {
+   "clipId": "c_bbb9741c68c2f4",
+   "title": "togi's iq test results 😭",
+   "at": "2026-11-14T14:02:04+00:00",
+   "url": "https://www.instagram.com/reel/DfuX08GmQ6g/",
+   "kategorie": "momentka",
+   "score": 72,
+   "music": "Housewife",
+   "artist": "Tate McRae",
+   "baked": false,
+   "caption": "79 and still richer than all of us 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #iqtest #podcast",
+   "m": {
+    "views": 270,
+    "reach": 163,
+    "likes": 4,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "1501269788724597",
+   "cats": [],
+   "h": [
+    [
+     30.2,
+     225
+    ],
+    [
+     36.3,
+     227
+    ],
+    [
+     73.4,
+     228
+    ],
+    [
+     132.1,
+     229
+    ],
+    [
+     153.0,
+     233
+    ],
+    [
+     159.1,
+     235
+    ],
+    [
+     177.6,
+     238
+    ],
+    [
+     184.0,
+     241
+    ],
+    [
+     208.6,
+     244
+    ],
+    [
+     218.1,
+     245
+    ],
+    [
+     224.9,
+     246
+    ],
+    [
+     231.0,
+     248
+    ],
+    [
+     251.0,
+     249
+    ],
+    [
+     257.1,
+     255
+    ],
+    [
+     285.1,
+     256
+    ],
+    [
+     291.2,
+     257
+    ],
+    [
+     303.4,
+     258
+    ],
+    [
+     321.7,
+     260
+    ],
+    [
+     327.8,
+     262
+    ],
+    [
+     358.4,
+     263
+    ],
+    [
+     370.7,
+     266
+    ],
+    [
+     389.2,
+     270
+    ]
+   ]
+  },
+  {
+   "clipId": "c_095bd8e55eda3d",
+   "title": "togi's morning starts at 9pm 😭",
+   "at": "2026-11-12T21:02:26+00:00",
+   "url": "https://www.instagram.com/reel/Dfp-X-QFXOj/",
+   "kategorie": "momentka",
+   "score": 72,
+   "music": "Housewife",
+   "artist": "Tate McRae",
+   "baked": false,
+   "caption": "sleep schedule of a champion 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #gymbro #vlog",
+   "m": {
+    "views": 266,
+    "reach": 166,
+    "likes": 5,
+    "comments": 0,
+    "shares": 6,
+    "saved": 1
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "1501269788724597",
+   "cats": [],
+   "h": [
+    [
+     71.2,
+     222
+    ],
+    [
+     102.0,
+     224
+    ],
+    [
+     114.4,
+     225
+    ],
+    [
+     154.9,
+     226
+    ],
+    [
+     167.0,
+     231
+    ],
+    [
+     173.1,
+     234
+    ],
+    [
+     194.0,
+     235
+    ],
+    [
+     212.4,
+     239
+    ],
+    [
+     218.6,
+     243
+    ],
+    [
+     225.0,
+     244
+    ],
+    [
+     237.2,
+     245
+    ],
+    [
+     255.7,
+     247
+    ],
+    [
+     272.0,
+     251
+    ],
+    [
+     332.2,
+     252
+    ],
+    [
+     338.2,
+     253
+    ],
+    [
+     356.6,
+     254
+    ],
+    [
+     362.7,
+     256
+    ],
+    [
+     393.2,
+     257
+    ],
+    [
+     405.5,
+     258
+    ],
+    [
+     439.1,
+     259
+    ],
+    [
+     445.3,
+     260
+    ],
+    [
+     451.4,
+     266
+    ]
+   ]
+  },
+  {
+   "clipId": "c_88d0a82c84d2b9",
+   "title": "Bro needs a small loan 😭",
+   "at": "2026-11-12T17:31:48+00:00",
+   "url": "https://www.instagram.com/reel/DfpmRfWDjdU/",
+   "kategorie": "momentka",
+   "score": 73,
+   "music": "Work hard, dream big",
+   "artist": "Blues369",
+   "baked": false,
+   "caption": "just a little bit of money💀\n\nclips from kick.com/togi\n\n#togi #money #rich #funny",
+   "m": {
+    "views": 244,
+    "reach": 150,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "1354603606762864",
+   "cats": [],
+   "h": [
+    [
+     74.7,
+     239
+    ],
+    [
+     176.6,
+     242
+    ],
+    [
+     275.5,
+     243
+    ],
+    [
+     366.2,
+     244
+    ]
+   ]
+  },
+  {
+   "clipId": "c_caf0ea7400ef20",
+   "title": "why togi dressed as miles morales 😭",
+   "at": "2026-11-12T14:00:51+00:00",
+   "url": "https://www.instagram.com/reel/DfpOJVTJfs5/",
+   "kategorie": "momentka",
+   "score": 73,
+   "music": "",
+   "artist": "",
+   "baked": false,
+   "caption": "he really said it with his chest 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #podcast",
+   "m": {
+    "views": 244,
+    "reach": 144,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "",
+   "cats": [],
+   "h": [
+    [
+     78.2,
+     240
+    ],
+    [
+     137.4,
+     241
+    ],
+    [
+     180.1,
+     242
+    ],
+    [
+     279.0,
+     243
+    ],
+    [
+     369.7,
+     244
+    ]
+   ]
+  },
+  {
+   "clipId": "c_16d2e6f61cbf77",
+   "title": "god exposed togi on camera 😭",
+   "at": "2026-11-11T21:00:53+00:00",
+   "url": "https://www.instagram.com/reel/DfnZa5Pv2yY/",
+   "kategorie": "momentka",
+   "score": 73,
+   "music": "",
+   "artist": "",
+   "baked": false,
+   "caption": "the random bible page said it all 😭✌️\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #vegas #bible",
+   "m": {
+    "views": 141,
+    "reach": 111,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "",
+   "cats": [],
+   "h": [
+    [
+     95.2,
+     135
+    ],
+    [
+     172.8,
+     136
+    ],
+    [
+     197.1,
+     137
+    ],
+    [
+     205.7,
+     138
+    ],
+    [
+     296.0,
+     139
+    ],
+    [
+     309.8,
+     140
+    ],
+    [
+     386.7,
+     141
+    ]
+   ]
+  },
+  {
+   "clipId": "c_68d1453f62c0b6",
+   "title": "they gave togi a secret IQ test 💀",
+   "at": "2026-11-11T17:30:56+00:00",
+   "url": "https://www.instagram.com/reel/DfnBZCHSjEQ/",
+   "kategorie": "momentka",
+   "score": 75,
+   "music": "",
+   "artist": "",
+   "baked": false,
+   "caption": "chatgpt said 47 and he blamed the questions 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #iqtest #icedcoffeehour",
+   "m": {
+    "views": 175,
+    "reach": 117,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "",
+   "cats": [],
+   "h": [
+    [
+     98.7,
+     172
+    ],
+    [
+     200.6,
+     173
+    ],
+    [
+     299.5,
+     174
+    ],
+    [
+     390.2,
+     175
+    ]
+   ]
+  },
+  {
+   "clipId": "c_db7a599ecd6409",
+   "title": "togi's net worth is negative 💀",
+   "at": "2026-11-11T14:02:01+00:00",
+   "url": "https://www.instagram.com/reel/DfmpeidGWKN/",
+   "kategorie": "kombo",
+   "score": 76,
+   "music": "Dracula",
+   "artist": "Tame Impala",
+   "baked": false,
+   "caption": "6.3 million in debt and completely unbothered 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #money #debt",
+   "m": {
+    "views": 172,
+    "reach": 141,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 3
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "1358099786319553",
+   "cats": [],
+   "h": [
+    [
+     102.2,
+     158
+    ],
+    [
+     108.3,
+     159
+    ],
+    [
+     126.9,
+     163
+    ],
+    [
+     161.4,
+     164
+    ],
+    [
+     179.8,
+     165
+    ],
+    [
+     204.1,
+     166
+    ],
+    [
+     212.7,
+     167
+    ],
+    [
+     303.0,
+     170
+    ],
+    [
+     316.8,
+     171
+    ],
+    [
+     393.7,
+     172
+    ]
+   ]
+  },
+  {
+   "clipId": "c_dd4a19359eeb0c",
+   "title": "Skipped the private jet for this 🙏",
+   "at": "2026-11-10T21:01:26+00:00",
+   "url": "https://www.instagram.com/reel/Dfk0oauit-S/",
+   "kategorie": "momentka",
+   "score": 64,
+   "music": "Pump It",
+   "artist": "",
+   "baked": false,
+   "caption": "jump him if he doesn't share😭\n\nclips from kick.com/togi\n\n#togi #privatejet #money #wholesome",
+   "m": {
+    "views": 226,
+    "reach": 157,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "",
+   "cats": [],
+   "h": [
+    [
+     119.2,
+     214
+    ],
+    [
+     125.3,
+     218
+    ],
+    [
+     150.0,
+     219
+    ],
+    [
+     221.1,
+     220
+    ],
+    [
+     285.3,
+     222
+    ],
+    [
+     320.0,
+     224
+    ],
+    [
+     333.8,
+     225
+    ],
+    [
+     410.7,
+     226
+    ]
+   ]
+  },
+  {
+   "clipId": "c_7dbf514d0b82ce",
+   "title": "Bro's first day as Togi's cameraman 😭",
+   "at": "2026-11-10T18:02:04+00:00",
+   "url": "https://www.instagram.com/reel/DfkgJR7lrLd/",
+   "kategorie": "momentka",
+   "score": 58,
+   "music": "Housewife",
+   "artist": "",
+   "baked": false,
+   "caption": "\"it was only 9k so we got you a nice one\"\n\nclips from kick.com/togi",
+   "m": {
+    "views": 165,
+    "reach": 124,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "",
+   "cats": [],
+   "h": [
+    [
+     122.2,
+     161
+    ],
+    [
+     175.2,
+     162
+    ],
+    [
+     224.1,
+     163
+    ],
+    [
+     323.0,
+     164
+    ],
+    [
+     413.7,
+     165
+    ]
+   ]
+  },
+  {
+   "clipId": "c_c5d3c59b1e6564",
+   "title": "How easy your dreams are 😭",
+   "at": "2026-11-10T15:46:51+00:00",
+   "url": "https://www.instagram.com/reel/DfkQrbtOguE/",
+   "kategorie": "momentka",
+   "score": 58,
+   "music": "",
+   "artist": "",
+   "baked": false,
+   "caption": "if they get viewers you'll be fine 💀\n\nclips from kick.com/togi",
+   "m": {
+    "views": 329,
+    "reach": 185,
+    "likes": 4,
+    "comments": 0,
+    "shares": 3,
+    "saved": 0
+   },
+   "mAt": "2026-12-01T16:29:16+00:00",
+   "audioId": "",
+   "cats": [],
+   "h": [
+    [
+     124.4,
+     327
+    ],
+    [
+     226.3,
+     328
+    ],
+    [
+     415.9,
+     329
+    ]
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "audioId": "29185282764392025",
+   "attachId": "29185282764392025",
+   "title": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee",
+   "artist": "@yung_teja",
+   "ms": 22000,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "gym",
+    "chaos",
+    "penize"
+   ],
+   "defCats": [
+    "gym",
+    "chaos"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "1301995714370720",
+   "attachId": "1301995714370720",
+   "title": "Living in the Dark - Myuu",
+   "artist": "@myuusic",
+   "ms": 89999,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "drama",
+    "trapas"
+   ],
+   "defCats": [
+    "drama"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "26362560926774085",
+   "attachId": "26362560926774085",
+   "title": "The One That Got Away - Katy Perry",
+   "artist": "@dkajies.sketsa",
+   "ms": 32706,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "gym",
+    "chaos",
+    "penize"
+   ],
+   "defCats": [
+    "drama",
+    "trapas"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "29105845065673792",
+   "attachId": "29105845065673792",
+   "title": "Subway Surfers (Main Theme)",
+   "artist": "@jktgo",
+   "ms": 42566,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "trapas"
+   ],
+   "defCats": [
+    "chaos",
+    "trapas"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "734362446128785",
+   "attachId": "734362446128785",
+   "title": "Choi Yu Ree - Wish (Instrumental)",
+   "artist": "@lemon.socks",
+   "ms": 90083,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "drama"
+   ],
+   "defCats": [
+    "drama"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "26635756519408401",
+   "attachId": "26635756519408401",
+   "title": "TikTok - Kesha",
+   "artist": "@internal_ae",
+   "ms": 25000,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "penize",
+    "chaos"
+   ],
+   "defCats": [
+    "penize",
+    "chaos"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "27230732999887948",
+   "attachId": "27230732999887948",
+   "title": "VOIDKRUZER - Prayer Instrumental",
+   "artist": "@connordryan",
+   "ms": 81000,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "gym",
+    "drama"
+   ],
+   "defCats": [
+    "gym",
+    "drama"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "1057550505685532",
+   "attachId": "1057550505685532",
+   "title": "Wii Sports Theme • AWJC Media",
+   "artist": "@twilight",
+   "ms": 31112,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "gym",
+    "trapas",
+    "jidlo"
+   ],
+   "defCats": [
+    "gym",
+    "trapas",
+    "jidlo"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "621428443674601",
+   "attachId": "621428443674601",
+   "title": "Aphex Twin - QKThr",
+   "artist": "@raven.amzz",
+   "ms": 54937,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "drama"
+   ],
+   "defCats": [
+    "drama"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "623144703039058",
+   "attachId": "623144703039058",
+   "title": "Stayin’ Alive • Bee Gees",
+   "artist": "@the.vintage.era",
+   "ms": 23171,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "gym",
+    "jidlo"
+   ],
+   "defCats": [
+    "gym",
+    "jidlo"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "1154774592785809",
+   "attachId": "1154774592785809",
+   "title": "Dexter Blood Theme",
+   "artist": "@cecihone",
+   "ms": 30998,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "drama",
+    "chaos"
+   ],
+   "defCats": [
+    "drama",
+    "chaos"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "37034329452847962",
+   "attachId": "37034329452847962",
+   "title": "OMFG - Hello (Soffizlly Flip)",
+   "artist": "@soffizlly",
+   "ms": 46383,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "penize"
+   ],
+   "defCats": [
+    "penize"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "511385361611273",
+   "attachId": "383836292195844",
+   "title": "Chopin Nocturne Op. 9 No. 2",
+   "artist": "Mike Block (Producer)",
+   "ms": 259050,
+   "named": true,
+   "origTitle": "David Spagarini - Nocturne Op.9 No. 2",
+   "cats": [
+    "penize",
+    "drama"
+   ],
+   "defCats": [
+    "penize",
+    "drama"
+   ],
+   "off": false
+  },
+  {
+   "audioId": "686332403966880",
+   "attachId": "686332403966880",
+   "title": "Lil phoebe x melodica",
+   "artist": "@yappersteak",
+   "ms": 10425,
+   "named": false,
+   "origTitle": "",
+   "cats": [
+    "trapas",
+    "jidlo"
+   ],
+   "defCats": [
+    "trapas",
+    "jidlo"
+   ],
+   "off": false
+  }
+ ],
+ "songCats": [
+  {
+   "id": "penize",
+   "label": "Peníze a flex",
+   "emoji": "💸"
+  },
+  {
+   "id": "gym",
+   "label": "Gym a postava",
+   "emoji": "🏋️"
+  },
+  {
+   "id": "jidlo",
+   "label": "Jídlo",
+   "emoji": "🍔"
+  },
+  {
+   "id": "trapas",
+   "label": "Trapas a fail",
+   "emoji": "🙈"
+  },
+  {
+   "id": "chaos",
+   "label": "Chaos a rage",
+   "emoji": "🤯"
+  },
+  {
+   "id": "drama",
+   "label": "Vážná chvíle",
+   "emoji": "🎭"
+  }
+ ],
+ "songsAt": "2026-11-18T01:09:54.908Z",
+ "at": "2026-12-01T16:29:16+00:00"
+}
