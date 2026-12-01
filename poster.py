@@ -663,7 +663,7 @@ def push_plan(rules: Rules, queue: list[dict], posted: list[dict], now: dt.datet
         if done:
             state.update(plan_stub=src, plan_rec=done[0]["id"])
             log(f"KLAPKA teď čte plán z GitHubu: {src}")
-    if state.get("plan_fp") == fp:
+    if state.get("plan_fp") == fp and (ROOT / "plan.json").exists():
         return
     save("plan.json", {**p, "at": iso(now)})
     state["plan_fp"] = fp
