@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 11,
+ "pool": 10,
  "leftAfter": 4,
  "via": "github",
  "days": [
@@ -42,17 +42,14 @@
     },
     {
      "at": "2026-12-01T21:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_554ac9cf04e535",
-     "kategorie": "momentka",
      "title": "Bro admits he doesn't deserve it 😭",
-     "score": 64,
-     "music": "Aphex Twin - QKThr – @raven.amzz",
-     "audioId": "621428443674601",
-     "cats": [
-      "penize",
-      "drama"
-     ]
+     "url": "https://www.instagram.com/reel/Dga5YHplaEq/",
+     "postedAt": "2026-12-01T21:01:32+00:00",
+     "music": "Aphex Twin - QKThr",
+     "kategorie": "momentka",
+     "views": 0
     }
    ]
   },
@@ -142,6 +139,33 @@
   }
  ],
  "reels": [
+  {
+   "clipId": "c_554ac9cf04e535",
+   "title": "Bro admits he doesn't deserve it 😭",
+   "at": "2026-12-01T21:01:32+00:00",
+   "url": "https://www.instagram.com/reel/Dga5YHplaEq/",
+   "kategorie": "momentka",
+   "score": 64,
+   "music": "Aphex Twin - QKThr",
+   "artist": "@raven.amzz",
+   "baked": false,
+   "caption": "most honest rich guy ever 😭\n\nclips from kick.com/togi\n\n#togi #money #funny #trailerpark",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "621428443674601",
+   "cats": [
+    "penize",
+    "drama"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_f0260415ef3dd5",
    "title": "togi owes the irs HOW much 😭",
@@ -1748,5 +1772,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-01T17:32:05+00:00"
+ "at": "2026-12-01T21:01:32+00:00"
 }
