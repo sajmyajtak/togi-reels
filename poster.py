@@ -53,6 +53,17 @@ METRICS_EVERY_H = 6      # měření na Instagramu (zdarma) → posted.json a pl
 METRICS_DB_EVERY_H = 24  # čísla reelů do řádků Klipy v KLAPCE jednou denně
 SONGS_EVERY_S = 6 * 3600  # úpravy Galerie písniček z KLAPKY: přečíst nejvýš jednou za 6 h
 
+# ── Validace (KLAPKA → Autoclipping → Validace) ──────────────
+# Simon 2. 12.: „postuj normálně dalších 10 vybraných videí a pro zbytek…
+# sekci validate… vpravo přijmout, vlevo odmítnout“. Když je v rules.json
+# `validace.on`, smí ven jen klip, který Simon přijal (nebo je v seznamu
+# `predschvaleno`). Odmítnutý nevyjde nikdy. Rozhodnutí leží v Nastavení
+# KLAPKY pod klíčem `validace.klic`; poster je čte stejným voláním Airtable
+# jako Galerii písniček, nejvýš jednou na každý čas postu (≤ 3 volání denně),
+# a kopii drží ve validace.json (vidí ji tým agentů na Macu a slouží jako
+# záloha, když Airtable neodpoví).
+VAL: dict = {}               # {"d": {clip_id: {"d": "ok"|"ne", "at": …, "by": …}}, "at": …}
+
 
 def log(msg: str) -> None:
     print(f"[{dt.datetime.now(dt.timezone.utc):%H:%M:%S}] {msg}", flush=True)
@@ -80,7 +91,7 @@ def git_commit(msg: str) -> None:
     if os.environ.get("POSTER_GIT_COMMIT") != "1":
         return
     run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, check=False, capture_output=True, text=True)
-    run("add", "posted.json", "state.json", "plan.json")
+    run("add", *[f for f in ("posted.json", "state.json", "plan.json", "validace.json") if (ROOT / f).exists()])
     if run("diff", "--cached", "--quiet").returncode == 0:
         return
     run("commit", "-m", msg)
@@ -115,6 +126,10 @@ class Rules:
         self.attribution = d.get("attribution", "")
         self.banned = {str(b).lower().lstrip("#") for b in d.get("banned_tags") or []}
         self.plan_rec = d.get("plan_rec", "")      # řádek plánu v Nastavení (založil ho Mac)
+        val = d.get("validace") or {}
+        self.val_on = bool(val.get("on"))
+        self.val_key = str(val.get("klic") or "clipforge.validace.togi")
+        self.preapproved = set(val.get("predschvaleno") or [])
 
     def slots_on(self, day: dt.date) -> list[dt.datetime]:
         out = []
@@ -124,13 +139,40 @@ class Rules:
         return sorted(out)
 
 
-def pool(queue: list[dict], posted: list[dict], rules: Rules) -> list[dict]:
+def verdict(clip_id: str, rules: Rules) -> str:
+    """Simonovo rozhodnutí ve Validaci: "ok", "ne", nebo "" (ještě neviděl)."""
+    d = ((VAL.get("d") or {}).get(clip_id) or {}).get("d", "")
+    if d in ("ok", "ne"):
+        return d
+    return "ok" if clip_id in rules.preapproved else ""
+
+
+def candidates(queue: list[dict], posted: list[dict], rules: Rules) -> list[dict]:
+    """Všechno, co by šlo ven, kdyby nebylo Validace (nejlepší první)."""
     done = {p["id"] for p in posted}
     # Přestřih už zveřejněného momentu má nové ID, ale stejný nadpis — ven podruhé nesmí.
     titles = {(p.get("title") or "").strip().lower() for p in posted} - {""}
     items = [c for c in queue if c["id"] not in done and int(c.get("score") or 0) >= rules.min_score
              and c.get("ok", True) and (c.get("header") or "").strip().lower() not in titles]
     return sorted(items, key=lambda c: (int(c.get("score") or 0), c.get("created", "")), reverse=True)
+
+
+def pool(queue: list[dict], posted: list[dict], rules: Rules) -> list[dict]:
+    """Co smí ven: odmítnuté nikdy, a když je Validace zapnutá, jen přijaté."""
+    out = []
+    for c in candidates(queue, posted, rules):
+        v = verdict(c["id"], rules)
+        if v == "ne" or (rules.val_on and v != "ok"):
+            continue
+        out.append(c)
+    return out
+
+
+def waiting(queue: list[dict], posted: list[dict], rules: Rules) -> list[dict]:
+    """Klipy, které čekají, až je Simon ve Validaci přijme nebo odmítne."""
+    if not rules.val_on:
+        return []
+    return [c for c in candidates(queue, posted, rules) if not verdict(c["id"], rules)]
 
 
 def last_post_time(posted: list[dict], ig_last: dt.datetime | None) -> dt.datetime | None:
@@ -316,41 +358,51 @@ SONGS_KEY = "clipforge.songs.togi"
 SONG_OVR: dict = {}          # {"cats": {audio_id: [kat]}, "off": [audio_id], "at": …} — plní main ze state
 
 
-def fetch_song_overrides(state: dict) -> None:
-    """Úpravy z Galerie písniček v KLAPCE → state["songs_ovr"]. Nejvýš jednou za SONGS_EVERY_S."""
+def current_slot(rules: Rules, now: dt.datetime) -> str:
+    """Poslední dnešní čas postu, který už nastal ("" = dnes ještě žádný)."""
+    local = now.astimezone(rules.tz)
+    past = [s for s in rules.slots_on(local.date()) if s <= local]
+    return iso(past[-1]) if past else ""
+
+
+def fetch_song_overrides(state: dict, rules: Rules | None = None) -> None:
+    """Úpravy z KLAPKY jedním voláním Airtable: Galerie písniček (nejvýš 1× za SONGS_EVERY_S)
+    → state["songs_ovr"] a Validace (nejvýš 1× na každý čas postu) → validace.json."""
+    now = dt.datetime.now(dt.timezone.utc)
     last = state.get("songs_fetched")
-    if last and (dt.datetime.now(dt.timezone.utc) - parse(last)).total_seconds() < SONGS_EVERY_S:
-        return
+    need_songs = not last or (now - parse(last)).total_seconds() >= SONGS_EVERY_S
+    slot = current_slot(rules, now) if rules and rules.val_on else ""
+    need_val = bool(slot) and state.get("val_slot") != slot
     tok, base = os.environ.get("AIRTABLE_TOKEN"), os.environ.get("KLAPKA_BASE_ID")
-    if not tok or not base:
-        return
-    h = {"Authorization": f"Bearer {tok}"}
-    try:
-        rec, val = state.get("songs_rec"), None
-        if rec:
-            r = requests.get(f"{AIRTABLE}/{base}/{T_SETTINGS}/{rec}", headers=h, timeout=30,
-                             params={"returnFieldsByFieldId": "true"})
-            if r.ok:
-                val = (r.json().get("fields") or {}).get(F_SET_VAL, "")
-            else:
-                rec = None
-        if not rec:
-            r = requests.get(f"{AIRTABLE}/{base}/{T_SETTINGS}", headers=h, timeout=30,
-                             params={"returnFieldsByFieldId": "true", "pageSize": 1,
-                                     "filterByFormula": f"{{Klíč}}='{SONGS_KEY}'"})
-            rows = r.json().get("records", []) if r.ok else []
-            if rows:
-                rec, val = rows[0]["id"], (rows[0].get("fields") or {}).get(F_SET_VAL, "")
-        state["songs_fetched"] = iso(dt.datetime.now(dt.timezone.utc))
-        if rec:
-            state["songs_rec"] = rec
-        if val:
-            ovr = json.loads(val)
-            if ovr != state.get("songs_ovr"):
-                log(f"galerie písniček z KLAPKY: {len(ovr.get('cats') or {})} zařazených, {len(ovr.get('off') or [])} vypnutých")
-            state["songs_ovr"] = ovr
-    except (requests.RequestException, ValueError) as exc:
-        log(f"galerie písniček z KLAPKY nejde načíst: {str(exc)[:120]}")
+    if (need_songs or need_val) and tok and base:
+        keys = [SONGS_KEY] + ([rules.val_key] if rules and rules.val_on else [])
+        formula = "OR(" + ",".join(f"{{Klíč}}='{k}'" for k in keys) + ")"
+        try:
+            r = requests.get(f"{AIRTABLE}/{base}/{T_SETTINGS}", timeout=30,
+                             headers={"Authorization": f"Bearer {tok}"},
+                             params={"returnFieldsByFieldId": "true", "pageSize": 10, "filterByFormula": formula})
+            r.raise_for_status()
+            got = {(x.get("fields") or {}).get(F_SET_KEY, ""): (x.get("fields") or {}).get(F_SET_VAL, "")
+                   for x in r.json().get("records", [])}
+            state["songs_fetched"] = iso(now)
+            if got.get(SONGS_KEY):
+                ovr = json.loads(got[SONGS_KEY])
+                if ovr != state.get("songs_ovr"):
+                    log(f"galerie písniček z KLAPKY: {len(ovr.get('cats') or {})} zařazených, {len(ovr.get('off') or [])} vypnutých")
+                state["songs_ovr"] = ovr
+            if rules and rules.val_on:
+                val = json.loads(got.get(rules.val_key) or "{}")
+                dec = val.get("d") if isinstance(val.get("d"), dict) else {}
+                if dec != (VAL.get("d") or {}):
+                    n_ok = sum(1 for v in dec.values() if (v or {}).get("d") == "ok")
+                    log(f"validace z KLAPKY: přijato {n_ok}, odmítnuto {len(dec) - n_ok}")
+                    VAL.clear()
+                    VAL.update({"d": dec, "at": val.get("at", ""), "fetched": iso(now)})
+                    save("validace.json", VAL)
+        except (requests.RequestException, ValueError) as exc:
+            log(f"úpravy z KLAPKY nejde načíst: {str(exc)[:120]} — beru poslední známé")
+        if need_val:
+            state["val_slot"] = slot      # i při chybě: další pokus až u dalšího času (šetří Airtable)
     SONG_OVR.clear()
     SONG_OVR.update(state.get("songs_ovr") or {})
 
@@ -598,6 +650,7 @@ def plan(rules: Rules, queue: list[dict], posted: list[dict], now: dt.datetime, 
     return {"target": "togi", "platform": "instagram", "account": rules.account, "on": rules.on,
             "tz": str(rules.tz.key), "times": rules.slots, "minScore": rules.min_score,
             "pool": total, "leftAfter": len(left), "via": "github", "days": out,
+            "validace": rules.val_on, "cekaNaValidaci": len(waiting(queue, posted, rules)),
             "reels": reels_summary(posted), **songs_summary(rules, ig)}
 
 
@@ -798,7 +851,9 @@ HOLD_S = 10 * 60
 def post_one(ig: IG, rules: Rules, queue: list[dict], posted: list[dict], dry: bool) -> dict | str | None:
     items = pool(queue, posted, rules)
     if not items:
-        log("zásoba je prázdná — nic k postování")
+        cek = len(waiting(queue, posted, rules))
+        log("zásoba je prázdná — nic k postování"
+            + (f" ({cek} {'klip čeká' if cek == 1 else 'klipů čeká'} na Simona ve Validaci v KLAPCE)" if cek else ""))
         return None
     clip = items[0]
     # Kombo/edit má písničku zapečenou ve videu („původní zvuk“) — druhou
@@ -877,6 +932,8 @@ def main() -> int:
     while True:
         git_pull()
         rules, queue, posted = Rules(load("rules.json", {})), load("queue.json", []), load("posted.json", [])
+        VAL.clear()
+        VAL.update(load("validace.json", {}))
         now = dt.datetime.now(dt.timezone.utc)
         if refresh_metrics(ig, rules, posted, now, state):
             save("posted.json", posted)
@@ -885,7 +942,7 @@ def main() -> int:
         push_plan(rules, queue, posted, now, state, ig)
         why = due(rules, posted, ig.last_post(), now)
         if not why:
-            fetch_song_overrides(state)               # Simonovy úpravy Galerie písniček — jen před postem
+            fetch_song_overrides(state, rules)        # Galerie písniček + Validace z KLAPKY — jen před postem
             entry = post_one(ig, rules, queue, posted, args.dry_run)
             if entry == HOLD:
                 state["held"] = {"at": iso(now), "why": "momentka by byla bez hudby"}

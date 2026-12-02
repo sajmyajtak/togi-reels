@@ -280,5 +280,21 @@
  ],
  "account": "togis_lifestyle",
  "account_rec": "recK1wXWpWb2BtDBr",
- "plan_rec": "recdXIAwyYFkBpfNV"
+ "plan_rec": "recdXIAwyYFkBpfNV",
+ "validace": {
+  "on": true,
+  "klic": "clipforge.validace.togi",
+  "predschvaleno": [
+   "c_b9183b96860eb3",
+   "c_1fb04563da6c01",
+   "c_66aab13789cd10",
+   "c_b216dcfb13c54a",
+   "c_f450b3e606dea5",
+   "c_30f8d78faf8032",
+   "c_1f7835d5bec455",
+   "c_0eb775cbd4b3e6",
+   "c_ff85ca850b0aa9",
+   "c_fafe9bc3789322"
+  ]
+ }
 }
