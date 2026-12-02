@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 10,
+ "pool": 9,
  "leftAfter": 1,
  "via": "github",
  "days": [
@@ -20,14 +20,14 @@
    "slots": [
     {
      "at": "2026-12-02T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_b9183b96860eb3",
-     "kategorie": "momentka",
      "title": "Togi doesn't believe in lakes 😭",
-     "score": 64,
-     "music": "Living in the Dark - Myuu – @myuusic",
-     "audioId": "1301995714370720",
-     "cats": []
+     "url": "https://www.instagram.com/reel/DgcuKHJAVvG/",
+     "postedAt": "2026-12-02T14:02:06+00:00",
+     "music": "Living in the Dark - Myuu",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-02T17:30:00+00:00",
@@ -145,6 +145,30 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_b9183b96860eb3",
+   "title": "Togi doesn't believe in lakes 😭",
+   "at": "2026-12-02T14:02:06+00:00",
+   "url": "https://www.instagram.com/reel/DgcuKHJAVvG/",
+   "kategorie": "momentka",
+   "score": 64,
+   "music": "Living in the Dark - Myuu",
+   "artist": "@myuusic",
+   "baked": false,
+   "caption": "togi cracked the simulation 💀\n\nclips from kick.com/togi\n\n#togi #funny #simulation #memes",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "1301995714370720",
+   "cats": [],
+   "h": []
+  },
   {
    "clipId": "c_554ac9cf04e535",
    "title": "Bro admits he doesn't deserve it 😭",
@@ -1812,5 +1836,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-02T11:23:10+00:00"
+ "at": "2026-12-02T14:02:06+00:00"
 }
