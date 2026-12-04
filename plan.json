@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 6,
+ "pool": 5,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -20,16 +20,14 @@
    "slots": [
     {
      "at": "2026-12-04T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_f450b3e606dea5",
-     "kategorie": "momentka",
      "title": "togi has no plan b 😤",
-     "score": 61,
-     "music": "OMFG - Hello (Soffizlly Flip) – @soffizlly",
-     "audioId": "37034329452847962",
-     "cats": [
-      "penize"
-     ]
+     "url": "https://www.instagram.com/reel/Dgh3tB5FFdp/",
+     "postedAt": "2026-12-04T14:01:54+00:00",
+     "music": "OMFG - Hello (Soffizlly Flip)",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-04T17:30:00+00:00",
@@ -143,6 +141,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_f450b3e606dea5",
+   "title": "togi has no plan b 😤",
+   "at": "2026-12-04T14:01:54+00:00",
+   "url": "https://www.instagram.com/reel/Dgh3tB5FFdp/",
+   "kategorie": "momentka",
+   "score": 61,
+   "music": "OMFG - Hello (Soffizlly Flip)",
+   "artist": "@soffizlly",
+   "baked": false,
+   "caption": "plan a squared 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #financialaudit #mindset",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "37034329452847962",
+   "cats": [
+    "penize"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_b216dcfb13c54a",
    "title": "Jesus dropped a banger 🙏",
@@ -1962,5 +1986,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-04T10:14:02+00:00"
+ "at": "2026-12-04T14:01:54+00:00"
 }
