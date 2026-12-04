@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 5,
+ "pool": 4,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -31,14 +31,14 @@
     },
     {
      "at": "2026-12-04T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_30f8d78faf8032",
-     "kategorie": "momentka",
      "title": "the flower lady got deported 😭",
-     "score": 61,
-     "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee – @yung_teja",
-     "audioId": "29185282764392025",
-     "cats": []
+     "url": "https://www.instagram.com/reel/DgiPuawlZXt/",
+     "postedAt": "2026-12-04T17:31:28+00:00",
+     "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-04T21:00:00+00:00",
@@ -141,6 +141,30 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_30f8d78faf8032",
+   "title": "the flower lady got deported 😭",
+   "at": "2026-12-04T17:31:28+00:00",
+   "url": "https://www.instagram.com/reel/DgiPuawlZXt/",
+   "kategorie": "momentka",
+   "score": 61,
+   "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee",
+   "artist": "@yung_teja",
+   "baked": false,
+   "caption": "now it's his responsibility 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #vegas",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "29185282764392025",
+   "cats": [],
+   "h": []
+  },
   {
    "clipId": "c_f450b3e606dea5",
    "title": "togi has no plan b 😤",
@@ -1995,5 +2019,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-04T16:23:06+00:00"
+ "at": "2026-12-04T17:31:29+00:00"
 }
