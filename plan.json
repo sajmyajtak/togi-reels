@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 2,
+ "pool": 1,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -42,16 +42,14 @@
     },
     {
      "at": "2026-12-05T21:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_ff85ca850b0aa9",
-     "kategorie": "momentka",
      "title": "\"Watches are a good investment\" 💀",
-     "score": 60,
-     "music": "The One That Got Away - Katy Perry – @dkajies.sketsa",
-     "audioId": "26362560926774085",
-     "cats": [
-      "penize"
-     ]
+     "url": "https://www.instagram.com/reel/DglMk3Jkgxl/",
+     "postedAt": "2026-12-05T21:01:35+00:00",
+     "music": "The One That Got Away - Katy Perry",
+     "kategorie": "momentka",
+     "views": 0
     }
    ]
   },
@@ -139,6 +137,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_ff85ca850b0aa9",
+   "title": "\"Watches are a good investment\" 💀",
+   "at": "2026-12-05T21:01:35+00:00",
+   "url": "https://www.instagram.com/reel/DglMk3Jkgxl/",
+   "kategorie": "momentka",
+   "score": 60,
+   "music": "The One That Got Away - Katy Perry",
+   "artist": "@dkajies.sketsa",
+   "baked": false,
+   "caption": "bro lost 45k in one phone call☠️\n\nclips from kick.com/togi\n\n#togi #rolex #watches #money",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "26362560926774085",
+   "cats": [
+    "penize"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_0eb775cbd4b3e6",
    "title": "togi's dating advice is undefeated 😭",
@@ -2110,5 +2134,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-05T20:30:37+00:00"
+ "at": "2026-12-05T21:01:36+00:00"
 }
