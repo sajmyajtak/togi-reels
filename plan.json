@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 3,
+ "pool": 2,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -31,16 +31,14 @@
     },
     {
      "at": "2026-12-05T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_0eb775cbd4b3e6",
-     "kategorie": "momentka",
      "title": "togi's dating advice is undefeated 😭",
-     "score": 60,
-     "music": "Subway Surfers (Main Theme) – @jktgo",
-     "audioId": "29105845065673792",
-     "cats": [
-      "trapas"
-     ]
+     "url": "https://www.instagram.com/reel/Dgk0leklE8U/",
+     "postedAt": "2026-12-05T17:32:01+00:00",
+     "music": "Subway Surfers (Main Theme)",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-05T21:00:00+00:00",
@@ -141,6 +139,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_0eb775cbd4b3e6",
+   "title": "togi's dating advice is undefeated 😭",
+   "at": "2026-12-05T17:32:01+00:00",
+   "url": "https://www.instagram.com/reel/Dgk0leklE8U/",
+   "kategorie": "momentka",
+   "score": 60,
+   "music": "Subway Surfers (Main Theme)",
+   "artist": "@jktgo",
+   "baked": false,
+   "caption": "have you ever asked a fish how to catch a fish 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #datingadvice #icedcoffeehour",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "29105845065673792",
+   "cats": [
+    "trapas"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_1f7835d5bec455",
    "title": "2, 4, 8, 16... togi says 20 😭",
@@ -2069,5 +2093,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-05T14:21:00+00:00"
+ "at": "2026-12-05T17:32:01+00:00"
 }

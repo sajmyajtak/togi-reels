@@ -1,5 +1,5 @@
 {
- "plan_fp": "df88f249cc61de9695c1d69018572e15ce2d06a7",
+ "plan_fp": "bc32f9cc9e685b90f75e740c2006492c4e5dbaeb",
  "plan_rec": "recdXIAwyYFkBpfNV",
  "followers": 10,
  "metrics_at": "2026-12-05T14:21:00+00:00",
@@ -7,7 +7,7 @@
   "at": "2026-11-30T19:12:40+00:00",
   "why": "momentka by byla bez hudby"
  },
- "songs_fetched": "2026-12-05T14:00:20+00:00",
+ "songs_fetched": "2026-12-05T17:30:20+00:00",
  "songs_rec": "recdhdPlmFSxv0PkY",
  "songs_ovr": {
   "v": 1,
@@ -35,5 +35,5 @@
  },
  "plan_stub": "https://raw.githubusercontent.com/sajmyajtak/togi-reels/main/plan.json",
  "metrics_db_at": "2026-12-05T02:03:10+00:00",
- "val_slot": "2026-12-05T14:00:00+00:00"
+ "val_slot": "2026-12-05T17:30:00+00:00"
 }
