@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 4,
+ "pool": 3,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -20,14 +20,14 @@
    "slots": [
     {
      "at": "2026-12-05T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_1f7835d5bec455",
-     "kategorie": "kombo",
      "title": "2, 4, 8, 16... togi says 20 😭",
-     "score": 61,
-     "music": "Part Of Me (hardstyle) — Katy Perry (ve videu)",
-     "audioId": "",
-     "cats": []
+     "url": "https://www.instagram.com/reel/Dgkcb36gKrZ/",
+     "postedAt": "2026-12-05T14:00:57+00:00",
+     "music": "Part Of Me (hardstyle) — Katy Perry",
+     "kategorie": "kombo",
+     "views": 0
     },
     {
      "at": "2026-12-05T17:30:00+00:00",
@@ -141,6 +141,30 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_1f7835d5bec455",
+   "title": "2, 4, 8, 16... togi says 20 😭",
+   "at": "2026-12-05T14:00:57+00:00",
+   "url": "https://www.instagram.com/reel/Dgkcb36gKrZ/",
+   "kategorie": "kombo",
+   "score": 61,
+   "music": "Part Of Me (hardstyle) — Katy Perry",
+   "artist": "",
+   "baked": true,
+   "caption": "math is not his strongest subject 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #podcast",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "",
+   "cats": [],
+   "h": []
+  },
   {
    "clipId": "c_30f8d78faf8032",
    "title": "the flower lady got deported 😭",
@@ -2040,5 +2064,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-05T08:12:21+00:00"
+ "at": "2026-12-05T14:00:58+00:00"
 }
