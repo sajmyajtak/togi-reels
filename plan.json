@@ -15,45 +15,6 @@
  "via": "github",
  "days": [
   {
-   "date": "2026-12-05",
-   "perDay": 3,
-   "slots": [
-    {
-     "at": "2026-12-05T14:00:00+00:00",
-     "status": "published",
-     "clipId": "c_1f7835d5bec455",
-     "title": "2, 4, 8, 16... togi says 20 😭",
-     "url": "https://www.instagram.com/reel/Dgkcb36gKrZ/",
-     "postedAt": "2026-12-05T14:00:57+00:00",
-     "music": "Part Of Me (hardstyle) — Katy Perry",
-     "kategorie": "kombo",
-     "views": 141
-    },
-    {
-     "at": "2026-12-05T17:30:00+00:00",
-     "status": "published",
-     "clipId": "c_0eb775cbd4b3e6",
-     "title": "togi's dating advice is undefeated 😭",
-     "url": "https://www.instagram.com/reel/Dgk0leklE8U/",
-     "postedAt": "2026-12-05T17:32:01+00:00",
-     "music": "Subway Surfers (Main Theme)",
-     "kategorie": "momentka",
-     "views": 205
-    },
-    {
-     "at": "2026-12-05T21:00:00+00:00",
-     "status": "published",
-     "clipId": "c_ff85ca850b0aa9",
-     "title": "\"Watches are a good investment\" 💀",
-     "url": "https://www.instagram.com/reel/DglMk3Jkgxl/",
-     "postedAt": "2026-12-05T21:01:35+00:00",
-     "music": "The One That Got Away - Katy Perry",
-     "kategorie": "momentka",
-     "views": 0
-    }
-   ]
-  },
-  {
    "date": "2026-12-06",
    "perDay": 3,
    "slots": [
@@ -122,6 +83,45 @@
     },
     {
      "at": "2026-12-07T21:00:00+00:00",
+     "status": "empty",
+     "clipId": "",
+     "kategorie": "",
+     "title": "",
+     "score": 0,
+     "music": "",
+     "audioId": "",
+     "cats": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "perDay": 3,
+   "slots": [
+    {
+     "at": "2026-12-08T14:00:00+00:00",
+     "status": "empty",
+     "clipId": "",
+     "kategorie": "",
+     "title": "",
+     "score": 0,
+     "music": "",
+     "audioId": "",
+     "cats": []
+    },
+    {
+     "at": "2026-12-08T17:30:00+00:00",
+     "status": "empty",
+     "clipId": "",
+     "kategorie": "",
+     "title": "",
+     "score": 0,
+     "music": "",
+     "audioId": "",
+     "cats": []
+    },
+    {
+     "at": "2026-12-08T21:00:00+00:00",
      "status": "empty",
      "clipId": "",
      "kategorie": "",
@@ -2139,5 +2139,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-05T21:01:54+00:00"
+ "at": "2026-12-06T00:55:38+00:00"
 }
