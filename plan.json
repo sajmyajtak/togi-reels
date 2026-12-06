@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 1,
+ "pool": 0,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -20,16 +20,14 @@
    "slots": [
     {
      "at": "2026-12-06T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_fafe9bc3789322",
-     "kategorie": "momentka",
      "title": "how togi measures loyalty 😭",
-     "score": 58,
-     "music": "Chopin Nocturne Op. 9 No. 2 – Mike Block (Producer)",
-     "audioId": "511385361611273",
-     "cats": [
-      "penize"
-     ]
+     "url": "https://www.instagram.com/reel/DgnBSkuFc6q/",
+     "postedAt": "2026-12-06T14:01:27+00:00",
+     "music": "Chopin Nocturne Op. 9 No. 2",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-06T17:30:00+00:00",
@@ -137,6 +135,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_fafe9bc3789322",
+   "title": "how togi measures loyalty 😭",
+   "at": "2026-12-06T14:01:27+00:00",
+   "url": "https://www.instagram.com/reel/DgnBSkuFc6q/",
+   "kategorie": "momentka",
+   "score": 58,
+   "music": "Chopin Nocturne Op. 9 No. 2",
+   "artist": "Mike Block (Producer)",
+   "baked": false,
+   "caption": "just the vibes 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #financialaudit",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "511385361611273",
+   "cats": [
+    "penize"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_ff85ca850b0aa9",
    "title": "\"Watches are a good investment\" 💀",
@@ -2163,5 +2187,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-06T09:25:34+00:00"
+ "at": "2026-12-06T14:01:27+00:00"
 }
