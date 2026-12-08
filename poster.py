@@ -152,17 +152,23 @@ def candidates(queue: list[dict], posted: list[dict], rules: Rules) -> list[dict
     done = {p["id"] for p in posted}
     # Přestřih už zveřejněného momentu má nové ID, ale stejný nadpis — ven podruhé nesmí.
     titles = {(p.get("title") or "").strip().lower() for p in posted} - {""}
-    items = [c for c in queue if c["id"] not in done and int(c.get("score") or 0) >= rules.min_score
+    # `simon`: klip, který AI nepustila nebo ještě nehodnotila — hranice skóre pro něj
+    # neplatí, rozhoduje Simon ve Validaci (Simon 8. 12.: „všechny zbylé klipy“).
+    items = [c for c in queue if c["id"] not in done
+             and (int(c.get("score") or 0) >= rules.min_score or c.get("simon"))
              and c.get("ok", True) and (c.get("header") or "").strip().lower() not in titles]
-    return sorted(items, key=lambda c: (int(c.get("score") or 0), c.get("created", "")), reverse=True)
+    # schválené AI první, klipy jen pro Simona za nimi (stejné pořadí ukazuje KLAPKA)
+    return sorted(items, key=lambda c: (not c.get("simon"), int(c.get("score") or 0), c.get("created", "")),
+                  reverse=True)
 
 
 def pool(queue: list[dict], posted: list[dict], rules: Rules) -> list[dict]:
-    """Co smí ven: odmítnuté nikdy, a když je Validace zapnutá, jen přijaté."""
+    """Co smí ven: odmítnuté nikdy, a když je Validace zapnutá, jen přijaté.
+    Klip jen pro Simona (`simon`) jen po jeho ✓, i s vypnutou Validací."""
     out = []
     for c in candidates(queue, posted, rules):
         v = verdict(c["id"], rules)
-        if v == "ne" or (rules.val_on and v != "ok"):
+        if v == "ne" or ((rules.val_on or c.get("simon")) and v != "ok"):
             continue
         out.append(c)
     return out
@@ -170,9 +176,8 @@ def pool(queue: list[dict], posted: list[dict], rules: Rules) -> list[dict]:
 
 def waiting(queue: list[dict], posted: list[dict], rules: Rules) -> list[dict]:
     """Klipy, které čekají, až je Simon ve Validaci přijme nebo odmítne."""
-    if not rules.val_on:
-        return []
-    return [c for c in candidates(queue, posted, rules) if not verdict(c["id"], rules)]
+    return [c for c in candidates(queue, posted, rules)
+            if (rules.val_on or c.get("simon")) and not verdict(c["id"], rules)]
 
 
 def last_post_time(posted: list[dict], ig_last: dt.datetime | None) -> dt.datetime | None:
