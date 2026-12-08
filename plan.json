@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 0,
+ "pool": 1,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -20,14 +20,16 @@
    "slots": [
     {
      "at": "2026-12-08T14:00:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
+     "status": "planned",
+     "clipId": "c_a61e85f965536d",
+     "kategorie": "momentka",
+     "title": "Regular Maybach is for day traders 💀",
+     "score": 63,
+     "music": "OMFG - Hello (Soffizlly Flip) – @soffizlly",
+     "audioId": "37034329452847962",
+     "cats": [
+      "penize"
+     ]
     },
     {
      "at": "2026-12-08T17:30:00+00:00",
@@ -133,7 +135,7 @@
   }
  ],
  "validace": true,
- "cekaNaValidaci": 19,
+ "cekaNaValidaci": 18,
  "reels": [
   {
    "clipId": "c_fafe9bc3789322",
@@ -2256,5 +2258,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-08T19:05:45+00:00"
+ "at": "2026-12-08T19:46:14+00:00"
 }
