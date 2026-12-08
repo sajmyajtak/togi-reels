@@ -51,17 +51,15 @@ METRICS_EVERY_H = 6      # měření na Instagramu (zdarma) → posted.json a pl
 # V listopadu ho poster spálil sám (~37 volání denně) a 18. 11. došel → 13 dní bez postů.
 # Proto: plán jde do repa (plan.json, KLAPKA ho čte z GitHubu), do Airtable jen málo a zřídka.
 METRICS_DB_EVERY_H = 24  # čísla reelů do řádků Klipy v KLAPCE jednou denně
-SONGS_EVERY_S = 6 * 3600  # úpravy Galerie písniček z KLAPKY: přečíst nejvýš jednou za 6 h
 
 # ── Validace (KLAPKA → Autoclipping → Validace) ──────────────
 # Simon 2. 12.: „postuj normálně dalších 10 vybraných videí a pro zbytek…
 # sekci validate… vpravo přijmout, vlevo odmítnout“. Když je v rules.json
 # `validace.on`, smí ven jen klip, který Simon přijal (nebo je v seznamu
-# `predschvaleno`). Odmítnutý nevyjde nikdy. Rozhodnutí leží v Nastavení
-# KLAPKY pod klíčem `validace.klic`; poster je čte stejným voláním Airtable
-# jako Galerii písniček, nejvýš jednou na každý čas postu (≤ 3 volání denně),
-# a kopii drží ve validace.json (vidí ji tým agentů na Macu a slouží jako
-# záloha, když Airtable neodpoví).
+# `predschvaleno`). Odmítnutý nevyjde nikdy. Rozhodnutí zapisuje KLAPKA
+# (Simonův Mac, přes gh) přímo do validace.json v tomhle repu — poster ho
+# po každém git pull jen čte a sám ho nikdy nemění. Od 8. 12. bez Airtable
+# (Simon: „myslel jsem, že přes Claude apps bude volání zdarma“).
 VAL: dict = {}               # {"d": {clip_id: {"d": "ok"|"ne", "at": …, "by": …}}, "at": …}
 
 
@@ -91,7 +89,7 @@ def git_commit(msg: str) -> None:
     if os.environ.get("POSTER_GIT_COMMIT") != "1":
         return
     run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, check=False, capture_output=True, text=True)
-    run("add", *[f for f in ("posted.json", "state.json", "plan.json", "validace.json") if (ROOT / f).exists()])
+    run("add", *[f for f in ("posted.json", "state.json", "plan.json") if (ROOT / f).exists()])
     if run("diff", "--cached", "--quiet").returncode == 0:
         return
     run("commit", "-m", msg)
@@ -357,9 +355,8 @@ def _song_pool(ig: "IG", rules: Rules) -> list[dict]:
 # ── Galerie písniček (KLAPKA → Autoclipping → účet → Hudba) ──
 # Simon 15. 11.: „galerie písniček ke každému účtu, roztřídíme je do kategorií,
 # na jaké video se hodí“. Výchozí kategorie a zařazení jsou v rules.json
-# (`categories`, `song_cats`); Simonovy úpravy z KLAPKY leží v Nastavení pod
-# SONGS_KEY a stahují se jen před postem (Airtable free: 1 000 volání/měsíc).
-SONGS_KEY = "clipforge.songs.togi"
+# (`categories`, `song_cats`); Simonovy úpravy z KLAPKY zapisuje KLAPKA do songs.json
+# v tomhle repu (od 8. 12., dřív Airtable `clipforge.songs.togi`).
 SONG_OVR: dict = {}          # {"cats": {audio_id: [kat]}, "off": [audio_id], "at": …} — plní main ze state
 
 
@@ -371,43 +368,23 @@ def current_slot(rules: Rules, now: dt.datetime) -> str:
 
 
 def fetch_song_overrides(state: dict, rules: Rules | None = None) -> None:
-    """Úpravy z KLAPKY jedním voláním Airtable: Galerie písniček (nejvýš 1× za SONGS_EVERY_S)
-    → state["songs_ovr"] a Validace (nejvýš 1× na každý čas postu) → validace.json."""
-    now = dt.datetime.now(dt.timezone.utc)
-    last = state.get("songs_fetched")
-    need_songs = not last or (now - parse(last)).total_seconds() >= SONGS_EVERY_S
-    slot = current_slot(rules, now) if rules and rules.val_on else ""
-    need_val = bool(slot) and state.get("val_slot") != slot
-    tok, base = os.environ.get("AIRTABLE_TOKEN"), os.environ.get("KLAPKA_BASE_ID")
-    if (need_songs or need_val) and tok and base:
-        keys = [SONGS_KEY] + ([rules.val_key] if rules and rules.val_on else [])
-        formula = "OR(" + ",".join(f"{{Klíč}}='{k}'" for k in keys) + ")"
-        try:
-            r = requests.get(f"{AIRTABLE}/{base}/{T_SETTINGS}", timeout=30,
-                             headers={"Authorization": f"Bearer {tok}"},
-                             params={"returnFieldsByFieldId": "true", "pageSize": 10, "filterByFormula": formula})
-            r.raise_for_status()
-            got = {(x.get("fields") or {}).get(F_SET_KEY, ""): (x.get("fields") or {}).get(F_SET_VAL, "")
-                   for x in r.json().get("records", [])}
-            state["songs_fetched"] = iso(now)
-            if got.get(SONGS_KEY):
-                ovr = json.loads(got[SONGS_KEY])
-                if ovr != state.get("songs_ovr"):
-                    log(f"galerie písniček z KLAPKY: {len(ovr.get('cats') or {})} zařazených, {len(ovr.get('off') or [])} vypnutých")
-                state["songs_ovr"] = ovr
-            if rules and rules.val_on:
-                val = json.loads(got.get(rules.val_key) or "{}")
-                dec = val.get("d") if isinstance(val.get("d"), dict) else {}
-                if dec != (VAL.get("d") or {}):
-                    n_ok = sum(1 for v in dec.values() if (v or {}).get("d") == "ok")
-                    log(f"validace z KLAPKY: přijato {n_ok}, odmítnuto {len(dec) - n_ok}")
-                    VAL.clear()
-                    VAL.update({"d": dec, "at": val.get("at", ""), "fetched": iso(now)})
-                    save("validace.json", VAL)
-        except (requests.RequestException, ValueError) as exc:
-            log(f"úpravy z KLAPKY nejde načíst: {str(exc)[:120]} — beru poslední známé")
-        if need_val:
-            state["val_slot"] = slot      # i při chybě: další pokus až u dalšího času (šetří Airtable)
+    """Úpravy z KLAPKY ze souborů v tomhle repu (main je čte po git pull): Galerie písniček
+    ze songs.json → state["songs_ovr"]; Validace už leží ve VAL z validace.json. Žádné Airtable."""
+    try:
+        ovr = load("songs.json", None)
+    except ValueError as exc:
+        ovr = None
+        log(f"songs.json nejde přečíst: {str(exc)[:120]} — beru poslední známé")
+    if isinstance(ovr, dict):
+        if ovr != state.get("songs_ovr"):
+            log(f"galerie písniček z KLAPKY: {len(ovr.get('cats') or {})} zařazených, {len(ovr.get('off') or [])} vypnutých")
+        state["songs_ovr"] = ovr
+    if rules and rules.val_on:
+        dec = VAL.get("d") if isinstance(VAL.get("d"), dict) else {}
+        n_ok = sum(1 for v in dec.values() if (v or {}).get("d") == "ok")
+        if state.get("val_seen") != [n_ok, len(dec)]:
+            log(f"validace z KLAPKY: přijato {n_ok}, odmítnuto {len(dec) - n_ok}")
+            state["val_seen"] = [n_ok, len(dec)]
     SONG_OVR.clear()
     SONG_OVR.update(state.get("songs_ovr") or {})
 
@@ -607,9 +584,13 @@ def airtable(method: str, table: str, records: list[dict]) -> list[dict]:
     tok, base = os.environ.get("AIRTABLE_TOKEN"), os.environ.get("KLAPKA_BASE_ID")
     if not tok or not base or not records:
         return []
-    r = requests.request(method, f"{AIRTABLE}/{base}/{table}", timeout=45,
-                         headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"},
-                         json={"records": records, "typecast": True, "returnFieldsByFieldId": True})
+    try:   # výpadek sítě nesmí shodit běh hned po postu (posted.json by se neuložil → dvojí post)
+        r = requests.request(method, f"{AIRTABLE}/{base}/{table}", timeout=45,
+                             headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"},
+                             json={"records": records, "typecast": True, "returnFieldsByFieldId": True})
+    except requests.RequestException as exc:
+        log(f"Airtable neodpověděl: {str(exc)[:160]}")
+        return []
     if not r.ok:
         log(f"Airtable {r.status_code}: {r.text[:200]}")
         return []
