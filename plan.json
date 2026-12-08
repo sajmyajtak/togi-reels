@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 0,
+ "pool": 2,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -31,25 +31,30 @@
     },
     {
      "at": "2026-12-08T17:30:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
+     "status": "planned",
+     "clipId": "c_2953f5b751a255",
+     "kategorie": "momentka",
+     "title": "togi's vocabulary is below average 😭",
+     "score": 60,
+     "music": "The One That Got Away - Katy Perry – @dkajies.sketsa",
+     "audioId": "26362560926774085",
+     "cats": [
+      "penize"
+     ]
     },
     {
      "at": "2026-12-08T21:00:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
+     "status": "planned",
+     "clipId": "c_1e354a8cf6e56f",
+     "kategorie": "momentka",
+     "title": "togi's most honest take 💀",
+     "score": 57,
+     "music": "Wii Sports Theme • AWJC Media – @twilight",
+     "audioId": "1057550505685532",
+     "cats": [
+      "gym",
+      "drama"
+     ]
     }
    ]
   },
@@ -133,7 +138,7 @@
   }
  ],
  "validace": true,
- "cekaNaValidaci": 18,
+ "cekaNaValidaci": 16,
  "reels": [
   {
    "clipId": "c_a61e85f965536d",
@@ -2282,5 +2287,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-08T19:47:15+00:00"
+ "at": "2026-12-08T19:47:17+00:00"
 }
