@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 2,
+ "pool": 6,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -32,6 +32,19 @@
     {
      "at": "2026-12-08T17:30:00+00:00",
      "status": "planned",
+     "clipId": "c_49bbd492ceb040",
+     "kategorie": "momentka",
+     "title": "togi's greatest weakness is insane 😭",
+     "score": 66,
+     "music": "TikTok - Kesha – @internal_ae",
+     "audioId": "26635756519408401",
+     "cats": [
+      "chaos"
+     ]
+    },
+    {
+     "at": "2026-12-08T21:00:00+00:00",
+     "status": "planned",
      "clipId": "c_2953f5b751a255",
      "kategorie": "momentka",
      "title": "togi's vocabulary is below average 😭",
@@ -41,9 +54,15 @@
      "cats": [
       "penize"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "perDay": 3,
+   "slots": [
     {
-     "at": "2026-12-08T21:00:00+00:00",
+     "at": "2026-12-09T14:00:00+00:00",
      "status": "planned",
      "clipId": "c_1e354a8cf6e56f",
      "kategorie": "momentka",
@@ -55,45 +74,32 @@
       "gym",
       "drama"
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "perDay": 3,
-   "slots": [
-    {
-     "at": "2026-12-09T14:00:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
     },
     {
      "at": "2026-12-09T17:30:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
+     "status": "planned",
+     "clipId": "c_d0948b188c1bd9",
+     "kategorie": "momentka",
+     "title": "togi's daily word limit for women 😭",
+     "score": 56,
+     "music": "Living in the Dark - Myuu – @myuusic",
+     "audioId": "1301995714370720",
+     "cats": [
+      "trapas"
+     ]
     },
     {
      "at": "2026-12-09T21:00:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
+     "status": "planned",
+     "clipId": "c_50bf8cf8f88271",
+     "kategorie": "momentka",
+     "title": "togi's restaurant opening went crazy 😭",
+     "score": 55,
+     "music": "Dexter Blood Theme – @cecihone",
+     "audioId": "1154774592785809",
+     "cats": [
+      "chaos"
+     ]
     }
    ]
   },
@@ -103,13 +109,13 @@
    "slots": [
     {
      "at": "2026-12-10T14:00:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
+     "status": "planned",
+     "clipId": "c_d063208fa07183",
+     "kategorie": "momentka",
+     "title": "togi vs gta 6 players 💀",
+     "score": 38,
+     "music": "VOIDKRUZER - Prayer Instrumental – @connordryan",
+     "audioId": "27230732999887948",
      "cats": []
     },
     {
@@ -138,7 +144,7 @@
   }
  ],
  "validace": true,
- "cekaNaValidaci": 16,
+ "cekaNaValidaci": 10,
  "reels": [
   {
    "clipId": "c_a61e85f965536d",
@@ -2300,5 +2306,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-08T20:27:46+00:00"
+ "at": "2026-12-08T20:48:10+00:00"
 }
