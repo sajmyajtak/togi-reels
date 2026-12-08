@@ -284,6 +284,7 @@
  "validace": {
   "on": true,
   "klic": "clipforge.validace.togi",
+  "vse": true,
   "predschvaleno": [
    "c_b9183b96860eb3",
    "c_1fb04563da6c01",
