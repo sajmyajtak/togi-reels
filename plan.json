@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 13,
+ "pool": 12,
  "leftAfter": 6,
  "via": "github",
  "days": [
@@ -42,16 +42,14 @@
     },
     {
      "at": "2026-12-09T21:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_2953f5b751a255",
-     "kategorie": "momentka",
      "title": "togi's vocabulary is below average 😭",
-     "score": 60,
-     "music": "The One That Got Away - Katy Perry – @dkajies.sketsa",
-     "audioId": "26362560926774085",
-     "cats": [
-      "penize"
-     ]
+     "url": "https://www.instagram.com/reel/DgvfvJ-oUs-/",
+     "postedAt": "2026-12-09T21:01:33+00:00",
+     "music": "The One That Got Away - Katy Perry",
+     "kategorie": "momentka",
+     "views": 0
     }
    ]
   },
@@ -148,6 +146,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_2953f5b751a255",
+   "title": "togi's vocabulary is below average 😭",
+   "at": "2026-12-09T21:01:33+00:00",
+   "url": "https://www.instagram.com/reel/DgvfvJ-oUs-/",
+   "kategorie": "momentka",
+   "score": 60,
+   "music": "The One That Got Away - Katy Perry",
+   "artist": "@dkajies.sketsa",
+   "baked": false,
+   "caption": "dirk or schmirk 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #financialaudit",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "26362560926774085",
+   "cats": [
+    "penize"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_36d29b5d2bdedc",
    "title": "togi's guide to becoming a billionaire 😭",
@@ -2378,5 +2402,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-09T17:51:30+00:00"
+ "at": "2026-12-09T21:01:33+00:00"
 }
