@@ -77,6 +77,32 @@
   "simon": true
  },
  {
+  "id": "c_36d29b5d2bdedc",
+  "asset": "c_36d29b5d2bdedc.mp4",
+  "header": "togi's guide to becoming a billionaire 😭",
+  "caption": "he really got a fortnite tattoo on his back 💀",
+  "hashtags": [
+   "togi",
+   "togiclips",
+   "stoffer",
+   "fortnite",
+   "funny"
+  ],
+  "score": 62,
+  "viral": 40,
+  "edit": 95,
+  "duration_s": 19.8,
+  "created": "2026-12-09T01:59:39+00:00",
+  "klipy_rec": "rectFwKYxO7E2NAyQ",
+  "kategorie": "momentka",
+  "zvuk": "",
+  "hudba": "",
+  "ok": true,
+  "ai": "ne",
+  "ai_proc": "hlídač obsahu: citlivé téma · ⚠ Zmínka o hazardu (gambling) může vadit a vést k omezení dosahu.",
+  "simon": true
+ },
+ {
   "id": "c_2953f5b751a255",
   "asset": "c_2953f5b751a255.mp4",
   "header": "togi's vocabulary is below average 😭",
@@ -436,31 +462,6 @@
   "ok": true,
   "ai": "ceka",
   "ai_proc": "",
-  "simon": true
- },
- {
-  "id": "c_6aa6a09b1dbee6",
-  "asset": "c_6aa6a09b1dbee6.mp4",
-  "header": "togi's guide to becoming a billionaire 😭",
-  "caption": "he really got a fortnite tattoo on his back💀",
-  "hashtags": [
-   "togi",
-   "fortnite",
-   "funny",
-   "tattoo"
-  ],
-  "score": 31,
-  "viral": 0,
-  "edit": 77,
-  "duration_s": 16.2,
-  "created": "2026-12-02T01:27:50+00:00",
-  "klipy_rec": "recvZMUz7ygbkOAw7",
-  "kategorie": "momentka",
-  "zvuk": "",
-  "hudba": "",
-  "ok": true,
-  "ai": "ceka",
-  "ai_proc": "hlídač obsahu: citlivé téma",
   "simon": true
  }
 ]
