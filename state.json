@@ -1,5 +1,5 @@
 {
- "plan_fp": "4855ea0f080c7156804710d543e80eb11a5bce45",
+ "plan_fp": "0a6ccc818fe45a6b382b2694831ad10547693987",
  "plan_rec": "recdXIAwyYFkBpfNV",
  "followers": 11,
  "metrics_at": "2026-12-09T11:46:07+00:00",
@@ -35,5 +35,9 @@
  },
  "plan_stub": "https://raw.githubusercontent.com/sajmyajtak/togi-reels/main/plan.json",
  "metrics_db_at": "2026-12-09T11:46:07+00:00",
- "val_slot": "2026-12-08T17:30:00+00:00"
+ "val_slot": "2026-12-08T17:30:00+00:00",
+ "val_seen": [
+  16,
+  23
+ ]
 }

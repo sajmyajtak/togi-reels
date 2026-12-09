@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 15,
+ "pool": 14,
  "leftAfter": 6,
  "via": "github",
  "days": [
@@ -20,16 +20,14 @@
    "slots": [
     {
      "at": "2026-12-09T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_49bbd492ceb040",
-     "kategorie": "momentka",
      "title": "togi's greatest weakness is insane 😭",
-     "score": 66,
-     "music": "TikTok - Kesha – @internal_ae",
-     "audioId": "26635756519408401",
-     "cats": [
-      "chaos"
-     ]
+     "url": "https://www.instagram.com/reel/DguvxICipHJ/",
+     "postedAt": "2026-12-09T14:02:24+00:00",
+     "music": "TikTok - Kesha",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-09T17:30:00+00:00",
@@ -152,6 +150,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_49bbd492ceb040",
+   "title": "togi's greatest weakness is insane 😭",
+   "at": "2026-12-09T14:02:24+00:00",
+   "url": "https://www.instagram.com/reel/DguvxICipHJ/",
+   "kategorie": "momentka",
+   "score": 66,
+   "music": "TikTok - Kesha",
+   "artist": "@internal_ae",
+   "baked": false,
+   "caption": "never been wrong once (in his head) 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #podcast #funny",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "26635756519408401",
+   "cats": [
+    "chaos"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_a61e85f965536d",
    "title": "Regular Maybach is for day traders 💀",
@@ -2320,5 +2344,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-09T11:46:07+00:00"
+ "at": "2026-12-09T14:02:25+00:00"
 }
