@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 14,
+ "pool": 13,
  "leftAfter": 6,
  "via": "github",
  "days": [
@@ -31,16 +31,14 @@
     },
     {
      "at": "2026-12-09T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_36d29b5d2bdedc",
-     "kategorie": "momentka",
      "title": "togi's guide to becoming a billionaire 😭",
-     "score": 62,
-     "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee – @yung_teja",
-     "audioId": "29185282764392025",
-     "cats": [
-      "penize"
-     ]
+     "url": "https://www.instagram.com/reel/DgvHs-fjEa1/",
+     "postedAt": "2026-12-09T17:31:27+00:00",
+     "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-09T21:00:00+00:00",
@@ -150,6 +148,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_36d29b5d2bdedc",
+   "title": "togi's guide to becoming a billionaire 😭",
+   "at": "2026-12-09T17:31:27+00:00",
+   "url": "https://www.instagram.com/reel/DgvHs-fjEa1/",
+   "kategorie": "momentka",
+   "score": 62,
+   "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee",
+   "artist": "@yung_teja",
+   "baked": false,
+   "caption": "he really got a fortnite tattoo on his back 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #fortnite #funny",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "29185282764392025",
+   "cats": [
+    "penize"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_49bbd492ceb040",
    "title": "togi's greatest weakness is insane 😭",
@@ -2344,5 +2368,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-09T14:02:25+00:00"
+ "at": "2026-12-09T17:31:28+00:00"
 }
