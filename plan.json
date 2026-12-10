@@ -11,48 +11,9 @@
  ],
  "minScore": 55,
  "pool": 12,
- "leftAfter": 6,
+ "leftAfter": 3,
  "via": "github",
  "days": [
-  {
-   "date": "2026-12-09",
-   "perDay": 3,
-   "slots": [
-    {
-     "at": "2026-12-09T14:00:00+00:00",
-     "status": "published",
-     "clipId": "c_49bbd492ceb040",
-     "title": "togi's greatest weakness is insane 😭",
-     "url": "https://www.instagram.com/reel/DguvxICipHJ/",
-     "postedAt": "2026-12-09T14:02:24+00:00",
-     "music": "TikTok - Kesha",
-     "kategorie": "momentka",
-     "views": 173
-    },
-    {
-     "at": "2026-12-09T17:30:00+00:00",
-     "status": "published",
-     "clipId": "c_36d29b5d2bdedc",
-     "title": "togi's guide to becoming a billionaire 😭",
-     "url": "https://www.instagram.com/reel/DgvHs-fjEa1/",
-     "postedAt": "2026-12-09T17:31:27+00:00",
-     "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee",
-     "kategorie": "momentka",
-     "views": 5
-    },
-    {
-     "at": "2026-12-09T21:00:00+00:00",
-     "status": "published",
-     "clipId": "c_2953f5b751a255",
-     "title": "togi's vocabulary is below average 😭",
-     "url": "https://www.instagram.com/reel/DgvfvJ-oUs-/",
-     "postedAt": "2026-12-09T21:01:33+00:00",
-     "music": "The One That Got Away - Katy Perry",
-     "kategorie": "momentka",
-     "views": 0
-    }
-   ]
-  },
   {
    "date": "2026-12-10",
    "perDay": 3,
@@ -141,6 +102,49 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "perDay": 3,
+   "slots": [
+    {
+     "at": "2026-12-12T14:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_d063208fa07183",
+     "kategorie": "momentka",
+     "title": "togi vs gta 6 players 💀",
+     "score": 38,
+     "music": "Aphex Twin - QKThr – @raven.amzz",
+     "audioId": "621428443674601",
+     "cats": []
+    },
+    {
+     "at": "2026-12-12T17:30:00+00:00",
+     "status": "planned",
+     "clipId": "c_acde506e64eab0",
+     "kategorie": "momentka",
+     "title": "togi's bible take in vegas 😭",
+     "score": 38,
+     "music": "Choi Yu Ree - Wish (Instrumental) – @lemon.socks",
+     "audioId": "734362446128785",
+     "cats": [
+      "drama"
+     ]
+    },
+    {
+     "at": "2026-12-12T21:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_5dc74060c6fa13",
+     "kategorie": "momentka",
+     "title": "togi's speeding ticket life hack 💀",
+     "score": 38,
+     "music": "Chopin Nocturne Op. 9 No. 2 – Mike Block (Producer)",
+     "audioId": "511385361611273",
+     "cats": [
+      "penize"
+     ]
+    }
+   ]
   }
  ],
  "validace": true,
@@ -158,19 +162,24 @@
    "baked": false,
    "caption": "dirk or schmirk 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #financialaudit",
    "m": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
+    "views": 10,
+    "reach": 6,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
-    "saved": 0
+    "saved": 1
    },
-   "mAt": "",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "26362560926774085",
    "cats": [
     "penize"
    ],
-   "h": []
+   "h": [
+    [
+     11.5,
+     10
+    ]
+   ]
   },
   {
    "clipId": "c_36d29b5d2bdedc",
@@ -184,14 +193,14 @@
    "baked": false,
    "caption": "he really got a fortnite tattoo on his back 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #fortnite #funny",
    "m": {
-    "views": 5,
-    "reach": 0,
-    "likes": 0,
+    "views": 144,
+    "reach": 112,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "29185282764392025",
    "cats": [
     "penize"
@@ -200,6 +209,10 @@
     [
      0.3,
      5
+    ],
+    [
+     15.0,
+     144
     ]
    ]
   },
@@ -215,14 +228,14 @@
    "baked": false,
    "caption": "never been wrong once (in his head) 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #podcast #funny",
    "m": {
-    "views": 173,
-    "reach": 125,
-    "likes": 1,
+    "views": 176,
+    "reach": 128,
+    "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "26635756519408401",
    "cats": [
     "chaos"
@@ -231,6 +244,10 @@
     [
      3.8,
      173
+    ],
+    [
+     18.5,
+     176
     ]
    ]
   },
@@ -246,14 +263,14 @@
    "baked": false,
    "caption": "bro called a maybach cheap ☠️\n\nclips from kick.com/togi\n\n#togi #maybach #cars #money",
    "m": {
-    "views": 176,
-    "reach": 121,
+    "views": 177,
+    "reach": 122,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "37034329452847962",
    "cats": [
     "penize"
@@ -266,6 +283,10 @@
     [
      9.8,
      176
+    ],
+    [
+     36.8,
+     177
     ]
    ]
   },
@@ -288,7 +309,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "511385361611273",
    "cats": [
     "penize"
@@ -327,7 +348,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "26362560926774085",
    "cats": [
     "penize"
@@ -366,7 +387,7 @@
     "shares": 1,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "29105845065673792",
    "cats": [
     "trapas"
@@ -405,7 +426,7 @@
     "shares": 1,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -446,7 +467,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "29185282764392025",
    "cats": [],
    "h": [
@@ -480,14 +501,14 @@
    "baked": false,
    "caption": "plan a squared 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #financialaudit #mindset",
    "m": {
-    "views": 200,
-    "reach": 153,
+    "views": 202,
+    "reach": 154,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "37034329452847962",
    "cats": [
     "penize"
@@ -508,6 +529,10 @@
     [
      90.1,
      200
+    ],
+    [
+     138.5,
+     202
     ]
    ]
   },
@@ -530,7 +555,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "1154774592785809",
    "cats": [
     "drama"
@@ -569,7 +594,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "734362446128785",
    "cats": [
     "drama"
@@ -604,7 +629,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "623144703039058",
    "cats": [],
    "h": [
@@ -641,7 +666,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "1301995714370720",
    "cats": [],
    "h": [
@@ -682,7 +707,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "621428443674601",
    "cats": [
     "penize",
@@ -730,7 +755,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "26635756519408401",
    "cats": [
     "penize"
@@ -769,7 +794,7 @@
     "shares": 2,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "27230732999887948",
    "cats": [
     "gym"
@@ -816,7 +841,7 @@
     "shares": 1,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "1057550505685532",
    "cats": [
     "penize",
@@ -876,7 +901,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "511385361611273",
    "cats": [
     "penize"
@@ -927,7 +952,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "29105845065673792",
    "cats": [
     "jidlo"
@@ -974,7 +999,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "37034329452847962",
    "cats": [
     "penize"
@@ -1025,7 +1050,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "26362560926774085",
    "cats": [
     "penize",
@@ -1082,7 +1107,7 @@
     "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "29185282764392025",
    "cats": [
     "penize",
@@ -1138,7 +1163,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "734362446128785",
    "cats": [
     "gym",
@@ -1190,7 +1215,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "26635756519408401",
    "cats": [
     "penize"
@@ -1249,7 +1274,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "511385361611273",
    "cats": [
     "drama"
@@ -1324,7 +1349,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "1301995714370720",
    "cats": [],
    "h": [
@@ -1377,7 +1402,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "1501269788724597",
    "cats": [],
    "h": [
@@ -1426,7 +1451,7 @@
     "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "1501269788724597",
    "cats": [],
    "h": [
@@ -1468,21 +1493,17 @@
    "baked": false,
    "caption": "79 and still richer than all of us 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #iqtest #podcast",
    "m": {
-    "views": 285,
-    "reach": 173,
+    "views": 286,
+    "reach": 174,
     "likes": 4,
     "comments": 0,
     "shares": 1,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "1501269788724597",
    "cats": [],
    "h": [
-    [
-     30.2,
-     225
-    ],
     [
      36.3,
      227
@@ -1598,6 +1619,10 @@
     [
      582.4,
      285
+    ],
+    [
+     618.5,
+     286
     ]
    ]
   },
@@ -1620,7 +1645,7 @@
     "shares": 6,
     "saved": 1
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "1501269788724597",
    "cats": [],
    "h": [
@@ -1741,7 +1766,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "1354603606762864",
    "cats": [],
    "h": [
@@ -1782,7 +1807,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -1827,7 +1852,7 @@
     "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -1884,7 +1909,7 @@
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -1925,7 +1950,7 @@
     "shares": 0,
     "saved": 3
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "1358099786319553",
    "cats": [],
    "h": [
@@ -1990,7 +2015,7 @@
     "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -2047,7 +2072,7 @@
     "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -2092,7 +2117,7 @@
     "shares": 3,
     "saved": 0
    },
-   "mAt": "2026-12-09T17:51:30+00:00",
+   "mAt": "2026-12-10T08:33:51+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -2402,5 +2427,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-09T21:01:49+00:00"
+ "at": "2026-12-10T08:33:51+00:00"
 }
