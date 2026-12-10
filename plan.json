@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 10,
+ "pool": 9,
  "leftAfter": 3,
  "via": "github",
  "days": [
@@ -42,16 +42,14 @@
     },
     {
      "at": "2026-12-10T21:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_dc714b8f4fc224",
-     "kategorie": "momentka",
      "title": "togi's new cycle 💀",
-     "score": 74,
-     "music": "VOIDKRUZER - Prayer Instrumental – @connordryan",
-     "audioId": "27230732999887948",
-     "cats": [
-      "gym"
-     ]
+     "url": "https://www.instagram.com/reel/DgyEhq6Bo8r/",
+     "postedAt": "2026-12-10T21:01:30+00:00",
+     "music": "VOIDKRUZER - Prayer Instrumental",
+     "kategorie": "momentka",
+     "views": 0
     }
    ]
   },
@@ -148,6 +146,32 @@
  "validace": true,
  "cekaNaValidaci": 5,
  "reels": [
+  {
+   "clipId": "c_dc714b8f4fc224",
+   "title": "togi's new cycle 💀",
+   "at": "2026-12-10T21:01:30+00:00",
+   "url": "https://www.instagram.com/reel/DgyEhq6Bo8r/",
+   "kategorie": "momentka",
+   "score": 74,
+   "music": "VOIDKRUZER - Prayer Instrumental",
+   "artist": "@connordryan",
+   "baked": false,
+   "caption": "bro just listed it like a grocery list 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #gym #bodybuilding",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "27230732999887948",
+   "cats": [
+    "gym"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_5f53ae4785c98f",
    "title": "togi asked cbum for a sponsorship 😭",
@@ -2504,5 +2528,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-10T20:51:31+00:00"
+ "at": "2026-12-10T21:01:30+00:00"
 }
