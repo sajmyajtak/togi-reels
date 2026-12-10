@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 12,
+ "pool": 11,
  "leftAfter": 3,
  "via": "github",
  "days": [
@@ -20,17 +20,14 @@
    "slots": [
     {
      "at": "2026-12-10T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_1e354a8cf6e56f",
-     "kategorie": "momentka",
      "title": "togi's most honest take 💀",
-     "score": 57,
-     "music": "Wii Sports Theme • AWJC Media – @twilight",
-     "audioId": "1057550505685532",
-     "cats": [
-      "gym",
-      "drama"
-     ]
+     "url": "https://www.instagram.com/reel/DgxUfl1TR0W/",
+     "postedAt": "2026-12-10T14:01:41+00:00",
+     "music": "Wii Sports Theme • AWJC Media",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-10T17:30:00+00:00",
@@ -150,6 +147,33 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_1e354a8cf6e56f",
+   "title": "togi's most honest take 💀",
+   "at": "2026-12-10T14:01:41+00:00",
+   "url": "https://www.instagram.com/reel/DgxUfl1TR0W/",
+   "kategorie": "momentka",
+   "score": 57,
+   "music": "Wii Sports Theme • AWJC Media",
+   "artist": "@twilight",
+   "baked": false,
+   "caption": "he's not holding back 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #gym #real",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "1057550505685532",
+   "cats": [
+    "gym",
+    "drama"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_2953f5b751a255",
    "title": "togi's vocabulary is below average 😭",
@@ -2427,5 +2451,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-10T08:33:51+00:00"
+ "at": "2026-12-10T14:01:42+00:00"
 }
