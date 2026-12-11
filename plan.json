@@ -146,7 +146,7 @@
   }
  ],
  "validace": true,
- "cekaNaValidaci": 7,
+ "cekaNaValidaci": 8,
  "reels": [
   {
    "clipId": "c_da55f6fb30f82f",
@@ -2563,5 +2563,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-11T14:01:35+00:00"
+ "at": "2026-12-11T14:21:38+00:00"
 }
