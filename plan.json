@@ -11,48 +11,9 @@
  ],
  "minScore": 55,
  "pool": 9,
- "leftAfter": 3,
+ "leftAfter": 0,
  "via": "github",
  "days": [
-  {
-   "date": "2026-12-10",
-   "perDay": 3,
-   "slots": [
-    {
-     "at": "2026-12-10T14:00:00+00:00",
-     "status": "published",
-     "clipId": "c_1e354a8cf6e56f",
-     "title": "togi's most honest take 💀",
-     "url": "https://www.instagram.com/reel/DgxUfl1TR0W/",
-     "postedAt": "2026-12-10T14:01:41+00:00",
-     "music": "Wii Sports Theme • AWJC Media",
-     "kategorie": "momentka",
-     "views": 146
-    },
-    {
-     "at": "2026-12-10T17:30:00+00:00",
-     "status": "published",
-     "clipId": "c_5f53ae4785c98f",
-     "title": "togi asked cbum for a sponsorship 😭",
-     "url": "https://www.instagram.com/reel/DgxsfYKhe4K/",
-     "postedAt": "2026-12-10T17:31:23+00:00",
-     "music": "VOIDKRUZER - Prayer Instrumental",
-     "kategorie": "momentka",
-     "views": 196
-    },
-    {
-     "at": "2026-12-10T21:00:00+00:00",
-     "status": "published",
-     "clipId": "c_dc714b8f4fc224",
-     "title": "togi's new cycle 💀",
-     "url": "https://www.instagram.com/reel/DgyEhq6Bo8r/",
-     "postedAt": "2026-12-10T21:01:30+00:00",
-     "music": "VOIDKRUZER - Prayer Instrumental",
-     "kategorie": "momentka",
-     "views": 0
-    }
-   ]
-  },
   {
    "date": "2026-12-11",
    "perDay": 3,
@@ -138,6 +99,49 @@
      "audioId": "1301995714370720",
      "cats": [
       "drama"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "perDay": 3,
+   "slots": [
+    {
+     "at": "2026-12-13T14:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_be5210cf217267",
+     "kategorie": "momentka",
+     "title": "the doctor did not hold back 💀",
+     "score": 65,
+     "music": "Choi Yu Ree - Wish (Instrumental) – @lemon.socks",
+     "audioId": "734362446128785",
+     "cats": []
+    },
+    {
+     "at": "2026-12-13T17:30:00+00:00",
+     "status": "planned",
+     "clipId": "c_d0948b188c1bd9",
+     "kategorie": "momentka",
+     "title": "togi's daily word limit for women 😭",
+     "score": 56,
+     "music": "Subway Surfers (Main Theme) – @jktgo",
+     "audioId": "29105845065673792",
+     "cats": [
+      "trapas"
+     ]
+    },
+    {
+     "at": "2026-12-13T21:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_50bf8cf8f88271",
+     "kategorie": "momentka",
+     "title": "togi's restaurant opening went crazy 😭",
+     "score": 55,
+     "music": "Dexter Blood Theme – @cecihone",
+     "audioId": "1154774592785809",
+     "cats": [
+      "chaos"
      ]
     }
    ]
@@ -2528,5 +2532,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-10T21:01:30+00:00"
+ "at": "2026-12-11T01:58:33+00:00"
 }
