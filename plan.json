@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 16,
+ "pool": 15,
  "leftAfter": 9,
  "via": "github",
  "days": [
@@ -42,16 +42,14 @@
     },
     {
      "at": "2026-12-11T21:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_16a5f57b0744d8",
-     "kategorie": "momentka",
      "title": "togi's version of heaven has minions in it 😭",
-     "score": 76,
-     "music": "Living in the Dark - Myuu – @myuusic",
-     "audioId": "1301995714370720",
-     "cats": [
-      "drama"
-     ]
+     "url": "https://www.instagram.com/reel/Dg0pVGJg5Tu/",
+     "postedAt": "2026-12-11T21:01:46+00:00",
+     "music": "Living in the Dark - Myuu",
+     "kategorie": "momentka",
+     "views": 0
     }
    ]
   },
@@ -148,6 +146,32 @@
  "validace": true,
  "cekaNaValidaci": 6,
  "reels": [
+  {
+   "clipId": "c_16a5f57b0744d8",
+   "title": "togi's version of heaven has minions in it 😭",
+   "at": "2026-12-11T21:01:46+00:00",
+   "url": "https://www.instagram.com/reel/Dg0pVGJg5Tu/",
+   "kategorie": "momentka",
+   "score": 76,
+   "music": "Living in the Dark - Myuu",
+   "artist": "@myuusic",
+   "baked": false,
+   "caption": "surfing with jesus and pina coladas, honestly not bad\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #jesus",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "1301995714370720",
+   "cats": [
+    "drama"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_7cd01dc32be88d",
    "title": "togi's advice for getting over a girl 😭",
@@ -2599,5 +2623,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-11T19:45:58+00:00"
+ "at": "2026-12-11T21:01:46+00:00"
 }
