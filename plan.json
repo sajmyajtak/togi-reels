@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 15,
+ "pool": 14,
  "leftAfter": 7,
  "via": "github",
  "days": [
@@ -31,17 +31,14 @@
     },
     {
      "at": "2026-12-11T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_7cd01dc32be88d",
-     "kategorie": "momentka",
      "title": "togi's advice for getting over a girl 😭",
-     "score": 79,
-     "music": "Chopin Nocturne Op. 9 No. 2 – Mike Block (Producer)",
-     "audioId": "511385361611273",
-     "cats": [
-      "penize",
-      "gym"
-     ]
+     "url": "https://www.instagram.com/reel/Dg0RR1_t_NO/",
+     "postedAt": "2026-12-11T17:31:19+00:00",
+     "music": "Chopin Nocturne Op. 9 No. 2",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-11T21:00:00+00:00",
@@ -151,6 +148,33 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_7cd01dc32be88d",
+   "title": "togi's advice for getting over a girl 😭",
+   "at": "2026-12-11T17:31:19+00:00",
+   "url": "https://www.instagram.com/reel/Dg0RR1_t_NO/",
+   "kategorie": "momentka",
+   "score": 79,
+   "music": "Chopin Nocturne Op. 9 No. 2",
+   "artist": "Mike Block (Producer)",
+   "baked": false,
+   "caption": "step one: get jacked. step two: get rich\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #advice #gym",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "511385361611273",
+   "cats": [
+    "penize",
+    "gym"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_da55f6fb30f82f",
    "title": "togi got a victory royale tattoo completely sober 😭",
@@ -2575,5 +2599,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-11T17:23:22+00:00"
+ "at": "2026-12-11T17:31:19+00:00"
 }
