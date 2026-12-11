@@ -71,30 +71,6 @@
   "ai": "ok"
  },
  {
-  "id": "c_da55f6fb30f82f",
-  "asset": "c_da55f6fb30f82f.mp4",
-  "header": "togi got a victory royale tattoo completely sober 😭",
-  "caption": "the fortnite win music plays every time he takes his shirt off",
-  "hashtags": [
-   "togi",
-   "togiclips",
-   "stoffer",
-   "podcast",
-   "funny"
-  ],
-  "score": 73,
-  "viral": 58,
-  "edit": 95,
-  "duration_s": 23.8,
-  "created": "2026-12-10T15:36:03+00:00",
-  "klipy_rec": "",
-  "kategorie": "momentka",
-  "zvuk": "",
-  "hudba": "",
-  "ok": true,
-  "ai": "ok"
- },
- {
   "id": "c_5dc74060c6fa13",
   "asset": "c_5dc74060c6fa13.mp4",
   "header": "togi's speeding ticket life hack 💀",
@@ -522,6 +498,32 @@
   "ok": true,
   "ai": "ceka",
   "ai_proc": "",
+  "simon": true
+ },
+ {
+  "id": "c_0aa579b1e2fcfb",
+  "asset": "c_0aa579b1e2fcfb.mp4",
+  "header": "togi explains his overdose odds as a betting man 💀",
+  "caption": "the math is not mathing 😭",
+  "hashtags": [
+   "togi",
+   "togiclips",
+   "stoffer",
+   "funny",
+   "story"
+  ],
+  "score": 38,
+  "viral": 0,
+  "edit": 95,
+  "duration_s": 28.6,
+  "created": "2026-12-11T14:07:46+00:00",
+  "klipy_rec": "",
+  "kategorie": "momentka",
+  "zvuk": "",
+  "hudba": "",
+  "ok": true,
+  "ai": "ceka",
+  "ai_proc": "hlídač obsahu: citlivé téma",
   "simon": true
  }
 ]
