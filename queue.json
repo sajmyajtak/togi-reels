@@ -501,5 +501,31 @@
   "ai": "ceka",
   "ai_proc": "",
   "simon": true
+ },
+ {
+  "id": "c_dda71ede34475a",
+  "asset": "c_dda71ede34475a.mp4",
+  "header": "togi spent his last $100k on a gift for stevewilldoit 😭",
+  "caption": "nobody gives steve anything, so togi did",
+  "hashtags": [
+   "togi",
+   "togiclips",
+   "stoffer",
+   "podcast",
+   "friends"
+  ],
+  "score": 38,
+  "viral": 0,
+  "edit": 95,
+  "duration_s": 32.5,
+  "created": "2026-12-11T19:23:53+00:00",
+  "klipy_rec": "",
+  "kategorie": "momentka",
+  "zvuk": "",
+  "hudba": "",
+  "ok": true,
+  "ai": "ceka",
+  "ai_proc": "hlídač obsahu: citlivé téma",
+  "simon": true
  }
 ]
