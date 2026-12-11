@@ -10,8 +10,8 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 9,
- "leftAfter": 0,
+ "pool": 11,
+ "leftAfter": 2,
  "via": "github",
  "days": [
   {
@@ -20,6 +20,17 @@
    "slots": [
     {
      "at": "2026-12-11T14:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_da55f6fb30f82f",
+     "kategorie": "momentka",
+     "title": "togi got a victory royale tattoo completely sober 😭",
+     "score": 73,
+     "music": "Aphex Twin - QKThr – @raven.amzz",
+     "audioId": "621428443674601",
+     "cats": []
+    },
+    {
+     "at": "2026-12-11T17:30:00+00:00",
      "status": "planned",
      "clipId": "c_5c21e803aee030",
      "kategorie": "momentka",
@@ -32,7 +43,7 @@
      ]
     },
     {
-     "at": "2026-12-11T17:30:00+00:00",
+     "at": "2026-12-11T21:00:00+00:00",
      "status": "planned",
      "clipId": "c_5dc74060c6fa13",
      "kategorie": "momentka",
@@ -40,19 +51,6 @@
      "score": 71,
      "music": "Chopin Nocturne Op. 9 No. 2 – Mike Block (Producer)",
      "audioId": "511385361611273",
-     "cats": [
-      "penize"
-     ]
-    },
-    {
-     "at": "2026-12-11T21:00:00+00:00",
-     "status": "planned",
-     "clipId": "c_00e24900acfa34",
-     "kategorie": "momentka",
-     "title": "togi bought the urus and won't check his bank 😭",
-     "score": 69,
-     "music": "OMFG - Hello (Soffizlly Flip) – @soffizlly",
-     "audioId": "37034329452847962",
      "cats": [
       "penize"
      ]
@@ -66,16 +64,48 @@
     {
      "at": "2026-12-12T14:00:00+00:00",
      "status": "planned",
+     "clipId": "c_00e24900acfa34",
+     "kategorie": "momentka",
+     "title": "togi bought the urus and won't check his bank 😭",
+     "score": 69,
+     "music": "OMFG - Hello (Soffizlly Flip) – @soffizlly",
+     "audioId": "37034329452847962",
+     "cats": [
+      "penize"
+     ]
+    },
+    {
+     "at": "2026-12-12T17:30:00+00:00",
+     "status": "planned",
+     "clipId": "c_302576589c32b5",
+     "kategorie": "momentka",
+     "title": "togi gives bradley martyn serious business advice 😭",
+     "score": 68,
+     "music": "Living in the Dark - Myuu – @myuusic",
+     "audioId": "1301995714370720",
+     "cats": [
+      "drama"
+     ]
+    },
+    {
+     "at": "2026-12-12T21:00:00+00:00",
+     "status": "planned",
      "clipId": "c_d063208fa07183",
      "kategorie": "momentka",
      "title": "togi vs gta 6 players 💀",
      "score": 68,
-     "music": "Aphex Twin - QKThr – @raven.amzz",
-     "audioId": "621428443674601",
+     "music": "Choi Yu Ree - Wish (Instrumental) – @lemon.socks",
+     "audioId": "734362446128785",
      "cats": []
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "perDay": 3,
+   "slots": [
     {
-     "at": "2026-12-12T17:30:00+00:00",
+     "at": "2026-12-13T14:00:00+00:00",
      "status": "planned",
      "clipId": "c_79727c5e64ec01",
      "kategorie": "momentka",
@@ -89,66 +119,34 @@
      ]
     },
     {
-     "at": "2026-12-12T21:00:00+00:00",
+     "at": "2026-12-13T17:30:00+00:00",
      "status": "planned",
      "clipId": "c_acde506e64eab0",
      "kategorie": "momentka",
      "title": "togi's bible take in vegas 😭",
      "score": 71,
-     "music": "Living in the Dark - Myuu – @myuusic",
-     "audioId": "1301995714370720",
+     "music": "Dexter Blood Theme – @cecihone",
+     "audioId": "1154774592785809",
      "cats": [
       "drama"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "perDay": 3,
-   "slots": [
-    {
-     "at": "2026-12-13T14:00:00+00:00",
-     "status": "planned",
-     "clipId": "c_be5210cf217267",
-     "kategorie": "momentka",
-     "title": "the doctor did not hold back 💀",
-     "score": 65,
-     "music": "Choi Yu Ree - Wish (Instrumental) – @lemon.socks",
-     "audioId": "734362446128785",
-     "cats": []
-    },
-    {
-     "at": "2026-12-13T17:30:00+00:00",
-     "status": "planned",
-     "clipId": "c_d0948b188c1bd9",
-     "kategorie": "momentka",
-     "title": "togi's daily word limit for women 😭",
-     "score": 56,
-     "music": "Subway Surfers (Main Theme) – @jktgo",
-     "audioId": "29105845065673792",
-     "cats": [
-      "trapas"
      ]
     },
     {
      "at": "2026-12-13T21:00:00+00:00",
      "status": "planned",
-     "clipId": "c_50bf8cf8f88271",
+     "clipId": "c_be5210cf217267",
      "kategorie": "momentka",
-     "title": "togi's restaurant opening went crazy 😭",
-     "score": 55,
-     "music": "Dexter Blood Theme – @cecihone",
-     "audioId": "1154774592785809",
-     "cats": [
-      "chaos"
-     ]
+     "title": "the doctor did not hold back 💀",
+     "score": 65,
+     "music": "Subway Surfers (Main Theme) – @jktgo",
+     "audioId": "29105845065673792",
+     "cats": []
     }
    ]
   }
  ],
  "validace": true,
- "cekaNaValidaci": 5,
+ "cekaNaValidaci": 3,
  "reels": [
   {
    "clipId": "c_dc714b8f4fc224",
@@ -2541,5 +2539,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-11T09:08:09+00:00"
+ "at": "2026-12-11T13:36:31+00:00"
 }
