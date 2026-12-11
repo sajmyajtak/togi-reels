@@ -48,54 +48,6 @@
   "ai": "ok"
  },
  {
-  "id": "c_5f53ae4785c98f",
-  "asset": "c_5f53ae4785c98f.mp4",
-  "header": "togi asked cbum for a sponsorship 😭",
-  "caption": "couldn't even get the signed poster 💀",
-  "hashtags": [
-   "togi",
-   "togiclips",
-   "stoffer",
-   "cbum",
-   "gym"
-  ],
-  "score": 75,
-  "viral": 62,
-  "edit": 95,
-  "duration_s": 15.1,
-  "created": "2026-12-09T00:53:21+00:00",
-  "klipy_rec": "",
-  "kategorie": "momentka",
-  "zvuk": "",
-  "hudba": "",
-  "ok": true,
-  "ai": "ok"
- },
- {
-  "id": "c_dc714b8f4fc224",
-  "asset": "c_dc714b8f4fc224.mp4",
-  "header": "togi's new cycle 💀",
-  "caption": "bro just listed it like a grocery list 😭",
-  "hashtags": [
-   "togi",
-   "togiclips",
-   "stoffer",
-   "gym",
-   "bodybuilding"
-  ],
-  "score": 74,
-  "viral": 60,
-  "edit": 95,
-  "duration_s": 33.5,
-  "created": "2026-12-09T01:35:49+00:00",
-  "klipy_rec": "",
-  "kategorie": "momentka",
-  "zvuk": "",
-  "hudba": "",
-  "ok": true,
-  "ai": "ok"
- },
- {
   "id": "c_5c21e803aee030",
   "asset": "c_5c21e803aee030.mp4",
   "header": "bro can't go back to this gym 😭",
@@ -466,6 +418,32 @@
   "ok": true,
   "ai": "ne",
   "ai_proc": "AI: nepostovat (55/100)",
+  "simon": true
+ },
+ {
+  "id": "c_5af4483e85e7c9",
+  "asset": "c_5af4483e85e7c9.mp4",
+  "header": "togi on meeting every version of himself after death 😭",
+  "caption": "imagine losing to yourself in the afterlife 💀",
+  "hashtags": [
+   "togi",
+   "togiclips",
+   "stoffer",
+   "motivation",
+   "god"
+  ],
+  "score": 38,
+  "viral": 0,
+  "edit": 95,
+  "duration_s": 38.8,
+  "created": "2026-12-11T13:38:20+00:00",
+  "klipy_rec": "",
+  "kategorie": "momentka",
+  "zvuk": "",
+  "hudba": "",
+  "ok": true,
+  "ai": "ceka",
+  "ai_proc": "",
   "simon": true
  }
 ]
