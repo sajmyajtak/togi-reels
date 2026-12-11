@@ -10,8 +10,8 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 14,
- "leftAfter": 7,
+ "pool": 16,
+ "leftAfter": 9,
  "via": "github",
  "days": [
   {
@@ -146,7 +146,7 @@
   }
  ],
  "validace": true,
- "cekaNaValidaci": 3,
+ "cekaNaValidaci": 1,
  "reels": [
   {
    "clipId": "c_7cd01dc32be88d",
@@ -2599,5 +2599,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-11T18:25:04+00:00"
+ "at": "2026-12-11T18:45:30+00:00"
 }
