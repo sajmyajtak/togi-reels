@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 15,
+ "pool": 14,
  "leftAfter": 6,
  "via": "github",
  "days": [
@@ -20,16 +20,14 @@
    "slots": [
     {
      "at": "2026-12-12T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_5c21e803aee030",
-     "kategorie": "momentka",
      "title": "bro can't go back to this gym 😭",
-     "score": 73,
-     "music": "Stayin’ Alive • Bee Gees – @the.vintage.era",
-     "audioId": "623144703039058",
-     "cats": [
-      "gym"
-     ]
+     "url": "https://www.instagram.com/reel/Dg2eC7iOFsm/",
+     "postedAt": "2026-12-12T14:01:22+00:00",
+     "music": "Stayin’ Alive • Bee Gees",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-12T17:30:00+00:00",
@@ -150,6 +148,32 @@
  "validace": true,
  "cekaNaValidaci": 6,
  "reels": [
+  {
+   "clipId": "c_5c21e803aee030",
+   "title": "bro can't go back to this gym 😭",
+   "at": "2026-12-12T14:01:22+00:00",
+   "url": "https://www.instagram.com/reel/Dg2eC7iOFsm/",
+   "kategorie": "momentka",
+   "score": 73,
+   "music": "Stayin’ Alive • Bee Gees",
+   "artist": "@the.vintage.era",
+   "baked": false,
+   "caption": "matched with half the gym 💀\n\nclips from kick.com/togi\n\n#togi #gym #tinder #funny",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "623144703039058",
+   "cats": [
+    "gym"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_16a5f57b0744d8",
    "title": "togi's version of heaven has minions in it 😭",
@@ -2649,5 +2673,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-12T09:26:52+00:00"
+ "at": "2026-12-12T14:01:23+00:00"
 }
