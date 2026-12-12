@@ -10,8 +10,8 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 13,
- "leftAfter": 6,
+ "pool": 14,
+ "leftAfter": 7,
  "via": "github",
  "days": [
   {
@@ -43,15 +43,13 @@
     {
      "at": "2026-12-12T21:00:00+00:00",
      "status": "planned",
-     "clipId": "c_00e24900acfa34",
+     "clipId": "c_2665457291bfc5",
      "kategorie": "momentka",
-     "title": "togi bought the urus and won't check his bank 😭",
-     "score": 69,
-     "music": "TikTok - Kesha – @internal_ae",
-     "audioId": "26635756519408401",
-     "cats": [
-      "penize"
-     ]
+     "title": "togi gets his fertility results on camera 💀",
+     "score": 78,
+     "music": "Choi Yu Ree - Wish (Instrumental) – @lemon.socks",
+     "audioId": "734362446128785",
+     "cats": []
     }
    ]
   },
@@ -62,39 +60,40 @@
     {
      "at": "2026-12-13T14:00:00+00:00",
      "status": "planned",
-     "clipId": "c_302576589c32b5",
+     "clipId": "c_88376eceded1f9",
      "kategorie": "momentka",
-     "title": "togi gives bradley martyn serious business advice 😭",
-     "score": 68,
-     "music": "Choi Yu Ree - Wish (Instrumental) – @lemon.socks",
-     "audioId": "734362446128785",
+     "title": "togi's take on cutting off your 'loser' friends 😭",
+     "score": 76,
+     "music": "The One That Got Away - Katy Perry – @dkajies.sketsa",
+     "audioId": "26362560926774085",
      "cats": [
-      "drama"
+      "penize"
      ]
     },
     {
      "at": "2026-12-13T17:30:00+00:00",
      "status": "planned",
-     "clipId": "c_d063208fa07183",
+     "clipId": "c_00e24900acfa34",
      "kategorie": "momentka",
-     "title": "togi vs gta 6 players 💀",
-     "score": 68,
-     "music": "Dexter Blood Theme – @cecihone",
-     "audioId": "1154774592785809",
-     "cats": []
+     "title": "togi bought the urus and won't check his bank 😭",
+     "score": 69,
+     "music": "TikTok - Kesha – @internal_ae",
+     "audioId": "26635756519408401",
+     "cats": [
+      "penize"
+     ]
     },
     {
      "at": "2026-12-13T21:00:00+00:00",
      "status": "planned",
-     "clipId": "c_79727c5e64ec01",
+     "clipId": "c_302576589c32b5",
      "kategorie": "momentka",
-     "title": "togi's advice if you're not getting girls 😭",
-     "score": 67,
-     "music": "Lil phoebe x melodica – @yappersteak",
-     "audioId": "686332403966880",
+     "title": "togi gives bradley martyn serious business advice 😭",
+     "score": 68,
+     "music": "VOIDKRUZER - Prayer Instrumental – @connordryan",
+     "audioId": "27230732999887948",
      "cats": [
-      "penize",
-      "trapas"
+      "drama"
      ]
     }
    ]
@@ -106,45 +105,46 @@
     {
      "at": "2026-12-14T14:00:00+00:00",
      "status": "planned",
-     "clipId": "c_5ebd13349495bf",
+     "clipId": "c_d063208fa07183",
      "kategorie": "momentka",
-     "title": "why togi can't stand luke belmar 😭",
-     "score": 71,
-     "music": "The One That Got Away - Katy Perry – @dkajies.sketsa",
-     "audioId": "26362560926774085",
-     "cats": [
-      "penize"
-     ]
+     "title": "togi vs gta 6 players 💀",
+     "score": 68,
+     "music": "Dexter Blood Theme – @cecihone",
+     "audioId": "1154774592785809",
+     "cats": []
     },
     {
      "at": "2026-12-14T17:30:00+00:00",
      "status": "planned",
-     "clipId": "c_acde506e64eab0",
+     "clipId": "c_79727c5e64ec01",
      "kategorie": "momentka",
-     "title": "togi's bible take in vegas 😭",
-     "score": 71,
-     "music": "VOIDKRUZER - Prayer Instrumental – @connordryan",
-     "audioId": "27230732999887948",
+     "title": "togi's advice if you're not getting girls 😭",
+     "score": 67,
+     "music": "Lil phoebe x melodica – @yappersteak",
+     "audioId": "686332403966880",
      "cats": [
-      "drama"
+      "penize",
+      "trapas"
      ]
     },
     {
      "at": "2026-12-14T21:00:00+00:00",
      "status": "planned",
-     "clipId": "c_be5210cf217267",
+     "clipId": "c_de576d4b2ce3a5",
      "kategorie": "momentka",
-     "title": "the doctor did not hold back 💀",
-     "score": 65,
-     "music": "Subway Surfers (Main Theme) – @jktgo",
-     "audioId": "29105845065673792",
-     "cats": []
+     "title": "togi explains his overdose odds as a betting man 💀",
+     "score": 78,
+     "music": "Aphex Twin - QKThr – @raven.amzz",
+     "audioId": "621428443674601",
+     "cats": [
+      "drama"
+     ]
     }
    ]
   }
  ],
  "validace": true,
- "cekaNaValidaci": 6,
+ "cekaNaValidaci": 5,
  "reels": [
   {
    "clipId": "c_5dc74060c6fa13",
@@ -2702,5 +2702,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-12T17:31:28+00:00"
+ "at": "2026-12-12T20:12:07+00:00"
 }
