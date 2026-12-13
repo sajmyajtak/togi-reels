@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 15,
+ "pool": 14,
  "leftAfter": 6,
  "via": "github",
  "days": [
@@ -20,16 +20,14 @@
    "slots": [
     {
      "at": "2026-12-13T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_3359b71a08f0c3",
-     "kategorie": "momentka",
      "title": "togi made $900k at 18, then owed the irs 💀",
-     "score": 81,
-     "music": "The One That Got Away - Katy Perry – @dkajies.sketsa",
-     "audioId": "26362560926774085",
-     "cats": [
-      "penize"
-     ]
+     "url": "https://www.instagram.com/reel/Dg5C1Z6xVPT/",
+     "postedAt": "2026-12-13T14:01:39+00:00",
+     "music": "The One That Got Away - Katy Perry",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-13T17:30:00+00:00",
@@ -150,6 +148,32 @@
  "validace": true,
  "cekaNaValidaci": 3,
  "reels": [
+  {
+   "clipId": "c_3359b71a08f0c3",
+   "title": "togi made $900k at 18, then owed the irs 💀",
+   "at": "2026-12-13T14:01:39+00:00",
+   "url": "https://www.instagram.com/reel/Dg5C1Z6xVPT/",
+   "kategorie": "momentka",
+   "score": 81,
+   "music": "The One That Got Away - Katy Perry",
+   "artist": "@dkajies.sketsa",
+   "baked": false,
+   "caption": "turns out italy isn't a tax write off 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #podcast #money",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "26362560926774085",
+   "cats": [
+    "penize"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_2665457291bfc5",
    "title": "togi gets his fertility results on camera 💀",
@@ -2748,5 +2772,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-13T13:50:13+00:00"
+ "at": "2026-12-13T14:01:39+00:00"
 }
