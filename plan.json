@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 14,
+ "pool": 13,
  "leftAfter": 6,
  "via": "github",
  "days": [
@@ -31,16 +31,14 @@
     },
     {
      "at": "2026-12-13T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_88376eceded1f9",
-     "kategorie": "momentka",
      "title": "togi's take on cutting off your 'loser' friends 😭",
-     "score": 76,
-     "music": "Chopin Nocturne Op. 9 No. 2 – Mike Block (Producer)",
-     "audioId": "511385361611273",
-     "cats": [
-      "penize"
-     ]
+     "url": "https://www.instagram.com/reel/Dg5a32Qpv1a/",
+     "postedAt": "2026-12-13T17:31:26+00:00",
+     "music": "Chopin Nocturne Op. 9 No. 2",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-13T21:00:00+00:00",
@@ -148,6 +146,32 @@
  "validace": true,
  "cekaNaValidaci": 3,
  "reels": [
+  {
+   "clipId": "c_88376eceded1f9",
+   "title": "togi's take on cutting off your 'loser' friends 😭",
+   "at": "2026-12-13T17:31:26+00:00",
+   "url": "https://www.instagram.com/reel/Dg5a32Qpv1a/",
+   "kategorie": "momentka",
+   "score": 76,
+   "music": "Chopin Nocturne Op. 9 No. 2",
+   "artist": "Mike Block (Producer)",
+   "baked": false,
+   "caption": "day ones over rich dudes, no debate\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #motivation #friends",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "511385361611273",
+   "cats": [
+    "penize"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_3359b71a08f0c3",
    "title": "togi made $900k at 18, then owed the irs 💀",
@@ -2772,5 +2796,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-13T14:01:39+00:00"
+ "at": "2026-12-13T17:31:26+00:00"
 }
