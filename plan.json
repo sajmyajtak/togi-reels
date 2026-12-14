@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 12,
+ "pool": 11,
  "leftAfter": 4,
  "via": "github",
  "days": [
@@ -31,16 +31,14 @@
     },
     {
      "at": "2026-12-14T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_302576589c32b5",
-     "kategorie": "momentka",
      "title": "togi gives bradley martyn serious business advice 😭",
-     "score": 68,
-     "music": "VOIDKRUZER - Prayer Instrumental – @connordryan",
-     "audioId": "27230732999887948",
-     "cats": [
-      "drama"
-     ]
+     "url": "https://www.instagram.com/reel/Dg7_q02hNLm/",
+     "postedAt": "2026-12-14T17:31:22+00:00",
+     "music": "VOIDKRUZER - Prayer Instrumental",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-14T21:00:00+00:00",
@@ -148,6 +146,32 @@
  "validace": true,
  "cekaNaValidaci": 3,
  "reels": [
+  {
+   "clipId": "c_302576589c32b5",
+   "title": "togi gives bradley martyn serious business advice 😭",
+   "at": "2026-12-14T17:31:22+00:00",
+   "url": "https://www.instagram.com/reel/Dg7_q02hNLm/",
+   "kategorie": "momentka",
+   "score": 68,
+   "music": "VOIDKRUZER - Prayer Instrumental",
+   "artist": "@connordryan",
+   "baked": false,
+   "caption": "he almost kept a straight face the whole time 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #podcast #funny",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "27230732999887948",
+   "cats": [
+    "drama"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_00e24900acfa34",
    "title": "togi bought the urus and won't check his bank 😭",
@@ -3094,5 +3118,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-14T14:01:25+00:00"
+ "at": "2026-12-14T17:31:23+00:00"
 }
