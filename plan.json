@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 11,
+ "pool": 10,
  "leftAfter": 4,
  "via": "github",
  "days": [
@@ -42,14 +42,14 @@
     },
     {
      "at": "2026-12-14T21:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_d063208fa07183",
-     "kategorie": "momentka",
      "title": "togi vs gta 6 players 💀",
-     "score": 68,
-     "music": "Dexter Blood Theme – @cecihone",
-     "audioId": "1154774592785809",
-     "cats": []
+     "url": "https://www.instagram.com/reel/Dg8XyVnBDbQ/",
+     "postedAt": "2026-12-14T21:02:06+00:00",
+     "music": "Dexter Blood Theme",
+     "kategorie": "momentka",
+     "views": 0
     }
    ]
   },
@@ -146,6 +146,30 @@
  "validace": true,
  "cekaNaValidaci": 3,
  "reels": [
+  {
+   "clipId": "c_d063208fa07183",
+   "title": "togi vs gta 6 players 💀",
+   "at": "2026-12-14T21:02:06+00:00",
+   "url": "https://www.instagram.com/reel/Dg8XyVnBDbQ/",
+   "kategorie": "momentka",
+   "score": 68,
+   "music": "Dexter Blood Theme",
+   "artist": "@cecihone",
+   "baked": false,
+   "caption": "why play gta 6 when you can live it 💀\n\nclips from kick.com/togi\n\n#togi #gta6 #funny #motivation",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "1154774592785809",
+   "cats": [],
+   "h": []
+  },
   {
    "clipId": "c_302576589c32b5",
    "title": "togi gives bradley martyn serious business advice 😭",
@@ -3128,5 +3152,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-14T17:51:25+00:00"
+ "at": "2026-12-14T21:02:07+00:00"
 }
