@@ -11,37 +11,15 @@
  ],
  "minScore": 55,
  "pool": 13,
- "leftAfter": 6,
+ "leftAfter": 4,
  "via": "github",
  "days": [
   {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "perDay": 3,
    "slots": [
     {
-     "at": "2026-12-13T14:00:00+00:00",
-     "status": "published",
-     "clipId": "c_3359b71a08f0c3",
-     "title": "togi made $900k at 18, then owed the irs 💀",
-     "url": "https://www.instagram.com/reel/Dg5C1Z6xVPT/",
-     "postedAt": "2026-12-13T14:01:39+00:00",
-     "music": "The One That Got Away - Katy Perry",
-     "kategorie": "momentka",
-     "views": 188
-    },
-    {
-     "at": "2026-12-13T17:30:00+00:00",
-     "status": "published",
-     "clipId": "c_88376eceded1f9",
-     "title": "togi's take on cutting off your 'loser' friends 😭",
-     "url": "https://www.instagram.com/reel/Dg5a32Qpv1a/",
-     "postedAt": "2026-12-13T17:31:26+00:00",
-     "music": "Chopin Nocturne Op. 9 No. 2",
-     "kategorie": "momentka",
-     "views": 6
-    },
-    {
-     "at": "2026-12-13T21:00:00+00:00",
+     "at": "2026-12-14T14:00:00+00:00",
      "status": "planned",
      "clipId": "c_00e24900acfa34",
      "kategorie": "momentka",
@@ -52,15 +30,9 @@
      "cats": [
       "penize"
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "perDay": 3,
-   "slots": [
+    },
     {
-     "at": "2026-12-14T14:00:00+00:00",
+     "at": "2026-12-14T17:30:00+00:00",
      "status": "planned",
      "clipId": "c_302576589c32b5",
      "kategorie": "momentka",
@@ -73,7 +45,7 @@
      ]
     },
     {
-     "at": "2026-12-14T17:30:00+00:00",
+     "at": "2026-12-14T21:00:00+00:00",
      "status": "planned",
      "clipId": "c_d063208fa07183",
      "kategorie": "momentka",
@@ -82,9 +54,15 @@
      "music": "Dexter Blood Theme – @cecihone",
      "audioId": "1154774592785809",
      "cats": []
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "perDay": 3,
+   "slots": [
     {
-     "at": "2026-12-14T21:00:00+00:00",
+     "at": "2026-12-15T14:00:00+00:00",
      "status": "planned",
      "clipId": "c_79727c5e64ec01",
      "kategorie": "momentka",
@@ -96,15 +74,9 @@
       "penize",
       "trapas"
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "perDay": 3,
-   "slots": [
+    },
     {
-     "at": "2026-12-15T14:00:00+00:00",
+     "at": "2026-12-15T17:30:00+00:00",
      "status": "planned",
      "clipId": "c_e96ac6c1b80da5",
      "kategorie": "momentka",
@@ -115,7 +87,7 @@
      "cats": []
     },
     {
-     "at": "2026-12-15T17:30:00+00:00",
+     "at": "2026-12-15T21:00:00+00:00",
      "status": "planned",
      "clipId": "c_de576d4b2ce3a5",
      "kategorie": "momentka",
@@ -126,9 +98,15 @@
      "cats": [
       "drama"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "perDay": 3,
+   "slots": [
     {
-     "at": "2026-12-15T21:00:00+00:00",
+     "at": "2026-12-16T14:00:00+00:00",
      "status": "planned",
      "clipId": "c_5af4483e85e7c9",
      "kategorie": "momentka",
@@ -138,6 +116,32 @@
      "audioId": "1301995714370720",
      "cats": [
       "drama"
+     ]
+    },
+    {
+     "at": "2026-12-16T17:30:00+00:00",
+     "status": "planned",
+     "clipId": "c_5fedfbec79d7b9",
+     "kategorie": "momentka",
+     "title": "togi felt too new to talk about jesus 😭",
+     "score": 74,
+     "music": "Choi Yu Ree - Wish (Instrumental) – @lemon.socks",
+     "audioId": "734362446128785",
+     "cats": [
+      "drama"
+     ]
+    },
+    {
+     "at": "2026-12-16T21:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_5ebd13349495bf",
+     "kategorie": "momentka",
+     "title": "why togi can't stand luke belmar 😭",
+     "score": 71,
+     "music": "OMFG - Hello (Soffizlly Flip) – @soffizlly",
+     "audioId": "37034329452847962",
+     "cats": [
+      "penize"
      ]
     }
    ]
@@ -158,14 +162,14 @@
    "baked": false,
    "caption": "day ones over rich dudes, no debate\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #motivation #friends",
    "m": {
-    "views": 6,
-    "reach": 2,
+    "views": 10,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "511385361611273",
    "cats": [
     "penize"
@@ -174,6 +178,10 @@
     [
      2.5,
      6
+    ],
+    [
+     12.1,
+     10
     ]
    ]
   },
@@ -189,14 +197,14 @@
    "baked": false,
    "caption": "turns out italy isn't a tax write off 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #podcast #money",
    "m": {
-    "views": 188,
-    "reach": 128,
+    "views": 0,
+    "reach": 0,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "26362560926774085",
    "cats": [
     "penize"
@@ -205,6 +213,10 @@
     [
      6.0,
      188
+    ],
+    [
+     15.6,
+     0
     ]
    ]
   },
@@ -220,20 +232,24 @@
    "baked": false,
    "caption": "and he just moved on to the fork situation 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #vlog",
    "m": {
-    "views": 194,
-    "reach": 139,
+    "views": 0,
+    "reach": 0,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "734362446128785",
    "cats": [],
    "h": [
     [
      4.5,
      194
+    ],
+    [
+     32.6,
+     0
     ]
    ]
   },
@@ -249,14 +265,14 @@
    "baked": false,
    "caption": "50 states bro just check one off 💀\n\nclips from kick.com/togi\n\n#togi #lamborghini #funny #lifehack",
    "m": {
-    "views": 161,
-    "reach": 118,
+    "views": 0,
+    "reach": 0,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "37034329452847962",
    "cats": [
     "penize"
@@ -269,6 +285,10 @@
     [
      20.3,
      161
+    ],
+    [
+     36.1,
+     0
     ]
    ]
   },
@@ -285,13 +305,13 @@
    "caption": "matched with half the gym 💀\n\nclips from kick.com/togi\n\n#togi #gym #tinder #funny",
    "m": {
     "views": 186,
-    "reach": 120,
+    "reach": 0,
     "likes": 5,
     "comments": 0,
-    "shares": 3,
+    "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "623144703039058",
    "cats": [
     "gym"
@@ -666,13 +686,13 @@
    "caption": "just the vibes 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #financialaudit",
    "m": {
     "views": 195,
-    "reach": 138,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "511385361611273",
    "cats": [
     "penize"
@@ -704,14 +724,14 @@
    "baked": false,
    "caption": "bro lost 45k in one phone call☠️\n\nclips from kick.com/togi\n\n#togi #rolex #watches #money",
    "m": {
-    "views": 167,
-    "reach": 113,
+    "views": 0,
+    "reach": 0,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "26362560926774085",
    "cats": [
     "penize"
@@ -728,6 +748,10 @@
     [
      59.1,
      167
+    ],
+    [
+     200.6,
+     0
     ]
    ]
   },
@@ -744,13 +768,13 @@
    "caption": "have you ever asked a fish how to catch a fish 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #datingadvice #icedcoffeehour",
    "m": {
     "views": 212,
-    "reach": 149,
+    "reach": 0,
     "likes": 1,
     "comments": 0,
     "shares": 1,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "29105845065673792",
    "cats": [
     "trapas"
@@ -782,14 +806,14 @@
    "baked": true,
    "caption": "math is not his strongest subject 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #podcast",
    "m": {
-    "views": 147,
-    "reach": 125,
+    "views": 0,
+    "reach": 0,
     "likes": 3,
     "comments": 0,
     "shares": 1,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -808,6 +832,10 @@
     [
      66.1,
      147
+    ],
+    [
+     207.6,
+     0
     ]
    ]
   },
@@ -823,14 +851,14 @@
    "baked": false,
    "caption": "now it's his responsibility 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #vegas",
    "m": {
-    "views": 157,
-    "reach": 117,
+    "views": 0,
+    "reach": 0,
     "likes": 5,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "29185282764392025",
    "cats": [],
    "h": [
@@ -849,6 +877,10 @@
     [
      86.6,
      157
+    ],
+    [
+     228.1,
+     0
     ]
    ]
   },
@@ -865,13 +897,13 @@
    "caption": "plan a squared 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #financialaudit #mindset",
    "m": {
     "views": 202,
-    "reach": 154,
+    "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "37034329452847962",
    "cats": [
     "penize"
@@ -911,14 +943,14 @@
    "baked": false,
    "caption": "bro reads the bible like a hype man 😭\n\nclips from kick.com/togi\n\n#togi #bible #funny #jesus",
    "m": {
-    "views": 147,
-    "reach": 111,
+    "views": 0,
+    "reach": 0,
     "likes": 7,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "1154774592785809",
    "cats": [
     "drama"
@@ -935,6 +967,10 @@
     [
      108.2,
      147
+    ],
+    [
+     249.7,
+     0
     ]
    ]
   },
@@ -951,13 +987,13 @@
    "caption": "spiritual warfare is real 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #god #vlog",
    "m": {
     "views": 158,
-    "reach": 127,
+    "reach": 0,
     "likes": 9,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "734362446128785",
    "cats": [
     "drama"
@@ -985,14 +1021,14 @@
    "baked": false,
    "caption": "he saw the 5M-like clip and still came up empty 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #icedcoffeehour #podcast",
    "m": {
-    "views": 191,
-    "reach": 134,
+    "views": 0,
+    "reach": 0,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "623144703039058",
    "cats": [],
    "h": [
@@ -1007,6 +1043,10 @@
     [
      134.6,
      191
+    ],
+    [
+     276.1,
+     0
     ]
    ]
   },
@@ -1022,14 +1062,14 @@
    "baked": false,
    "caption": "togi cracked the simulation 💀\n\nclips from kick.com/togi\n\n#togi #funny #simulation #memes",
    "m": {
-    "views": 159,
-    "reach": 128,
+    "views": 0,
+    "reach": 0,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "1301995714370720",
    "cats": [],
    "h": [
@@ -1048,6 +1088,10 @@
     [
      159.6,
      159
+    ],
+    [
+     279.6,
+     0
     ]
    ]
   },
@@ -1064,13 +1108,13 @@
    "caption": "most honest rich guy ever 😭\n\nclips from kick.com/togi\n\n#togi #money #funny #trailerpark",
    "m": {
     "views": 15,
-    "reach": 10,
+    "reach": 0,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "621428443674601",
    "cats": [
     "penize",
@@ -1119,14 +1163,14 @@
    "baked": false,
    "caption": "house, cars, and a 7-figure irs bill 💀\n\nclips from kick.com/togi\n\n#togi #shanestoffer #rawtalk #irs",
    "m": {
-    "views": 192,
-    "reach": 122,
+    "views": 0,
+    "reach": 0,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "26635756519408401",
    "cats": [
     "penize"
@@ -1147,6 +1191,10 @@
     [
      219.3,
      192
+    ],
+    [
+     300.1,
+     0
     ]
    ]
   },
@@ -1162,14 +1210,14 @@
    "baked": false,
    "caption": "science based lifters in shambles💀\n\nclips from kick.com/togi\n\n#togi #gym #bodybuilding #funny",
    "m": {
-    "views": 212,
-    "reach": 159,
+    "views": 0,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
-    "shares": 2,
+    "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "27230732999887948",
    "cats": [
     "gym"
@@ -1194,6 +1242,10 @@
     [
      162.1,
      212
+    ],
+    [
+     303.6,
+     0
     ]
    ]
   },
@@ -1209,14 +1261,14 @@
    "baked": false,
    "caption": "even he isn't sure it wasn't a scam 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #money #icedcoffeehour",
    "m": {
-    "views": 21,
+    "views": 0,
     "reach": 8,
     "likes": 1,
     "comments": 0,
     "shares": 1,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "1057550505685532",
    "cats": [
     "penize",
@@ -1254,6 +1306,10 @@
     [
      321.1,
      21
+    ],
+    [
+     615.6,
+     0
     ]
    ]
   },
@@ -1269,14 +1325,14 @@
    "baked": false,
    "caption": "do you have a water slide in your backyard dog 💀\n\nclips from kick.com/togi\n\n#togi #flex #funny #mansion",
    "m": {
-    "views": 149,
-    "reach": 121,
+    "views": 0,
+    "reach": 0,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "511385361611273",
    "cats": [
     "penize"
@@ -1305,6 +1361,10 @@
     [
      242.7,
      149
+    ],
+    [
+     632.6,
+     0
     ]
    ]
   },
@@ -1320,14 +1380,14 @@
    "baked": false,
    "caption": "\"the chicken has its own ideas\" 💀\n\nclips from kick.com/togi\n\n#togi #funny #schemeland #memes",
    "m": {
-    "views": 174,
-    "reach": 132,
+    "views": 0,
+    "reach": 0,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "29105845065673792",
    "cats": [
     "jidlo"
@@ -1352,6 +1412,10 @@
     [
      246.2,
      174
+    ],
+    [
+     636.1,
+     0
     ]
    ]
   },
@@ -1367,14 +1431,14 @@
    "baked": false,
    "caption": "$40k is super cheap apparently☠️\n\nclips from kick.com/togi\n\n#togi #watches #money #funny",
    "m": {
-    "views": 201,
-    "reach": 126,
+    "views": 0,
+    "reach": 0,
     "likes": 6,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "37034329452847962",
    "cats": [
     "penize"
@@ -1403,6 +1467,10 @@
     [
      249.6,
      201
+    ],
+    [
+     639.5,
+     0
     ]
    ]
   },
@@ -1418,14 +1486,14 @@
    "baked": false,
    "caption": "priorities 💀\n\nclips from kick.com/togi\n\n#togi #funny #gym",
    "m": {
-    "views": 202,
-    "reach": 134,
+    "views": 0,
+    "reach": 0,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "26362560926774085",
    "cats": [
     "penize",
@@ -1460,6 +1528,10 @@
     [
      176.0,
      202
+    ],
+    [
+     656.6,
+     0
     ]
    ]
   },
@@ -1475,14 +1547,14 @@
    "baked": false,
    "caption": "'anyone can make 10 million' 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #gym #bodybuilding",
    "m": {
-    "views": 196,
-    "reach": 124,
+    "views": 0,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "29185282764392025",
    "cats": [
     "penize",
@@ -1516,6 +1588,10 @@
     [
      245.7,
      196
+    ],
+    [
+     660.0,
+     0
     ]
    ]
   },
@@ -1531,14 +1607,14 @@
    "baked": false,
    "caption": "same gym, different degree 😭\n\nclips from kick.com/togi\n\n#togi #samsulek #gymtok #togiclips",
    "m": {
-    "views": 192,
-    "reach": 143,
+    "views": 0,
+    "reach": 0,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "734362446128785",
    "cats": [
     "gym",
@@ -1568,6 +1644,10 @@
     [
      183.0,
      192
+    ],
+    [
+     663.6,
+     0
     ]
    ]
   },
@@ -1583,14 +1663,14 @@
    "baked": false,
    "caption": "outperforming warren buffett btw 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #money #warrenbuffett",
    "m": {
-    "views": 183,
-    "reach": 126,
+    "views": 0,
+    "reach": 0,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "26635756519408401",
    "cats": [
     "penize"
@@ -1627,6 +1707,10 @@
     [
      200.0,
      183
+    ],
+    [
+     680.6,
+     0
     ]
    ]
   },
@@ -1642,14 +1726,14 @@
    "baked": false,
    "caption": "read that again 🙏\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #motivation #mindset",
    "m": {
-    "views": 153,
-    "reach": 123,
+    "views": 0,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "511385361611273",
    "cats": [
     "drama"
@@ -1702,6 +1786,10 @@
     [
      294.2,
      153
+    ],
+    [
+     684.1,
+     0
     ]
    ]
   },
@@ -1717,14 +1805,14 @@
    "baked": false,
    "caption": "his meal plan lasted 3 seconds 😭\n\nclips from kick.com/togi\n\n#togi #gym #fitness #funny",
    "m": {
-    "views": 25,
-    "reach": 7,
+    "views": 0,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "1301995714370720",
    "cats": [],
    "h": [
@@ -1755,6 +1843,10 @@
     [
      207.0,
      25
+    ],
+    [
+     687.6,
+     0
     ]
    ]
   },
@@ -1770,14 +1862,14 @@
    "baked": false,
    "caption": "small wrist allegations💀\n\nclips from kick.com/togi\n\n#togi #gym #funny #gymhumor",
    "m": {
-    "views": 187,
-    "reach": 130,
+    "views": 0,
+    "reach": 0,
     "likes": 3,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "1501269788724597",
    "cats": [],
    "h": [
@@ -1804,6 +1896,10 @@
     [
      224.0,
      187
+    ],
+    [
+     704.6,
+     0
     ]
    ]
   },
@@ -1819,14 +1915,14 @@
    "baked": false,
    "caption": "$2m on jewelry and cars, zero houses 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #money #jewelry",
    "m": {
-    "views": 204,
-    "reach": 133,
+    "views": 0,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "1501269788724597",
    "cats": [],
    "h": [
@@ -1853,6 +1949,10 @@
     [
      227.5,
      204
+    ],
+    [
+     708.0,
+     0
     ]
    ]
   },
@@ -1868,21 +1968,17 @@
    "baked": false,
    "caption": "79 and still richer than all of us 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #iqtest #podcast",
    "m": {
-    "views": 287,
-    "reach": 175,
+    "views": 0,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
     "shares": 1,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "1501269788724597",
    "cats": [],
    "h": [
-    [
-     73.4,
-     228
-    ],
     [
      132.1,
      229
@@ -1998,6 +2094,10 @@
     [
      667.4,
      287
+    ],
+    [
+     711.6,
+     0
     ]
    ]
   },
@@ -2013,14 +2113,14 @@
    "baked": false,
    "caption": "sleep schedule of a champion 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #gymbro #vlog",
    "m": {
-    "views": 270,
-    "reach": 168,
+    "views": 0,
+    "reach": 0,
     "likes": 5,
     "comments": 0,
-    "shares": 6,
+    "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "1501269788724597",
    "cats": [],
    "h": [
@@ -2123,6 +2223,10 @@
     [
      708.4,
      270
+    ],
+    [
+     752.6,
+     0
     ]
    ]
   },
@@ -2138,14 +2242,14 @@
    "baked": false,
    "caption": "just a little bit of money💀\n\nclips from kick.com/togi\n\n#togi #money #rich #funny",
    "m": {
-    "views": 244,
+    "views": 0,
     "reach": 150,
     "likes": 9,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "1354603606762864",
    "cats": [],
    "h": [
@@ -2164,6 +2268,10 @@
     [
      366.2,
      244
+    ],
+    [
+     756.1,
+     0
     ]
    ]
   },
@@ -2179,14 +2287,14 @@
    "baked": false,
    "caption": "he really said it with his chest 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #podcast",
    "m": {
-    "views": 244,
-    "reach": 144,
+    "views": 0,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -2209,6 +2317,10 @@
     [
      369.7,
      244
+    ],
+    [
+     759.6,
+     0
     ]
    ]
   },
@@ -2224,14 +2336,14 @@
    "baked": false,
    "caption": "the random bible page said it all 😭✌️\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #vegas #bible",
    "m": {
-    "views": 142,
-    "reach": 112,
+    "views": 0,
+    "reach": 0,
     "likes": 7,
     "comments": 0,
     "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -2266,6 +2378,10 @@
     [
      494.4,
      142
+    ],
+    [
+     776.6,
+     0
     ]
    ]
   },
@@ -2281,14 +2397,14 @@
    "baked": false,
    "caption": "chatgpt said 47 and he blamed the questions 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #iqtest #icedcoffeehour",
    "m": {
-    "views": 175,
-    "reach": 117,
+    "views": 0,
+    "reach": 0,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -2307,6 +2423,10 @@
     [
      390.2,
      175
+    ],
+    [
+     780.1,
+     0
     ]
    ]
   },
@@ -2322,14 +2442,14 @@
    "baked": false,
    "caption": "6.3 million in debt and completely unbothered 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #money #debt",
    "m": {
-    "views": 172,
-    "reach": 141,
+    "views": 0,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 3
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "1358099786319553",
    "cats": [],
    "h": [
@@ -2372,6 +2492,10 @@
     [
      393.7,
      172
+    ],
+    [
+     783.6,
+     0
     ]
    ]
   },
@@ -2387,14 +2511,14 @@
    "baked": false,
    "caption": "jump him if he doesn't share😭\n\nclips from kick.com/togi\n\n#togi #privatejet #money #wholesome",
    "m": {
-    "views": 226,
+    "views": 0,
     "reach": 157,
     "likes": 6,
     "comments": 0,
     "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -2429,6 +2553,10 @@
     [
      410.7,
      226
+    ],
+    [
+     800.6,
+     0
     ]
    ]
   },
@@ -2444,14 +2572,14 @@
    "baked": false,
    "caption": "\"it was only 9k so we got you a nice one\"\n\nclips from kick.com/togi",
    "m": {
-    "views": 165,
-    "reach": 124,
+    "views": 0,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 1
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -2474,6 +2602,10 @@
     [
      413.7,
      165
+    ],
+    [
+     803.6,
+     0
     ]
    ]
   },
@@ -2489,14 +2621,14 @@
    "baked": false,
    "caption": "if they get viewers you'll be fine 💀\n\nclips from kick.com/togi",
    "m": {
-    "views": 335,
-    "reach": 186,
+    "views": 0,
+    "reach": 0,
     "likes": 4,
     "comments": 0,
     "shares": 3,
     "saved": 0
    },
-   "mAt": "2026-12-13T19:59:11+00:00",
+   "mAt": "2026-12-14T05:37:46+00:00",
    "audioId": "",
    "cats": [],
    "h": [
@@ -2519,6 +2651,10 @@
     [
      517.5,
      335
+    ],
+    [
+     805.8,
+     0
     ]
    ]
   }
@@ -2806,5 +2942,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-13T19:59:11+00:00"
+ "at": "2026-12-14T05:37:46+00:00"
 }
