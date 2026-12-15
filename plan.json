@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 9,
+ "pool": 8,
  "leftAfter": 1,
  "via": "github",
  "days": [
@@ -31,14 +31,14 @@
     },
     {
      "at": "2026-12-15T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_e96ac6c1b80da5",
-     "kategorie": "momentka",
      "title": "togi says he has about 6 useful thoughts a day 😭",
-     "score": 80,
-     "music": "Subway Surfers (Main Theme) – @jktgo",
-     "audioId": "29105845065673792",
-     "cats": []
+     "url": "https://www.instagram.com/reel/Dg-kkINBf_-/",
+     "postedAt": "2026-12-15T17:32:18+00:00",
+     "music": "Subway Surfers (Main Theme)",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-15T21:00:00+00:00",
@@ -147,6 +147,30 @@
  "validace": true,
  "cekaNaValidaci": 3,
  "reels": [
+  {
+   "clipId": "c_e96ac6c1b80da5",
+   "title": "togi says he has about 6 useful thoughts a day 😭",
+   "at": "2026-12-15T17:32:18+00:00",
+   "url": "https://www.instagram.com/reel/Dg-kkINBf_-/",
+   "kategorie": "momentka",
+   "score": 80,
+   "music": "Subway Surfers (Main Theme)",
+   "artist": "@jktgo",
+   "baked": false,
+   "caption": "and today he was already at zero 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #podcast #funny",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "29105845065673792",
+   "cats": [],
+   "h": []
+  },
   {
    "clipId": "c_79727c5e64ec01",
    "title": "togi's advice if you're not getting girls 😭",
@@ -3201,5 +3225,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-15T14:02:25+00:00"
+ "at": "2026-12-15T17:32:18+00:00"
 }
