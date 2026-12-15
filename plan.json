@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 10,
+ "pool": 9,
  "leftAfter": 1,
  "via": "github",
  "days": [
@@ -20,17 +20,14 @@
    "slots": [
     {
      "at": "2026-12-15T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_79727c5e64ec01",
-     "kategorie": "momentka",
      "title": "togi's advice if you're not getting girls 😭",
-     "score": 67,
-     "music": "Lil phoebe x melodica – @yappersteak",
-     "audioId": "686332403966880",
-     "cats": [
-      "penize",
-      "trapas"
-     ]
+     "url": "https://www.instagram.com/reel/Dg-Mh9yiQO9/",
+     "postedAt": "2026-12-15T14:02:24+00:00",
+     "music": "Lil phoebe x melodica",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-15T17:30:00+00:00",
@@ -150,6 +147,33 @@
  "validace": true,
  "cekaNaValidaci": 3,
  "reels": [
+  {
+   "clipId": "c_79727c5e64ec01",
+   "title": "togi's advice if you're not getting girls 😭",
+   "at": "2026-12-15T14:02:24+00:00",
+   "url": "https://www.instagram.com/reel/Dg-Mh9yiQO9/",
+   "kategorie": "momentka",
+   "score": 67,
+   "music": "Lil phoebe x melodica",
+   "artist": "@yappersteak",
+   "baked": false,
+   "caption": "he's not wrong though 💀\n\nclips from kick.com/togi\n\n#togi #dating #lamborghini #funny",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "686332403966880",
+   "cats": [
+    "penize",
+    "trapas"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_d063208fa07183",
    "title": "togi vs gta 6 players 💀",
@@ -3177,5 +3201,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-15T13:42:09+00:00"
+ "at": "2026-12-15T14:02:25+00:00"
 }
