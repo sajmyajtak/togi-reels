@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 8,
+ "pool": 7,
  "leftAfter": 1,
  "via": "github",
  "days": [
@@ -42,16 +42,14 @@
     },
     {
      "at": "2026-12-15T21:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_de576d4b2ce3a5",
-     "kategorie": "momentka",
      "title": "togi explains his overdose odds as a betting man 💀",
-     "score": 78,
-     "music": "Aphex Twin - QKThr – @raven.amzz",
-     "audioId": "621428443674601",
-     "cats": [
-      "drama"
-     ]
+     "url": "https://www.instagram.com/reel/Dg-8fjFo5mi/",
+     "postedAt": "2026-12-15T21:01:39+00:00",
+     "music": "Aphex Twin - QKThr",
+     "kategorie": "momentka",
+     "views": 0
     }
    ]
   },
@@ -147,6 +145,32 @@
  "validace": true,
  "cekaNaValidaci": 3,
  "reels": [
+  {
+   "clipId": "c_de576d4b2ce3a5",
+   "title": "togi explains his overdose odds as a betting man 💀",
+   "at": "2026-12-15T21:01:39+00:00",
+   "url": "https://www.instagram.com/reel/Dg-8fjFo5mi/",
+   "kategorie": "momentka",
+   "score": 78,
+   "music": "Aphex Twin - QKThr",
+   "artist": "@raven.amzz",
+   "baked": false,
+   "caption": "the math is not mathing 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #story",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "621428443674601",
+   "cats": [
+    "drama"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_e96ac6c1b80da5",
    "title": "togi says he has about 6 useful thoughts a day 😭",
@@ -3239,5 +3263,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-15T19:51:06+00:00"
+ "at": "2026-12-15T21:01:39+00:00"
 }
