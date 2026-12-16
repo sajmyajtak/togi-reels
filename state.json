@@ -1,5 +1,5 @@
 {
- "plan_fp": "dc8e24106ac5c53888157e8911f16b1afb6b966d",
+ "plan_fp": "76b782d2db154678f7f3cf93d3744435cd4d4cb6",
  "plan_rec": "recdXIAwyYFkBpfNV",
  "followers": 11,
  "metrics_at": "2026-12-16T15:38:10+00:00",
@@ -37,7 +37,7 @@
  "metrics_db_at": "2026-12-12T15:35:55+00:00",
  "val_slot": "2026-12-08T17:30:00+00:00",
  "val_seen": [
-  28,
-  39
+  31,
+  42
  ]
 }

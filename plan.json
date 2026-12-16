@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 8,
+ "pool": 7,
  "leftAfter": 1,
  "via": "github",
  "days": [
@@ -42,16 +42,14 @@
     },
     {
      "at": "2026-12-16T21:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_c9059f9c3814cf",
-     "kategorie": "momentka",
      "title": "togi's game plan as a brand new christian 😭",
-     "score": 79,
-     "music": "Chopin Nocturne Op. 9 No. 2 – Mike Block (Producer)",
-     "audioId": "511385361611273",
-     "cats": [
-      "drama"
-     ]
+     "url": "https://www.instagram.com/reel/DhBhTJSCt46/",
+     "postedAt": "2026-12-16T21:01:32+00:00",
+     "music": "Chopin Nocturne Op. 9 No. 2",
+     "kategorie": "momentka",
+     "views": 0
     }
    ]
   },
@@ -147,6 +145,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_c9059f9c3814cf",
+   "title": "togi's game plan as a brand new christian 😭",
+   "at": "2026-12-16T21:01:32+00:00",
+   "url": "https://www.instagram.com/reel/DhBhTJSCt46/",
+   "kategorie": "momentka",
+   "score": 79,
+   "music": "Chopin Nocturne Op. 9 No. 2",
+   "artist": "Mike Block (Producer)",
+   "baked": false,
+   "caption": "step one was harder than he thought\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #podcast #jesus",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "511385361611273",
+   "cats": [
+    "drama"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_5fedfbec79d7b9",
    "title": "togi felt too new to talk about jesus 😭",
@@ -3331,5 +3355,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-16T19:51:53+00:00"
+ "at": "2026-12-16T21:01:32+00:00"
 }
