@@ -10,8 +10,8 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 5,
- "leftAfter": 0,
+ "pool": 8,
+ "leftAfter": 1,
  "via": "github",
  "days": [
   {
@@ -43,14 +43,14 @@
     {
      "at": "2026-12-16T21:00:00+00:00",
      "status": "planned",
-     "clipId": "c_5ebd13349495bf",
+     "clipId": "c_c9059f9c3814cf",
      "kategorie": "momentka",
-     "title": "why togi can't stand luke belmar 😭",
-     "score": 71,
-     "music": "OMFG - Hello (Soffizlly Flip) – @soffizlly",
-     "audioId": "37034329452847962",
+     "title": "togi's game plan as a brand new christian 😭",
+     "score": 79,
+     "music": "Chopin Nocturne Op. 9 No. 2 – Mike Block (Producer)",
+     "audioId": "511385361611273",
      "cats": [
-      "penize"
+      "drama"
      ]
     }
    ]
@@ -62,18 +62,63 @@
     {
      "at": "2026-12-17T14:00:00+00:00",
      "status": "planned",
+     "clipId": "c_dda71ede34475a",
+     "kategorie": "momentka",
+     "title": "togi spent his last $100k on a gift for stevewilldoit 😭",
+     "score": 75,
+     "music": "OMFG - Hello (Soffizlly Flip) – @soffizlly",
+     "audioId": "37034329452847962",
+     "cats": [
+      "penize"
+     ]
+    },
+    {
+     "at": "2026-12-17T17:30:00+00:00",
+     "status": "planned",
+     "clipId": "c_6d6af48bdd360f",
+     "kategorie": "momentka",
+     "title": "togi's advice to men: never say 'just kidding' 😭",
+     "score": 74,
+     "music": "The One That Got Away - Katy Perry – @dkajies.sketsa",
+     "audioId": "26362560926774085",
+     "cats": [
+      "penize"
+     ]
+    },
+    {
+     "at": "2026-12-17T21:00:00+00:00",
+     "status": "planned",
+     "clipId": "c_5ebd13349495bf",
+     "kategorie": "momentka",
+     "title": "why togi can't stand luke belmar 😭",
+     "score": 71,
+     "music": "Chopin Nocturne Op. 9 No. 2 – Mike Block (Producer)",
+     "audioId": "511385361611273",
+     "cats": [
+      "penize"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "perDay": 3,
+   "slots": [
+    {
+     "at": "2026-12-18T14:00:00+00:00",
+     "status": "planned",
      "clipId": "c_acde506e64eab0",
      "kategorie": "momentka",
      "title": "togi's bible take in vegas 😭",
      "score": 71,
-     "music": "Chopin Nocturne Op. 9 No. 2 – Mike Block (Producer)",
-     "audioId": "511385361611273",
+     "music": "VOIDKRUZER - Prayer Instrumental – @connordryan",
+     "audioId": "27230732999887948",
      "cats": [
       "drama"
      ]
     },
     {
-     "at": "2026-12-17T17:30:00+00:00",
+     "at": "2026-12-18T17:30:00+00:00",
      "status": "planned",
      "clipId": "c_be5210cf217267",
      "kategorie": "momentka",
@@ -84,7 +129,7 @@
      "cats": []
     },
     {
-     "at": "2026-12-17T21:00:00+00:00",
+     "at": "2026-12-18T21:00:00+00:00",
      "status": "planned",
      "clipId": "c_d0948b188c1bd9",
      "kategorie": "momentka",
@@ -97,51 +142,10 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-18",
-   "perDay": 3,
-   "slots": [
-    {
-     "at": "2026-12-18T14:00:00+00:00",
-     "status": "planned",
-     "clipId": "c_50bf8cf8f88271",
-     "kategorie": "momentka",
-     "title": "togi's restaurant opening went crazy 😭",
-     "score": 55,
-     "music": "The One That Got Away - Katy Perry – @dkajies.sketsa",
-     "audioId": "26362560926774085",
-     "cats": [
-      "chaos"
-     ]
-    },
-    {
-     "at": "2026-12-18T17:30:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
-    },
-    {
-     "at": "2026-12-18T21:00:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
-    }
-   ]
   }
  ],
  "validace": true,
- "cekaNaValidaci": 3,
+ "cekaNaValidaci": 0,
  "reels": [
   {
    "clipId": "c_5fedfbec79d7b9",
@@ -3327,5 +3331,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-16T17:31:02+00:00"
+ "at": "2026-12-16T19:51:53+00:00"
 }
