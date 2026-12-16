@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 6,
+ "pool": 5,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -31,16 +31,14 @@
     },
     {
      "at": "2026-12-16T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_5fedfbec79d7b9",
-     "kategorie": "momentka",
      "title": "togi felt too new to talk about jesus 😭",
-     "score": 74,
-     "music": "Choi Yu Ree - Wish (Instrumental) – @lemon.socks",
-     "audioId": "734362446128785",
-     "cats": [
-      "drama"
-     ]
+     "url": "https://www.instagram.com/reel/DhBJOTgvIJZ/",
+     "postedAt": "2026-12-16T17:31:02+00:00",
+     "music": "Choi Yu Ree - Wish (Instrumental)",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-16T21:00:00+00:00",
@@ -145,6 +143,32 @@
  "validace": true,
  "cekaNaValidaci": 3,
  "reels": [
+  {
+   "clipId": "c_5fedfbec79d7b9",
+   "title": "togi felt too new to talk about jesus 😭",
+   "at": "2026-12-16T17:31:02+00:00",
+   "url": "https://www.instagram.com/reel/DhBJOTgvIJZ/",
+   "kategorie": "momentka",
+   "score": 74,
+   "music": "Choi Yu Ree - Wish (Instrumental)",
+   "artist": "@lemon.socks",
+   "baked": false,
+   "caption": "he was not ready for that last line 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #podcast #jesus",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "734362446128785",
+   "cats": [
+    "drama"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_5af4483e85e7c9",
    "title": "togi on meeting every version of himself after death 😭",
@@ -3303,5 +3327,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-16T15:38:10+00:00"
+ "at": "2026-12-16T17:31:02+00:00"
 }
