@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 7,
+ "pool": 6,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -20,16 +20,14 @@
    "slots": [
     {
      "at": "2026-12-16T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_5af4483e85e7c9",
-     "kategorie": "momentka",
      "title": "togi on meeting every version of himself after death 😭",
-     "score": 78,
-     "music": "Living in the Dark - Myuu – @myuusic",
-     "audioId": "1301995714370720",
-     "cats": [
-      "drama"
-     ]
+     "url": "https://www.instagram.com/reel/DhAxQr9RWb4/",
+     "postedAt": "2026-12-16T14:01:49+00:00",
+     "music": "Living in the Dark - Myuu",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-16T17:30:00+00:00",
@@ -147,6 +145,32 @@
  "validace": true,
  "cekaNaValidaci": 3,
  "reels": [
+  {
+   "clipId": "c_5af4483e85e7c9",
+   "title": "togi on meeting every version of himself after death 😭",
+   "at": "2026-12-16T14:01:49+00:00",
+   "url": "https://www.instagram.com/reel/DhAxQr9RWb4/",
+   "kategorie": "momentka",
+   "score": 78,
+   "music": "Living in the Dark - Myuu",
+   "artist": "@myuusic",
+   "baked": false,
+   "caption": "imagine losing to yourself in the afterlife 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #motivation #god",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "1301995714370720",
+   "cats": [
+    "drama"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_de576d4b2ce3a5",
    "title": "togi explains his overdose odds as a betting man 💀",
@@ -3274,5 +3298,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-16T09:29:01+00:00"
+ "at": "2026-12-16T14:01:49+00:00"
 }
