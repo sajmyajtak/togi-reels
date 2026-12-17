@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 6,
+ "pool": 5,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -31,16 +31,14 @@
     },
     {
      "at": "2026-12-17T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_6d6af48bdd360f",
-     "kategorie": "momentka",
      "title": "togi's advice to men: never say 'just kidding' 😭",
-     "score": 74,
-     "music": "The One That Got Away - Katy Perry – @dkajies.sketsa",
-     "audioId": "26362560926774085",
-     "cats": [
-      "penize"
-     ]
+     "url": "https://www.instagram.com/reel/DhDuDaBTTiD/",
+     "postedAt": "2026-12-17T17:31:22+00:00",
+     "music": "The One That Got Away - Katy Perry",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-17T21:00:00+00:00",
@@ -145,6 +143,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_6d6af48bdd360f",
+   "title": "togi's advice to men: never say 'just kidding' 😭",
+   "at": "2026-12-17T17:31:22+00:00",
+   "url": "https://www.instagram.com/reel/DhDuDaBTTiD/",
+   "kategorie": "momentka",
+   "score": 74,
+   "music": "The One That Got Away - Katy Perry",
+   "artist": "@dkajies.sketsa",
+   "baked": false,
+   "caption": "apparently worth half a million dollars\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #podcast #advice",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "26362560926774085",
+   "cats": [
+    "penize"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_dda71ede34475a",
    "title": "togi spent his last $100k on a gift for stevewilldoit 😭",
@@ -3077,59 +3101,6 @@
      165
     ]
    ]
-  },
-  {
-   "clipId": "c_c5d3c59b1e6564",
-   "title": "How easy your dreams are 😭",
-   "at": "2026-11-10T15:46:51+00:00",
-   "url": "https://www.instagram.com/reel/DfkQrbtOguE/",
-   "kategorie": "momentka",
-   "score": 58,
-   "music": "",
-   "artist": "",
-   "baked": false,
-   "caption": "if they get viewers you'll be fine 💀\n\nclips from kick.com/togi",
-   "m": {
-    "views": 335,
-    "reach": 186,
-    "likes": 4,
-    "comments": 0,
-    "shares": 3,
-    "saved": 0
-   },
-   "mAt": "2026-12-17T13:41:33+00:00",
-   "audioId": "",
-   "cats": [],
-   "h": [
-    [
-     124.4,
-     327
-    ],
-    [
-     226.3,
-     328
-    ],
-    [
-     415.9,
-     329
-    ],
-    [
-     511.3,
-     334
-    ],
-    [
-     517.5,
-     335
-    ],
-    [
-     805.8,
-     0
-    ],
-    [
-     812.0,
-     335
-    ]
-   ]
   }
  ],
  "songs": [
@@ -3415,5 +3386,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-17T14:02:18+00:00"
+ "at": "2026-12-17T17:31:22+00:00"
 }
