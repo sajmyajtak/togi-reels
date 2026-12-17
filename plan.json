@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 5,
+ "pool": 4,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -42,16 +42,14 @@
     },
     {
      "at": "2026-12-17T21:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_5ebd13349495bf",
-     "kategorie": "momentka",
      "title": "why togi can't stand luke belmar 😭",
-     "score": 71,
-     "music": "Chopin Nocturne Op. 9 No. 2 – Mike Block (Producer)",
-     "audioId": "511385361611273",
-     "cats": [
-      "penize"
-     ]
+     "url": "https://www.instagram.com/reel/DhEGF1DOSXc/",
+     "postedAt": "2026-12-17T21:01:26+00:00",
+     "music": "Chopin Nocturne Op. 9 No. 2",
+     "kategorie": "momentka",
+     "views": 0
     }
    ]
   },
@@ -143,6 +141,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_5ebd13349495bf",
+   "title": "why togi can't stand luke belmar 😭",
+   "at": "2026-12-17T21:01:26+00:00",
+   "url": "https://www.instagram.com/reel/DhEGF1DOSXc/",
+   "kategorie": "momentka",
+   "score": 71,
+   "music": "Chopin Nocturne Op. 9 No. 2",
+   "artist": "Mike Block (Producer)",
+   "baked": false,
+   "caption": "loyalty over money, no debate\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #podcast #money",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "511385361611273",
+   "cats": [
+    "penize"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_6d6af48bdd360f",
    "title": "togi's advice to men: never say 'just kidding' 😭",
@@ -3062,59 +3086,6 @@
      226
     ]
    ]
-  },
-  {
-   "clipId": "c_7dbf514d0b82ce",
-   "title": "Bro's first day as Togi's cameraman 😭",
-   "at": "2026-11-10T18:02:04+00:00",
-   "url": "https://www.instagram.com/reel/DfkgJR7lrLd/",
-   "kategorie": "momentka",
-   "score": 58,
-   "music": "Housewife",
-   "artist": "",
-   "baked": false,
-   "caption": "\"it was only 9k so we got you a nice one\"\n\nclips from kick.com/togi",
-   "m": {
-    "views": 165,
-    "reach": 124,
-    "likes": 4,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1
-   },
-   "mAt": "2026-12-17T19:50:26+00:00",
-   "audioId": "",
-   "cats": [],
-   "h": [
-    [
-     122.2,
-     161
-    ],
-    [
-     175.2,
-     162
-    ],
-    [
-     224.1,
-     163
-    ],
-    [
-     323.0,
-     164
-    ],
-    [
-     413.7,
-     165
-    ],
-    [
-     803.6,
-     0
-    ],
-    [
-     809.7,
-     165
-    ]
-   ]
   }
  ],
  "songs": [
@@ -3400,5 +3371,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-17T19:50:26+00:00"
+ "at": "2026-12-17T21:01:26+00:00"
 }
