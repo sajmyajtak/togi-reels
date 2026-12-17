@@ -15,45 +15,6 @@
  "via": "github",
  "days": [
   {
-   "date": "2026-12-17",
-   "perDay": 3,
-   "slots": [
-    {
-     "at": "2026-12-17T14:00:00+00:00",
-     "status": "published",
-     "clipId": "c_dda71ede34475a",
-     "title": "togi spent his last $100k on a gift for stevewilldoit 😭",
-     "url": "https://www.instagram.com/reel/DhDWFWzvftm/",
-     "postedAt": "2026-12-17T14:02:18+00:00",
-     "music": "OMFG - Hello (Soffizlly Flip)",
-     "kategorie": "momentka",
-     "views": 177
-    },
-    {
-     "at": "2026-12-17T17:30:00+00:00",
-     "status": "published",
-     "clipId": "c_6d6af48bdd360f",
-     "title": "togi's advice to men: never say 'just kidding' 😭",
-     "url": "https://www.instagram.com/reel/DhDuDaBTTiD/",
-     "postedAt": "2026-12-17T17:31:22+00:00",
-     "music": "The One That Got Away - Katy Perry",
-     "kategorie": "momentka",
-     "views": 177
-    },
-    {
-     "at": "2026-12-17T21:00:00+00:00",
-     "status": "published",
-     "clipId": "c_5ebd13349495bf",
-     "title": "why togi can't stand luke belmar 😭",
-     "url": "https://www.instagram.com/reel/DhEGF1DOSXc/",
-     "postedAt": "2026-12-17T21:01:26+00:00",
-     "music": "Chopin Nocturne Op. 9 No. 2",
-     "kategorie": "momentka",
-     "views": 0
-    }
-   ]
-  },
-  {
    "date": "2026-12-18",
    "perDay": 3,
    "slots": [
@@ -126,6 +87,45 @@
     },
     {
      "at": "2026-12-19T21:00:00+00:00",
+     "status": "empty",
+     "clipId": "",
+     "kategorie": "",
+     "title": "",
+     "score": 0,
+     "music": "",
+     "audioId": "",
+     "cats": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "perDay": 3,
+   "slots": [
+    {
+     "at": "2026-12-20T14:00:00+00:00",
+     "status": "empty",
+     "clipId": "",
+     "kategorie": "",
+     "title": "",
+     "score": 0,
+     "music": "",
+     "audioId": "",
+     "cats": []
+    },
+    {
+     "at": "2026-12-20T17:30:00+00:00",
+     "status": "empty",
+     "clipId": "",
+     "kategorie": "",
+     "title": "",
+     "score": 0,
+     "music": "",
+     "audioId": "",
+     "cats": []
+    },
+    {
+     "at": "2026-12-20T21:00:00+00:00",
      "status": "empty",
      "clipId": "",
      "kategorie": "",
@@ -3376,5 +3376,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-17T21:01:42+00:00"
+ "at": "2026-12-17T23:33:35+00:00"
 }
