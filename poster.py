@@ -51,6 +51,10 @@ METRICS_EVERY_H = 6      # měření na Instagramu (zdarma) → posted.json a pl
 # V listopadu ho poster spálil sám (~37 volání denně) a 18. 11. došel → 13 dní bez postů.
 # Proto: plán jde do repa (plan.json, KLAPKA ho čte z GitHubu), do Airtable jen málo a zřídka.
 METRICS_DB_EVERY_H = 24  # čísla reelů do řádků Klipy v KLAPCE jednou denně
+# Od 18. 12. 2026 poster do Airtable nepíše vůbec (free limit došel 13. 12.): KLAPKA na Macu
+# si čísla reelů, „venku“ a sledující bere z posted.json / state.json / rules.json v tomhle
+# repu (lokální tabulky, firststep src/airtable/lokal.ts). Zpátky jen s KLAPKA_AIRTABLE=1.
+AIRTABLE_ON = os.environ.get("KLAPKA_AIRTABLE") == "1"
 
 # ── Validace (KLAPKA → Autoclipping → Validace) ──────────────
 # Simon 2. 12.: „postuj normálně dalších 10 vybraných videí a pro zbytek…
@@ -582,7 +586,7 @@ def caption_for(clip: dict, rules: Rules) -> str:
 # ── KLAPKA (Airtable) ────────────────────────────────────────
 def airtable(method: str, table: str, records: list[dict]) -> list[dict]:
     tok, base = os.environ.get("AIRTABLE_TOKEN"), os.environ.get("KLAPKA_BASE_ID")
-    if not tok or not base or not records:
+    if not AIRTABLE_ON or not tok or not base or not records:
         return []
     try:   # výpadek sítě nesmí shodit běh hned po postu (posted.json by se neuložil → dvojí post)
         r = requests.request(method, f"{AIRTABLE}/{base}/{table}", timeout=45,
@@ -689,7 +693,7 @@ def push_plan(rules: Rules, queue: list[dict], posted: list[dict], now: dt.datet
     p = plan(rules, queue, posted, now, ig=ig)
     fp = hashlib.sha1(json.dumps(p, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     src = plan_src()
-    if state.get("plan_stub") != src:
+    if AIRTABLE_ON and state.get("plan_stub") != src:
         rec = state.get("plan_rec") or rules.plan_rec
         stub = {k: p[k] for k in ("target", "platform", "account", "on", "tz", "times", "minScore", "via")}
         stub.update(src=src, days=[], reels=[], songs=[], songCats=p.get("songCats", []),
@@ -724,7 +728,7 @@ def link_missing_recs(posted: list[dict], now: dt.datetime) -> set[str]:
     missing = [e for e in posted if not e.get("klipy_rec")
                and (now - parse(e["at"])).total_seconds() < 3 * 86400]
     tok, base = os.environ.get("AIRTABLE_TOKEN"), os.environ.get("KLAPKA_BASE_ID")
-    if not missing or not tok or not base:
+    if not AIRTABLE_ON or not missing or not tok or not base:
         return set()
     by_cf, offset = {}, None
     try:
@@ -769,7 +773,7 @@ def refresh_metrics(ig: "IG", rules: Rules, posted: list[dict], now: dt.datetime
     if last and (now - parse(last)).total_seconds() < METRICS_EVERY_H * 3600:
         return False
     last_db = state.get("metrics_db_at")
-    to_db = not last_db or (now - parse(last_db)).total_seconds() >= METRICS_DB_EVERY_H * 3600 - 600
+    to_db = AIRTABLE_ON and (not last_db or (now - parse(last_db)).total_seconds() >= METRICS_DB_EVERY_H * 3600 - 600)
     changed = []
     linked = link_missing_recs(posted, now) if to_db else set()
     for e in posted:
