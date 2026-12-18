@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 3,
+ "pool": 2,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -31,14 +31,14 @@
     },
     {
      "at": "2026-12-18T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_be5210cf217267",
-     "kategorie": "momentka",
      "title": "the doctor did not hold back 💀",
-     "score": 65,
-     "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee – @yung_teja",
-     "audioId": "29185282764392025",
-     "cats": []
+     "url": "https://www.instagram.com/reel/DhGnOtKh-Tn/",
+     "postedAt": "2026-12-18T20:29:28+00:00",
+     "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-18T21:00:00+00:00",
@@ -139,6 +139,30 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_be5210cf217267",
+   "title": "the doctor did not hold back 💀",
+   "at": "2026-12-18T20:29:28+00:00",
+   "url": "https://www.instagram.com/reel/DhGnOtKh-Tn/",
+   "kategorie": "momentka",
+   "score": 65,
+   "music": "PART OF ME (HARDSTYLE : SLOWED) - prodArvee",
+   "artist": "@yung_teja",
+   "baked": false,
+   "caption": "bro went in for a glow up 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #looksmaxxing #funny",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "29185282764392025",
+   "cats": [],
+   "h": []
+  },
   {
    "clipId": "c_acde506e64eab0",
    "title": "togi's bible take in vegas 😭",
@@ -2986,79 +3010,6 @@
      175
     ]
    ]
-  },
-  {
-   "clipId": "c_db7a599ecd6409",
-   "title": "togi's net worth is negative 💀",
-   "at": "2026-11-11T14:02:01+00:00",
-   "url": "https://www.instagram.com/reel/DfmpeidGWKN/",
-   "kategorie": "kombo",
-   "score": 76,
-   "music": "Dracula",
-   "artist": "Tame Impala",
-   "baked": false,
-   "caption": "6.3 million in debt and completely unbothered 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #money #debt",
-   "m": {
-    "views": 172,
-    "reach": 141,
-    "likes": 4,
-    "comments": 0,
-    "shares": 0,
-    "saved": 3
-   },
-   "mAt": "2026-12-18T15:42:01+00:00",
-   "audioId": "1358099786319553",
-   "cats": [],
-   "h": [
-    [
-     102.2,
-     158
-    ],
-    [
-     108.3,
-     159
-    ],
-    [
-     126.9,
-     163
-    ],
-    [
-     161.4,
-     164
-    ],
-    [
-     179.8,
-     165
-    ],
-    [
-     204.1,
-     166
-    ],
-    [
-     212.7,
-     167
-    ],
-    [
-     303.0,
-     170
-    ],
-    [
-     316.8,
-     171
-    ],
-    [
-     393.7,
-     172
-    ],
-    [
-     783.6,
-     0
-    ],
-    [
-     789.7,
-     172
-    ]
-   ]
   }
  ],
  "songs": [
@@ -3344,5 +3295,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-18T15:42:01+00:00"
+ "at": "2026-12-18T20:29:28+00:00"
 }
