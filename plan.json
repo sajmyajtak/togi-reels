@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 4,
+ "pool": 3,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -20,16 +20,14 @@
    "slots": [
     {
      "at": "2026-12-18T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_acde506e64eab0",
-     "kategorie": "momentka",
      "title": "togi's bible take in vegas 😭",
-     "score": 71,
-     "music": "VOIDKRUZER - Prayer Instrumental – @connordryan",
-     "audioId": "27230732999887948",
-     "cats": [
-      "drama"
-     ]
+     "url": "https://www.instagram.com/reel/DhF61qrgmSi/",
+     "postedAt": "2026-12-18T14:01:36+00:00",
+     "music": "VOIDKRUZER - Prayer Instrumental",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-18T17:30:00+00:00",
@@ -141,6 +139,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_acde506e64eab0",
+   "title": "togi's bible take in vegas 😭",
+   "at": "2026-12-18T14:01:36+00:00",
+   "url": "https://www.instagram.com/reel/DhF61qrgmSi/",
+   "kategorie": "momentka",
+   "score": 71,
+   "music": "VOIDKRUZER - Prayer Instrumental",
+   "artist": "@connordryan",
+   "baked": false,
+   "caption": "theology with togi 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #vegas #god",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "27230732999887948",
+   "cats": [
+    "drama"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_5ebd13349495bf",
    "title": "why togi can't stand luke belmar 😭",
@@ -3030,71 +3054,6 @@
      172
     ]
    ]
-  },
-  {
-   "clipId": "c_dd4a19359eeb0c",
-   "title": "Skipped the private jet for this 🙏",
-   "at": "2026-11-10T21:01:26+00:00",
-   "url": "https://www.instagram.com/reel/Dfk0oauit-S/",
-   "kategorie": "momentka",
-   "score": 64,
-   "music": "Pump It",
-   "artist": "",
-   "baked": false,
-   "caption": "jump him if he doesn't share😭\n\nclips from kick.com/togi\n\n#togi #privatejet #money #wholesome",
-   "m": {
-    "views": 226,
-    "reach": 157,
-    "likes": 6,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1
-   },
-   "mAt": "2026-12-18T09:24:19+00:00",
-   "audioId": "",
-   "cats": [],
-   "h": [
-    [
-     119.2,
-     214
-    ],
-    [
-     125.3,
-     218
-    ],
-    [
-     150.0,
-     219
-    ],
-    [
-     221.1,
-     220
-    ],
-    [
-     285.3,
-     222
-    ],
-    [
-     320.0,
-     224
-    ],
-    [
-     333.8,
-     225
-    ],
-    [
-     410.7,
-     226
-    ],
-    [
-     800.6,
-     0
-    ],
-    [
-     806.8,
-     226
-    ]
-   ]
   }
  ],
  "songs": [
@@ -3380,5 +3339,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-18T09:24:19+00:00"
+ "at": "2026-12-18T14:01:36+00:00"
 }
