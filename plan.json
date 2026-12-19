@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 2,
+ "pool": 1,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -20,16 +20,14 @@
    "slots": [
     {
      "at": "2026-12-19T14:00:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_d0948b188c1bd9",
-     "kategorie": "momentka",
      "title": "togi's daily word limit for women 😭",
-     "score": 56,
-     "music": "Wii Sports Theme • AWJC Media – @twilight",
-     "audioId": "1057550505685532",
-     "cats": [
-      "trapas"
-     ]
+     "url": "https://www.instagram.com/reel/DhIg0wLhmG8/",
+     "postedAt": "2026-12-19T14:12:02+00:00",
+     "music": "Wii Sports Theme • AWJC Media",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-19T17:30:00+00:00",
@@ -139,6 +137,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_d0948b188c1bd9",
+   "title": "togi's daily word limit for women 😭",
+   "at": "2026-12-19T14:12:02+00:00",
+   "url": "https://www.instagram.com/reel/DhIg0wLhmG8/",
+   "kategorie": "momentka",
+   "score": 56,
+   "music": "Wii Sports Theme • AWJC Media",
+   "artist": "@twilight",
+   "baked": false,
+   "caption": "150 words a day is generous fr 💀\n\nclips from kick.com/togi\n\n#togi #bradleymartyn #dating #gymbros",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "1057550505685532",
+   "cats": [
+    "trapas"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_be5210cf217267",
    "title": "the doctor did not hold back 💀",
@@ -2982,55 +3006,6 @@
      142
     ]
    ]
-  },
-  {
-   "clipId": "c_68d1453f62c0b6",
-   "title": "they gave togi a secret IQ test 💀",
-   "at": "2026-11-11T17:30:56+00:00",
-   "url": "https://www.instagram.com/reel/DfnBZCHSjEQ/",
-   "kategorie": "momentka",
-   "score": 75,
-   "music": "",
-   "artist": "",
-   "baked": false,
-   "caption": "chatgpt said 47 and he blamed the questions 😭\n\nclips from kick.com/togi\n\n#togi #togiclips #iqtest #icedcoffeehour",
-   "m": {
-    "views": 175,
-    "reach": 117,
-    "likes": 2,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0
-   },
-   "mAt": "2026-12-19T12:10:23+00:00",
-   "audioId": "",
-   "cats": [],
-   "h": [
-    [
-     98.7,
-     172
-    ],
-    [
-     200.6,
-     173
-    ],
-    [
-     299.5,
-     174
-    ],
-    [
-     390.2,
-     175
-    ],
-    [
-     780.1,
-     0
-    ],
-    [
-     786.3,
-     175
-    ]
-   ]
   }
  ],
  "songs": [
@@ -3316,5 +3291,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-19T12:10:23+00:00"
+ "at": "2026-12-19T14:12:02+00:00"
 }
