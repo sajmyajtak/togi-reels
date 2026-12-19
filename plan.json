@@ -10,7 +10,7 @@
   "22:00"
  ],
  "minScore": 55,
- "pool": 1,
+ "pool": 0,
  "leftAfter": 0,
  "via": "github",
  "days": [
@@ -31,16 +31,14 @@
     },
     {
      "at": "2026-12-19T17:30:00+00:00",
-     "status": "planned",
+     "status": "published",
      "clipId": "c_50bf8cf8f88271",
-     "kategorie": "momentka",
      "title": "togi's restaurant opening went crazy 😭",
-     "score": 55,
-     "music": "TikTok - Kesha – @internal_ae",
-     "audioId": "26635756519408401",
-     "cats": [
-      "chaos"
-     ]
+     "url": "https://www.instagram.com/reel/DhI3pFCTUfa/",
+     "postedAt": "2026-12-19T17:31:27+00:00",
+     "music": "TikTok - Kesha",
+     "kategorie": "momentka",
+     "views": 0
     },
     {
      "at": "2026-12-19T21:00:00+00:00",
@@ -137,6 +135,32 @@
  "validace": true,
  "cekaNaValidaci": 0,
  "reels": [
+  {
+   "clipId": "c_50bf8cf8f88271",
+   "title": "togi's restaurant opening went crazy 😭",
+   "at": "2026-12-19T17:31:27+00:00",
+   "url": "https://www.instagram.com/reel/DhI3pFCTUfa/",
+   "kategorie": "momentka",
+   "score": 55,
+   "music": "TikTok - Kesha",
+   "artist": "@internal_ae",
+   "baked": false,
+   "caption": "LOOK AT ALL THE CUSTOMERS BRAD 💀\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #restaurant #vlog",
+   "m": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0
+   },
+   "mAt": "",
+   "audioId": "26635756519408401",
+   "cats": [
+    "chaos"
+   ],
+   "h": []
+  },
   {
    "clipId": "c_d0948b188c1bd9",
    "title": "togi's daily word limit for women 😭",
@@ -2941,71 +2965,6 @@
      244
     ]
    ]
-  },
-  {
-   "clipId": "c_16d2e6f61cbf77",
-   "title": "god exposed togi on camera 😭",
-   "at": "2026-11-11T21:00:53+00:00",
-   "url": "https://www.instagram.com/reel/DfnZa5Pv2yY/",
-   "kategorie": "momentka",
-   "score": 73,
-   "music": "",
-   "artist": "",
-   "baked": false,
-   "caption": "the random bible page said it all 😭✌️\n\nclips from kick.com/togi\n\n#togi #togiclips #stoffer #funny #vegas #bible",
-   "m": {
-    "views": 142,
-    "reach": 112,
-    "likes": 7,
-    "comments": 0,
-    "shares": 0,
-    "saved": 1
-   },
-   "mAt": "2026-12-19T12:10:23+00:00",
-   "audioId": "",
-   "cats": [],
-   "h": [
-    [
-     95.2,
-     135
-    ],
-    [
-     172.8,
-     136
-    ],
-    [
-     197.1,
-     137
-    ],
-    [
-     205.7,
-     138
-    ],
-    [
-     296.0,
-     139
-    ],
-    [
-     309.8,
-     140
-    ],
-    [
-     386.7,
-     141
-    ],
-    [
-     494.4,
-     142
-    ],
-    [
-     776.6,
-     0
-    ],
-    [
-     782.8,
-     142
-    ]
-   ]
   }
  ],
  "songs": [
@@ -3291,5 +3250,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-19T14:12:02+00:00"
+ "at": "2026-12-19T17:31:27+00:00"
 }
