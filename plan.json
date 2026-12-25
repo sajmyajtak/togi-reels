@@ -15,45 +15,6 @@
  "via": "github",
  "days": [
   {
-   "date": "2026-12-24",
-   "perDay": 3,
-   "slots": [
-    {
-     "at": "2026-12-24T14:00:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
-    },
-    {
-     "at": "2026-12-24T17:30:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
-    },
-    {
-     "at": "2026-12-24T21:00:00+00:00",
-     "status": "empty",
-     "clipId": "",
-     "kategorie": "",
-     "title": "",
-     "score": 0,
-     "music": "",
-     "audioId": "",
-     "cats": []
-    }
-   ]
-  },
-  {
    "date": "2026-12-25",
    "perDay": 3,
    "slots": [
@@ -120,6 +81,45 @@
     },
     {
      "at": "2026-12-26T21:00:00+00:00",
+     "status": "empty",
+     "clipId": "",
+     "kategorie": "",
+     "title": "",
+     "score": 0,
+     "music": "",
+     "audioId": "",
+     "cats": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "perDay": 3,
+   "slots": [
+    {
+     "at": "2026-12-27T14:00:00+00:00",
+     "status": "empty",
+     "clipId": "",
+     "kategorie": "",
+     "title": "",
+     "score": 0,
+     "music": "",
+     "audioId": "",
+     "cats": []
+    },
+    {
+     "at": "2026-12-27T17:30:00+00:00",
+     "status": "empty",
+     "clipId": "",
+     "kategorie": "",
+     "title": "",
+     "score": 0,
+     "music": "",
+     "audioId": "",
+     "cats": []
+    },
+    {
+     "at": "2026-12-27T21:00:00+00:00",
      "status": "empty",
      "clipId": "",
      "kategorie": "",
@@ -3300,5 +3300,5 @@
   }
  ],
  "songsAt": "2026-11-18T01:09:54.908Z",
- "at": "2026-12-24T20:17:19+00:00"
+ "at": "2026-12-25T01:44:02+00:00"
 }
